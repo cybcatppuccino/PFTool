@@ -1,0 +1,66 @@
+
+
+<script>console.log("JSON Response:")</script><script>console.log("{\"count\": 1, \"status\":\"OK\", \"data\":[{\"pols\": \"[X^4, -36*(6*X+1)*(3*X+1)*(3*X+2)*(6*X+5)]\", \"text\": \"A-incarnation of $X(6) \\\\subset P^4(1,1,1,1,2)$.\", \"degz\": 1, \"h3\": \"3\", \"sol\": \"1 360 1247400 6861254400 46381007673000 352510500237255360 2889802745278300051200 24977428096440082678272000 224495221153272679590385977000 2079336944130490791673805478600000\", \"n_discr_factors\": \"1\", \"c3\": \"-204\", \"operator\": \"4 1 0 0 0 0 1 -360 -4212 -15876 -23328 -11664\", \"new_number\": \"1.8\", \"id\": 581, \"operator_tex\": \"\\\\theta^4-2^{2} 3^{2} x(6\\\\theta+1)(3\\\\theta+1)(3\\\\theta+2)(6\\\\theta+5)\", \"superseek\": \"2628 3966805740\", \"discriminant\": \"1 1 -11664\", \"aesz\": \"8\", \"n_sing_complex\": \"0\", \"inst_int\": null, \"c2h\": \"42\", \"hash\": \"1a7187fdf63fe8761c969fdab1af1c36\", \"dim_h\": \"4\", \"inst\": \" 2628 2009484 3966805740 11533584001896 41531678111043360 171265731107245736772 775573968106970981583084 3761352971128267757124278328 19222023253278281661789941006256 102372400793887546513326422816682720\", \"cleanlist\": \"True\", \"n_sing_real\": \"2\", \"sol_explicit\": null, \"n_sing_rational\": \"2\", \"n_sing\": \"2\", \"laurent\": null, \"discriminant_tex\": \"1-11664z\", \"discr_factors\": \"-11664, -1\/11664+z\", \"dm_basis\": null, \"q\": \"0 1 -2772 1980126 -4010268048 -8360302475475 -45131569718906520 -228743132968153746414 -1240932185653238106488640 -7009252100612365740851081466\", \"yuk\": \"1 2628 16078500 107103757608 738149392199844 5191459763880422628 36993397919272198976232 266021871060691046683000440 1925812721217673829797022703780 14012854951639867331444974097318232\", \"gv2\": null, \"gv0\": null, \"gv1\": null, \"spectrum\":[{\"re\":\"0\",\"im\":\"0\",\"approx_re\":\"0.0\",\"approx_im\":\"0.0\",\"exponents\":[\"0\",\"0\",\"0\",\"0\"],\"monodromy\":[],\"monodromy_dm\":[]},{\"re\":\"1\/11664\",\"im\":\"0\",\"approx_re\":\"8.57338820302e-05\",\"approx_im\":\"0.0\",\"exponents\":[\"0\",\"1\",\"1\",\"2\"],\"monodromy\":[],\"monodromy_dm\":[]},{\"re\":\"infinity\",\"im\":\"0\",\"approx_re\":\"0.0\",\"approx_im\":\"0.0\",\"exponents\":[\"1\/6\",\"1\/3\",\"2\/3\",\"5\/6\"],\"monodromy\":[],\"monodromy_dm\":[]}]}]}\n")</script><html>
+<head>
+    <title>Calabi-Yau differential operator database v.3.0 - Search results</title>
+    <meta name='viewport' content='width=800, initial-scale=1, maximum-scale=1, user-scalable=no'/>
+    <link rel="stylesheet" href="css/boilerplate.css" type="text/css" media="all">
+    <link rel="stylesheet" href="css/style.css" type="text/css" media="all">
+    <link href='//fonts.googleapis.com/css?family=Signika:600|Bowlby+One|Londrina+Outline' rel='stylesheet' type='text/css'>
+    <script src="js/jquery-1.11.2.min.js" type="application/javascript"></script>
+                <script type="text/javascript" async src="//cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=TeX-AMS-MML_HTMLorMML"></script>
+        <script type="text/x-mathjax-config">
+        MathJax.Hub.Config({"HTML-CSS":{linebreaks:{automatic:true}},tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});
+
+    </script>
+    
+</head>
+
+<script type="text/javascript">
+
+    $(document).ready( function (){
+        $("form").submit( function(){
+            $(this).children(':input[value=""]').attr("disabled", true);
+            if($("#Spectrum0m").val()!==""){
+                spec = $("#Spectrum0").val();
+                $("#Spectrum0").val(spec+",*"+$("#Spectrum0m").val());
+                $("#Spectrum0m").val("");
+            }
+
+            if($("#Spectrum1m").val()!==""){
+                spec = $("#Spectrum1").val();
+                $("#Spectrum1").val(spec+",*"+$("#Spectrum1m").val());
+                $("#Spectrum1m").val("");
+            }
+
+
+            return true; // ensure form still submits
+        });
+    });
+
+
+</script>
+
+
+<body>
+<div id="header">
+    <h1 class="">Calabi-Yau differential operator database v.3</h1>
+    <nav>
+        <ul>
+            <li><a href='./'>Search</a></li><li class='highlight'>Search results</li><li><a href='about.php'>About</a></li>        </ul>
+    </nav>
+
+</div>
+
+<div id="page">
+    <div id='summary' class='padding'><h3>Summary</h3><p>You searched for: <a href='?search=false&%2338%3Bm=lookup&%2338%3Bformat=json&%2338%3Bsuperseeker=2628%2C3966805740&%2338%3BsearchButton=search'><span class="bold">superseeker=2628,3966805740</span></a></p><p>Your search produced exactly one match </p></div><div class='cy-result clearfix'><div class='cy-result-number'><p>1</p></div><div class='cy-result-content'><p class='cy-info'> New Number: 1.8&nbsp;|&nbsp; AESZ: 8 &nbsp;|&nbsp; Superseeker: <strong>2628 3966805740</strong> &nbsp;|&nbsp; Hash: 1a7187fdf63fe8761c969fdab1af1c36 &nbsp;</p><p>Degree: <a href="?m=lookup&search=true&format=json&degz=1">1</a></p><p class='cy-operator mathjax-out'>\(\theta^4-2^{2} 3^{2} x(6\theta+1)(3\theta+1)(3\theta+2)(6\theta+5)\)</p><a href='javascript:var garbage=prompt("Press Ctrl-C (or Cmd-C on Mac) to copy the expression ","[X^4, -36*(6*X+1)*(3*X+1)*(3*X+2)*(6*X+5)]");' class='tiny'> Maple </a>&nbsp;<a class='tiny' href='javascript:var garbage=prompt("Press Ctrl-C (or Cmd-C on Mac) to copy LaTeX markup to your clipboard ","\\theta^4-2^{2} 3^{2} x(6\\theta+1)(3\\theta+1)(3\\theta+2)(6\\theta+5)");'> LaTex </a><p>Coefficients of the holomorphic solution: <a href="?m=lookup&search=true&format=json&sol=1">1</a>, <a href="?m=lookup&search=true&format=json&sol=360">360</a>, <a href="?m=lookup&search=true&format=json&sol=1247400">1247400</a>, <a href="?m=lookup&search=true&format=json&sol=6861254400">6861254400</a>, <a href="?m=lookup&search=true&format=json&sol=46381007673000">46381007673000</a>, ...</br><a class='tiny' href='https://oeis.org/search?q=360%2C1247400%2C6861254400'> --> OEIS </a></br>Normalized instanton numbers (n<sub>0</sub>=1): <a href="?m=lookup&search=true&format=json&inst=2628">2628</a>, <a href="?m=lookup&search=true&format=json&inst=2009484">2009484</a>, <a href="?m=lookup&search=true&format=json&inst=3966805740">3966805740</a>, <a href="?m=lookup&search=true&format=json&inst=11533584001896">11533584001896</a>, <a href="?m=lookup&search=true&format=json&inst=41531678111043360">41531678111043360</a>, ...&nbsp;;&nbsp;Common denominator:...</p><h4>Discriminant</h4><p class='discriminant mathjax-out'>\(1-11664z\)</p><h4>Local exponents</h4><p><table class='mathjax-out'><tr><th>\(0\)</th><th>\(\frac{ 1}{ 11664}\)</th><th>\(\infty\)</th></tr><tr><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,0,0,0'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=1/6,1/3,2/3,5/6'>\(\frac{ 1}{ 6}\)</a></td></tr><tr><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,0,0,0'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(1\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=1/6,1/3,2/3,5/6'>\(\frac{ 1}{ 3}\)</a></td></tr><tr><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,0,0,0'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(1\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=1/6,1/3,2/3,5/6'>\(\frac{ 2}{ 3}\)</a></td></tr><tr><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,0,0,0'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(2\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=1/6,1/3,2/3,5/6'>\(\frac{ 5}{ 6}\)</a></td></tr></table></p><p><h4>Note:</h4>A-incarnation of $X(6) \subset P^4(1,1,1,1,2)$.</p><div id='cy-result-1' style='display: none;'><p style="margin-top:0;">Integral instantons: ,...<br/>Coefficients of the Yukawa coupling: 1, 2628, 16078500, 107103757608, 738149392199844, 5191459763880422628, 36993397919272198976232, 266021871060691046683000440,...<br/>Coefficients of the q-coordinate : 0, 1, -2772, 1980126, -4010268048, -8360302475475, -45131569718906520, -228743132968153746414,...<br/></p><table><tr><th></th><th>Gopakumar-Vafa invariants</th></tr><tr><td>g=0</td><td style='text-align: left;'>,...</td></tr><tr><td>g=1</td><td style='text-align: left;'>,...</td></tr><tr><td>g=2</td><td style='text-align: left;'>,...</td></tr></table><h4>Characteristic classes:</h4><table><tr class='mathjax-out'><th>\(C_3\)</th><th>\(C_2 H\)</th><th>\(H^3\)</sup></th><th>\( \vert H \vert\)</th></tr><tr><td><a href="?m=lookup&search=true&format=json&c3=-204">\(-204\)</a></td><td><a href="?m=lookup&search=true&format=json&c2h=42">\(42\)</a></td><td><a href="?m=lookup&search=true&format=json&h3=3">\(3\)</a></td><td><a href="?m=lookup&search=true&format=json&dim_h=4">\(4\)</a></td></tr></table><div class='clearfix'><h4>Monodromy (with respect to Frobenius basis)</h4></div><div class='clearfix'><h4>Basis of the Doran-Morgan lattice</h4></div></div><p class="cy-bottom-menu"> Show <a id="show-cy-result-1" class="capture" href=""> more... </a>&nbsp;or download as&nbsp;&nbsp;<a class='inactive' href='javascript:alert("to do");'> plain text </a>&nbsp;|&nbsp;<a class='inactive' href='javascript:alert("to do");'> PDF </a>&nbsp;|&nbsp;<a href='javascript:var garbage=prompt("Press Ctrl-C (or Cmd-C on Mac) to copy the expression ","[X^4, -36*(6*X+1)*(3*X+1)*(3*X+2)*(6*X+5)]");'> Maple </a>&nbsp;|&nbsp;<a class='' href='javascript:var garbage=prompt("Press Ctrl-C (or Cmd-C on Mac) to copy LaTeX markup to your clipboard ","\\theta^4-2^{2} 3^{2} x(6\\theta+1)(3\\theta+1)(3\\theta+2)(6\\theta+5)");'> LaTex </a>&nbsp;</p><script>$("#show-cy-result-1").click(function(){$("#cy-result-1").toggle(500);if($("#show-cy-result-1").text()==" more... "){$("#show-cy-result-1").text(" less ");} else { $("#show-cy-result-1").text(" more... ");} return false;});</script></div></div><div id='summary' class='padding'></p></div>
+        </div> <!-- page -->
+        <div id="footer" class="padding">
+            <p style="margin:13px !important;">Calabi-Yau Operators Database:
+            <a href="/">https://cydb.mathematik.uni-mainz.de</a><br>
+            &copy; Duco van Straten, Johannes Gutenberg University, Mainz<br>
+            &nbsp; &nbsp; Pavel Metelitsyn, Johannes Gutenberg University, Mainz<br><br></p>
+        </div>
+    </body>
+</html>
+

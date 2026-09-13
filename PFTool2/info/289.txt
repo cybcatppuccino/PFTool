@@ -1,0 +1,66 @@
+
+
+<script>console.log("JSON Response:")</script><script>console.log("{\"count\": 1, \"status\":\"OK\", \"data\":[{\"pols\": \"[X^4, -12-92*X-268*X^2-352*X^3-320*X^4, 7344+46656*X+104448*X^2+99840*X^3+44544*X^4, -165888-1492992*X-4709376*X^2-5971968*X^3-2506752*X^4, 2985984*(2*X+1)^4]\", \"text\": \"Sporadic Operator. There is a second MUM-point hiding at infinity, corresponding to Operator AESZ 362\/4.73\", \"degz\": 4, \"h3\": null, \"sol\": \"1 12 324 -6000 -2778300 -361782288 -30344052816 -1087320117312 175645509682500 45289843467726000\", \"n_discr_factors\": \"2\", \"c3\": null, \"operator\": \"4 4 0 0 0 0 1 -12 -92 -268 -352 -320 7344 46656 104448 99840 44544 -165888 -1492992 -4709376 -5971968 -2506752 2985984 23887872 71663616 95551488 47775744\", \"new_number\": \"4.72\", \"id\": 173, \"operator_tex\": \"\\\\theta^4-2^{2} x\\\\left(80\\\\theta^4+88\\\\theta^3+67\\\\theta^2+23\\\\theta+3\\\\right)+2^{4} 3 x^{2}\\\\left(928\\\\theta^4+2080\\\\theta^3+2176\\\\theta^2+972\\\\theta+153\\\\right)-2^{10} 3^{2} x^{3}\\\\left(272\\\\theta^4+648\\\\theta^3+511\\\\theta^2+162\\\\theta+18\\\\right)+2^{12} 3^{6} x^{4}\\\\left((2\\\\theta+1)^4\\\\right)\", \"superseek\": \"20 -119332\/9\", \"discriminant\": \"4 1 -320 44544 -2506752 47775744\", \"aesz\": \"361\", \"n_sing_complex\": \"1\", \"inst_int\": \"\", \"c2h\": null, \"hash\": \"f55eaa640956f064f5230c04d8173d60\", \"dim_h\": null, \"inst\": \" 20 -139 -119332\/9 -462222 -2113440 9744926503\/9 86597298876 2523690015938 -1608859520322496\/9 -27901291082883368\", \"cleanlist\": \"True\", \"n_sing_real\": \"2\", \"sol_explicit\": \"\", \"n_sing_rational\": \"2\", \"n_sing\": \"3\", \"laurent\": null, \"discriminant_tex\": \"(20736z^2-224z+1)(-1+48z)^2\", \"discr_factors\": \"47775744, z^2-7\/648*z+1\/20736, (-1\/48+z)^2\", \"dm_basis\": null, \"q\": \"0 1 -44 1902 -14192 942453 -28814376 -3593659182 -207641592000 1037108780802\", \"yuk\": \"1 20 -1092 -357976 -29583300 -264179980 233877876984 29702873514488 1292129258576956 -130317621146480152\", \"gv2\": null, \"gv0\": null, \"gv1\": null, \"spectrum\":[{\"re\":\"0\",\"im\":\"0\",\"approx_re\":\"0.0\",\"approx_im\":\"0.0\",\"exponents\":[\"0\",\"0\",\"0\",\"0\"],\"monodromy\":[],\"monodromy_dm\":[]},{\"re\":\"s_1\",\"im\":\"0\",\"approx_re\":\"0.0\",\"approx_im\":\"0.0\",\"exponents\":[\"0\",\"1\",\"1\",\"2\"],\"monodromy\":[],\"monodromy_dm\":[]},{\"re\":\"s_2\",\"im\":\"0\",\"approx_re\":\"0.0\",\"approx_im\":\"0.0\",\"exponents\":[\"0\",\"1\",\"1\",\"2\"],\"monodromy\":[],\"monodromy_dm\":[]},{\"re\":\"7\/1296\",\"im\":\"-1\/324*2^(1\/2)\",\"approx_re\":\"0.0054012345679\",\"approx_im\":\"-0.004365\",\"exponents\":[\"0\",\"1\",\"1\",\"2\"],\"monodromy\":[],\"monodromy_dm\":[]},{\"re\":\"7\/1296\",\"im\":\"1\/324*2^(1\/2)\",\"approx_re\":\"0.0054012345679\",\"approx_im\":\"0.004365\",\"exponents\":[\"0\",\"1\",\"1\",\"2\"],\"monodromy\":[],\"monodromy_dm\":[]},{\"re\":\"1\/48\",\"im\":\"0\",\"approx_re\":\"0.0208333333333\",\"approx_im\":\"0.0\",\"exponents\":[\"0\",\"1\",\"3\",\"4\"],\"monodromy\":[],\"monodromy_dm\":[]},{\"re\":\"infinity\",\"im\":\"0\",\"approx_re\":\"0.0\",\"approx_im\":\"0.0\",\"exponents\":[\"1\/2\",\"1\/2\",\"1\/2\",\"1\/2\"],\"monodromy\":[],\"monodromy_dm\":[]}]}]}\n")</script><html>
+<head>
+    <title>Calabi-Yau differential operator database v.3.0 - Search results</title>
+    <meta name='viewport' content='width=800, initial-scale=1, maximum-scale=1, user-scalable=no'/>
+    <link rel="stylesheet" href="css/boilerplate.css" type="text/css" media="all">
+    <link rel="stylesheet" href="css/style.css" type="text/css" media="all">
+    <link href='//fonts.googleapis.com/css?family=Signika:600|Bowlby+One|Londrina+Outline' rel='stylesheet' type='text/css'>
+    <script src="js/jquery-1.11.2.min.js" type="application/javascript"></script>
+                <script type="text/javascript" async src="//cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=TeX-AMS-MML_HTMLorMML"></script>
+        <script type="text/x-mathjax-config">
+        MathJax.Hub.Config({"HTML-CSS":{linebreaks:{automatic:true}},tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});
+
+    </script>
+    
+</head>
+
+<script type="text/javascript">
+
+    $(document).ready( function (){
+        $("form").submit( function(){
+            $(this).children(':input[value=""]').attr("disabled", true);
+            if($("#Spectrum0m").val()!==""){
+                spec = $("#Spectrum0").val();
+                $("#Spectrum0").val(spec+",*"+$("#Spectrum0m").val());
+                $("#Spectrum0m").val("");
+            }
+
+            if($("#Spectrum1m").val()!==""){
+                spec = $("#Spectrum1").val();
+                $("#Spectrum1").val(spec+",*"+$("#Spectrum1m").val());
+                $("#Spectrum1m").val("");
+            }
+
+
+            return true; // ensure form still submits
+        });
+    });
+
+
+</script>
+
+
+<body>
+<div id="header">
+    <h1 class="">Calabi-Yau differential operator database v.3</h1>
+    <nav>
+        <ul>
+            <li><a href='./'>Search</a></li><li class='highlight'>Search results</li><li><a href='about.php'>About</a></li>        </ul>
+    </nav>
+
+</div>
+
+<div id="page">
+    <div id='summary' class='padding'><h3>Summary</h3><p>You searched for: <a href='?search=false&%2338%3Bm=lookup&%2338%3Bformat=json&%2338%3Bsuperseeker=20%2C-119332%2F9&%2338%3BsearchButton=search'><span class="bold">superseeker=20,-119332/9</span></a></p><p>Your search produced exactly one match </p></div><div class='cy-result clearfix'><div class='cy-result-number'><p>1</p></div><div class='cy-result-content'><p class='cy-info'> New Number: 4.72&nbsp;|&nbsp; AESZ: 361 &nbsp;|&nbsp; Superseeker: <strong>20 -119332/9</strong> &nbsp;|&nbsp; Hash: f55eaa640956f064f5230c04d8173d60 &nbsp;</p><p>Degree: <a href="?m=lookup&search=true&format=json&degz=4">4</a></p><p class='cy-operator mathjax-out'>\(\theta^4-2^{2} x\left(80\theta^4+88\theta^3+67\theta^2+23\theta+3\right)+2^{4} 3 x^{2}\left(928\theta^4+2080\theta^3+2176\theta^2+972\theta+153\right)-2^{10} 3^{2} x^{3}\left(272\theta^4+648\theta^3+511\theta^2+162\theta+18\right)+2^{12} 3^{6} x^{4}\left((2\theta+1)^4\right)\)</p><a href='javascript:var garbage=prompt("Press Ctrl-C (or Cmd-C on Mac) to copy the expression ","[X^4, -12-92*X-268*X^2-352*X^3-320*X^4, 7344+46656*X+104448*X^2+99840*X^3+44544*X^4, -165888-1492992*X-4709376*X^2-5971968*X^3-2506752*X^4, 2985984*(2*X+1)^4]");' class='tiny'> Maple </a>&nbsp;<a class='tiny' href='javascript:var garbage=prompt("Press Ctrl-C (or Cmd-C on Mac) to copy LaTeX markup to your clipboard ","\\theta^4-2^{2} x\\left(80\\theta^4+88\\theta^3+67\\theta^2+23\\theta+3\\right)+2^{4} 3 x^{2}\\left(928\\theta^4+2080\\theta^3+2176\\theta^2+972\\theta+153\\right)-2^{10} 3^{2} x^{3}\\left(272\\theta^4+648\\theta^3+511\\theta^2+162\\theta+18\\right)+2^{12} 3^{6} x^{4}\\left((2\\theta+1)^4\\right)");'> LaTex </a><p>Coefficients of the holomorphic solution: <a href="?m=lookup&search=true&format=json&sol=1">1</a>, <a href="?m=lookup&search=true&format=json&sol=12">12</a>, <a href="?m=lookup&search=true&format=json&sol=324">324</a>, <a href="?m=lookup&search=true&format=json&sol=-6000">-6000</a>, <a href="?m=lookup&search=true&format=json&sol=-2778300">-2778300</a>, ...</br><a class='tiny' href='https://oeis.org/search?q=12%2C324%2C-6000'> --> OEIS </a></br>Normalized instanton numbers (n<sub>0</sub>=1): <a href="?m=lookup&search=true&format=json&inst=20">20</a>, <a href="?m=lookup&search=true&format=json&inst=-139">-139</a>, <a href="?m=lookup&search=true&format=json&inst=-119332/9">-119332/9</a>, <a href="?m=lookup&search=true&format=json&inst=-462222">-462222</a>, <a href="?m=lookup&search=true&format=json&inst=-2113440">-2113440</a>, ...&nbsp;;&nbsp;Common denominator:...</p><h4>Discriminant</h4><p class='discriminant mathjax-out'>\((20736z^2-224z+1)(-1+48z)^2\)</p><h4>Local exponents</h4><p><table class='mathjax-out'><tr><th>\(0\)</th><th>\(s_1\)</th><th>\(s_2\)</th><th>\(\frac{ 7}{ 1296}-\frac{ 1}{ 324}\sqrt{ 2}I\)</th><th>\(\frac{ 7}{ 1296}+\frac{ 1}{ 324}\sqrt{ 2}I\)</th><th>\(\frac{ 1}{ 48}\)</th><th>\(\infty\)</th></tr><tr><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,0,0,0'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,3,4'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=1/2,1/2,1/2,1/2'>\(\frac{ 1}{ 2}\)</a></td></tr><tr><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,0,0,0'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(1\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(1\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(1\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(1\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,3,4'>\(1\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=1/2,1/2,1/2,1/2'>\(\frac{ 1}{ 2}\)</a></td></tr><tr><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,0,0,0'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(1\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(1\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(1\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(1\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,3,4'>\(3\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=1/2,1/2,1/2,1/2'>\(\frac{ 1}{ 2}\)</a></td></tr><tr><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,0,0,0'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(2\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(2\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(2\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(2\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,3,4'>\(4\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=1/2,1/2,1/2,1/2'>\(\frac{ 1}{ 2}\)</a></td></tr></table></p><p><h4>Note:</h4>Sporadic Operator. There is a second MUM-point hiding at infinity, corresponding to Operator AESZ 362/4.73</p><div id='cy-result-1' style='display: none;'><p style="margin-top:0;">Integral instantons: ,...<br/>Coefficients of the Yukawa coupling: 1, 20, -1092, -357976, -29583300, -264179980, 233877876984, 29702873514488,...<br/>Coefficients of the q-coordinate : 0, 1, -44, 1902, -14192, 942453, -28814376, -3593659182,...<br/></p><table><tr><th></th><th>Gopakumar-Vafa invariants</th></tr><tr><td>g=0</td><td style='text-align: left;'>,...</td></tr><tr><td>g=1</td><td style='text-align: left;'>,...</td></tr><tr><td>g=2</td><td style='text-align: left;'>,...</td></tr></table><p>No topological data</p><div class='clearfix'><h4>Monodromy (with respect to Frobenius basis)</h4></div><div class='clearfix'><h4>Basis of the Doran-Morgan lattice</h4></div></div><p class="cy-bottom-menu"> Show <a id="show-cy-result-1" class="capture" href=""> more... </a>&nbsp;or download as&nbsp;&nbsp;<a class='inactive' href='javascript:alert("to do");'> plain text </a>&nbsp;|&nbsp;<a class='inactive' href='javascript:alert("to do");'> PDF </a>&nbsp;|&nbsp;<a href='javascript:var garbage=prompt("Press Ctrl-C (or Cmd-C on Mac) to copy the expression ","[X^4, -12-92*X-268*X^2-352*X^3-320*X^4, 7344+46656*X+104448*X^2+99840*X^3+44544*X^4, -165888-1492992*X-4709376*X^2-5971968*X^3-2506752*X^4, 2985984*(2*X+1)^4]");'> Maple </a>&nbsp;|&nbsp;<a class='' href='javascript:var garbage=prompt("Press Ctrl-C (or Cmd-C on Mac) to copy LaTeX markup to your clipboard ","\\theta^4-2^{2} x\\left(80\\theta^4+88\\theta^3+67\\theta^2+23\\theta+3\\right)+2^{4} 3 x^{2}\\left(928\\theta^4+2080\\theta^3+2176\\theta^2+972\\theta+153\\right)-2^{10} 3^{2} x^{3}\\left(272\\theta^4+648\\theta^3+511\\theta^2+162\\theta+18\\right)+2^{12} 3^{6} x^{4}\\left((2\\theta+1)^4\\right)");'> LaTex </a>&nbsp;</p><script>$("#show-cy-result-1").click(function(){$("#cy-result-1").toggle(500);if($("#show-cy-result-1").text()==" more... "){$("#show-cy-result-1").text(" less ");} else { $("#show-cy-result-1").text(" more... ");} return false;});</script></div></div><div id='summary' class='padding'></p></div>
+        </div> <!-- page -->
+        <div id="footer" class="padding">
+            <p style="margin:13px !important;">Calabi-Yau Operators Database:
+            <a href="/">https://cydb.mathematik.uni-mainz.de</a><br>
+            &copy; Duco van Straten, Johannes Gutenberg University, Mainz<br>
+            &nbsp; &nbsp; Pavel Metelitsyn, Johannes Gutenberg University, Mainz<br><br></p>
+        </div>
+    </body>
+</html>
+

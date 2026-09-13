@@ -1,0 +1,3630 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 14.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[    127647,       3622]
+NotebookOptionsPosition[    117215,       3435]
+NotebookOutlinePosition[    117639,       3452]
+CellTagsIndexPosition[    117596,       3449]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"t6", "=", 
+   RowBox[{
+    RowBox[{"-", 
+     RowBox[{"Series", "[", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         RowBox[{"QPochhammer", "[", 
+          RowBox[{"q", "^", "2"}], "]"}], "^", "3"}], 
+        RowBox[{
+         RowBox[{"QPochhammer", "[", 
+          RowBox[{"q", "^", "3"}], "]"}], "^", "9"}], 
+        RowBox[{
+         RowBox[{"QPochhammer", "[", 
+          RowBox[{"q", "^", "1"}], "]"}], "^", 
+         RowBox[{"-", "3"}]}], 
+        RowBox[{
+         RowBox[{
+          RowBox[{"QPochhammer", "[", 
+           RowBox[{"q", "^", "6"}], "]"}], "^", 
+          RowBox[{"-", "9"}]}], "/", "q"}]}], ",", 
+       RowBox[{"{", 
+        RowBox[{"q", ",", "0", ",", "150"}], "}"}]}], "]"}]}], "//", 
+    "Normal"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"t6", "=", 
+   RowBox[{
+    RowBox[{"-", "3"}], "-", 
+    FractionBox["1", "q"], "-", 
+    RowBox[{"6", " ", "q"}], "-", 
+    RowBox[{"4", " ", 
+     SuperscriptBox["q", "2"]}], "+", 
+    RowBox[{"3", " ", 
+     SuperscriptBox["q", "3"]}], "+", 
+    RowBox[{"12", " ", 
+     SuperscriptBox["q", "4"]}], "+", 
+    RowBox[{"8", " ", 
+     SuperscriptBox["q", "5"]}], "-", 
+    RowBox[{"12", " ", 
+     SuperscriptBox["q", "6"]}], "-", 
+    RowBox[{"30", " ", 
+     SuperscriptBox["q", "7"]}], "-", 
+    RowBox[{"20", " ", 
+     SuperscriptBox["q", "8"]}], "+", 
+    RowBox[{"30", " ", 
+     SuperscriptBox["q", "9"]}], "+", 
+    RowBox[{"72", " ", 
+     SuperscriptBox["q", "10"]}], "+", 
+    RowBox[{"46", " ", 
+     SuperscriptBox["q", "11"]}], "-", 
+    RowBox[{"60", " ", 
+     SuperscriptBox["q", "12"]}], "-", 
+    RowBox[{"156", " ", 
+     SuperscriptBox["q", "13"]}], "-", 
+    RowBox[{"96", " ", 
+     SuperscriptBox["q", "14"]}], "+", 
+    RowBox[{"117", " ", 
+     SuperscriptBox["q", "15"]}], "+", 
+    RowBox[{"300", " ", 
+     SuperscriptBox["q", "16"]}], "+", 
+    RowBox[{"188", " ", 
+     SuperscriptBox["q", "17"]}], "-", 
+    RowBox[{"228", " ", 
+     SuperscriptBox["q", "18"]}], "-", 
+    RowBox[{"552", " ", 
+     SuperscriptBox["q", "19"]}], "-", 
+    RowBox[{"344", " ", 
+     SuperscriptBox["q", "20"]}], "+", 
+    RowBox[{"420", " ", 
+     SuperscriptBox["q", "21"]}], "+", 
+    RowBox[{"1008", " ", 
+     SuperscriptBox["q", "22"]}], "+", 
+    RowBox[{"603", " ", 
+     SuperscriptBox["q", "23"]}], "-", 
+    RowBox[{"732", " ", 
+     SuperscriptBox["q", "24"]}], "-", 
+    RowBox[{"1770", " ", 
+     SuperscriptBox["q", "25"]}], "-", 
+    RowBox[{"1048", " ", 
+     SuperscriptBox["q", "26"]}], "+", 
+    RowBox[{"1245", " ", 
+     SuperscriptBox["q", "27"]}], "+", 
+    RowBox[{"2976", " ", 
+     SuperscriptBox["q", "28"]}], "+", 
+    RowBox[{"1776", " ", 
+     SuperscriptBox["q", "29"]}], "-", 
+    RowBox[{"2088", " ", 
+     SuperscriptBox["q", "30"]}], "-", 
+    RowBox[{"4908", " ", 
+     SuperscriptBox["q", "31"]}], "-", 
+    RowBox[{"2900", " ", 
+     SuperscriptBox["q", "32"]}], "+", 
+    RowBox[{"3420", " ", 
+     SuperscriptBox["q", "33"]}], "+", 
+    RowBox[{"7992", " ", 
+     SuperscriptBox["q", "34"]}], "+", 
+    RowBox[{"4658", " ", 
+     SuperscriptBox["q", "35"]}], "-", 
+    RowBox[{"5460", " ", 
+     SuperscriptBox["q", "36"]}], "-", 
+    RowBox[{"12756", " ", 
+     SuperscriptBox["q", "37"]}], "-", 
+    RowBox[{"7408", " ", 
+     SuperscriptBox["q", "38"]}], "+", 
+    RowBox[{"8583", " ", 
+     SuperscriptBox["q", "39"]}], "+", 
+    RowBox[{"19944", " ", 
+     SuperscriptBox["q", "40"]}], "+", 
+    RowBox[{"11564", " ", 
+     SuperscriptBox["q", "41"]}], "-", 
+    RowBox[{"13344", " ", 
+     SuperscriptBox["q", "42"]}], "-", 
+    RowBox[{"30756", " ", 
+     SuperscriptBox["q", "43"]}], "-", 
+    RowBox[{"17744", " ", 
+     SuperscriptBox["q", "44"]}], "+", 
+    RowBox[{"20448", " ", 
+     SuperscriptBox["q", "45"]}], "+", 
+    RowBox[{"46944", " ", 
+     SuperscriptBox["q", "46"]}], "+", 
+    RowBox[{"26916", " ", 
+     SuperscriptBox["q", "47"]}], "-", 
+    RowBox[{"30876", " ", 
+     SuperscriptBox["q", "48"]}], "-", 
+    RowBox[{"70758", " ", 
+     SuperscriptBox["q", "49"]}], "-", 
+    RowBox[{"40412", " ", 
+     SuperscriptBox["q", "50"]}], "+", 
+    RowBox[{"46116", " ", 
+     SuperscriptBox["q", "51"]}], "+", 
+    RowBox[{"105288", " ", 
+     SuperscriptBox["q", "52"]}], "+", 
+    RowBox[{"60016", " ", 
+     SuperscriptBox["q", "53"]}], "-", 
+    RowBox[{"68268", " ", 
+     SuperscriptBox["q", "54"]}], "-", 
+    RowBox[{"155142", " ", 
+     SuperscriptBox["q", "55"]}], "-", 
+    RowBox[{"88160", " ", 
+     SuperscriptBox["q", "56"]}], "+", 
+    RowBox[{"100068", " ", 
+     SuperscriptBox["q", "57"]}], "+", 
+    RowBox[{"226728", " ", 
+     SuperscriptBox["q", "58"]}], "+", 
+    RowBox[{"128312", " ", 
+     SuperscriptBox["q", "59"]}], "-", 
+    RowBox[{"145224", " ", 
+     SuperscriptBox["q", "60"]}], "-", 
+    RowBox[{"328404", " ", 
+     SuperscriptBox["q", "61"]}], "-", 
+    RowBox[{"185344", " ", 
+     SuperscriptBox["q", "62"]}], "+", 
+    RowBox[{"209049", " ", 
+     SuperscriptBox["q", "63"]}], "+", 
+    RowBox[{"471468", " ", 
+     SuperscriptBox["q", "64"]}], "+", 
+    RowBox[{"265600", " ", 
+     SuperscriptBox["q", "65"]}], "-", 
+    RowBox[{"298800", " ", 
+     SuperscriptBox["q", "66"]}], "-", 
+    RowBox[{"671808", " ", 
+     SuperscriptBox["q", "67"]}], "-", 
+    RowBox[{"377512", " ", 
+     SuperscriptBox["q", "68"]}], "+", 
+    RowBox[{"423936", " ", 
+     SuperscriptBox["q", "69"]}], "+", 
+    RowBox[{"950976", " ", 
+     SuperscriptBox["q", "70"]}], "+", 
+    RowBox[{"532915", " ", 
+     SuperscriptBox["q", "71"]}], "-", 
+    RowBox[{"597108", " ", 
+     SuperscriptBox["q", "72"]}], "-", 
+    RowBox[{"1337052", " ", 
+     SuperscriptBox["q", "73"]}], "-", 
+    RowBox[{"747704", " ", 
+     SuperscriptBox["q", "74"]}], "+", 
+    RowBox[{"835671", " ", 
+     SuperscriptBox["q", "75"]}], "+", 
+    RowBox[{"1867344", " ", 
+     SuperscriptBox["q", "76"]}], "+", 
+    RowBox[{"1042448", " ", 
+     SuperscriptBox["q", "77"]}], "-", 
+    RowBox[{"1162824", " ", 
+     SuperscriptBox["q", "78"]}], "-", 
+    RowBox[{"2592570", " ", 
+     SuperscriptBox["q", "79"]}], "-", 
+    RowBox[{"1444504", " ", 
+     SuperscriptBox["q", "80"]}], "+", 
+    RowBox[{"1608690", " ", 
+     SuperscriptBox["q", "81"]}], "+", 
+    RowBox[{"3580056", " ", 
+     SuperscriptBox["q", "82"]}], "+", 
+    RowBox[{"1990666", " ", 
+     SuperscriptBox["q", "83"]}], "-", 
+    RowBox[{"2212896", " ", 
+     SuperscriptBox["q", "84"]}], "-", 
+    RowBox[{"4917024", " ", 
+     SuperscriptBox["q", "85"]}], "-", 
+    RowBox[{"2729360", " ", 
+     SuperscriptBox["q", "86"]}], "+", 
+    RowBox[{"3028392", " ", 
+     SuperscriptBox["q", "87"]}], "+", 
+    RowBox[{"6717744", " ", 
+     SuperscriptBox["q", "88"]}], "+", 
+    RowBox[{"3723364", " ", 
+     SuperscriptBox["q", "89"]}], "-", 
+    RowBox[{"4124664", " ", 
+     SuperscriptBox["q", "90"]}], "-", 
+    RowBox[{"9133692", " ", 
+     SuperscriptBox["q", "91"]}], "-", 
+    RowBox[{"5054496", " ", 
+     SuperscriptBox["q", "92"]}], "+", 
+    RowBox[{"5591292", " ", 
+     SuperscriptBox["q", "93"]}], "+", 
+    RowBox[{"12362688", " ", 
+     SuperscriptBox["q", "94"]}], "+", 
+    RowBox[{"6830339", " ", 
+     SuperscriptBox["q", "95"]}], "-", 
+    RowBox[{"7544604", " ", 
+     SuperscriptBox["q", "96"]}], "-", 
+    RowBox[{"16659084", " ", 
+     SuperscriptBox["q", "97"]}], "-", 
+    RowBox[{"9190948", " ", 
+     SuperscriptBox["q", "98"]}], "+", 
+    RowBox[{"10136844", " ", 
+     SuperscriptBox["q", "99"]}], "+", 
+    RowBox[{"22351764", " ", 
+     SuperscriptBox["q", "100"]}], "+", 
+    RowBox[{"12315856", " ", 
+     SuperscriptBox["q", "101"]}], "-", 
+    RowBox[{"13565016", " ", 
+     SuperscriptBox["q", "102"]}], "-", 
+    RowBox[{"29868852", " ", 
+     SuperscriptBox["q", "103"]}], "-", 
+    RowBox[{"16436088", " ", 
+     SuperscriptBox["q", "104"]}], "+", 
+    RowBox[{"18081000", " ", 
+     SuperscriptBox["q", "105"]}], "+", 
+    RowBox[{"39761928", " ", 
+     SuperscriptBox["q", "106"]}], "+", 
+    RowBox[{"21851096", " ", 
+     SuperscriptBox["q", "107"]}], "-", 
+    RowBox[{"24008028", " ", 
+     SuperscriptBox["q", "108"]}], "-", 
+    RowBox[{"52734252", " ", 
+     SuperscriptBox["q", "109"]}], "-", 
+    RowBox[{"28945120", " ", 
+     SuperscriptBox["q", "110"]}], "+", 
+    RowBox[{"31762671", " ", 
+     SuperscriptBox["q", "111"]}], "+", 
+    RowBox[{"69685152", " ", 
+     SuperscriptBox["q", "112"]}], "+", 
+    RowBox[{"38206404", " ", 
+     SuperscriptBox["q", "113"]}], "-", 
+    RowBox[{"41877456", " ", 
+     SuperscriptBox["q", "114"]}], "-", 
+    RowBox[{"91768356", " ", 
+     SuperscriptBox["q", "115"]}], "-", 
+    RowBox[{"50257528", " ", 
+     SuperscriptBox["q", "116"]}], "+", 
+    RowBox[{"55027644", " ", 
+     SuperscriptBox["q", "117"]}], "+", 
+    RowBox[{"120453552", " ", 
+     SuperscriptBox["q", "118"]}], "+", 
+    RowBox[{"65893847", " ", 
+     SuperscriptBox["q", "119"]}], "-", 
+    RowBox[{"72070920", " ", 
+     SuperscriptBox["q", "120"]}], "-", 
+    RowBox[{"157599294", " ", 
+     SuperscriptBox["q", "121"]}], "-", 
+    RowBox[{"86124632", " ", 
+     SuperscriptBox["q", "122"]}], "+", 
+    RowBox[{"94098762", " ", 
+     SuperscriptBox["q", "123"]}], "+", 
+    RowBox[{"205558656", " ", 
+     SuperscriptBox["q", "124"]}], "+", 
+    RowBox[{"112223312", " ", 
+     SuperscriptBox["q", "125"]}], "-", 
+    RowBox[{"122492256", " ", 
+     SuperscriptBox["q", "126"]}], "-", 
+    RowBox[{"267315294", " ", 
+     SuperscriptBox["q", "127"]}], "-", 
+    RowBox[{"145797204", " ", 
+     SuperscriptBox["q", "128"]}], "+", 
+    RowBox[{"158988732", " ", 
+     SuperscriptBox["q", "129"]}], "+", 
+    RowBox[{"346632624", " ", 
+     SuperscriptBox["q", "130"]}], "+", 
+    RowBox[{"188876716", " ", 
+     SuperscriptBox["q", "131"]}], "-", 
+    RowBox[{"205774704", " ", 
+     SuperscriptBox["q", "132"]}], "-", 
+    RowBox[{"448232784", " ", 
+     SuperscriptBox["q", "133"]}], "-", 
+    RowBox[{"244015920", " ", 
+     SuperscriptBox["q", "134"]}], "+", 
+    RowBox[{"265603896", " ", 
+     SuperscriptBox["q", "135"]}], "+", 
+    RowBox[{"578042136", " ", 
+     SuperscriptBox["q", "136"]}], "+", 
+    RowBox[{"314411452", " ", 
+     SuperscriptBox["q", "137"]}], "-", 
+    RowBox[{"341929440", " ", 
+     SuperscriptBox["q", "138"]}], "-", 
+    RowBox[{"743500992", " ", 
+     SuperscriptBox["q", "139"]}], "-", 
+    RowBox[{"404063552", " ", 
+     SuperscriptBox["q", "140"]}], "+", 
+    RowBox[{"439062840", " ", 
+     SuperscriptBox["q", "141"]}], "+", 
+    RowBox[{"953913888", " ", 
+     SuperscriptBox["q", "142"]}], "+", 
+    RowBox[{"517980379", " ", 
+     SuperscriptBox["q", "143"]}], "-", 
+    RowBox[{"562386228", " ", 
+     SuperscriptBox["q", "144"]}], "-", 
+    RowBox[{"1220870664", " ", 
+     SuperscriptBox["q", "145"]}], "-", 
+    RowBox[{"662408168", " ", 
+     SuperscriptBox["q", "146"]}], "+", 
+    RowBox[{"718617645", " ", 
+     SuperscriptBox["q", "147"]}], "+", 
+    RowBox[{"1558802472", " ", 
+     SuperscriptBox["q", "148"]}], "+", 
+    RowBox[{"845108520", " ", 
+     SuperscriptBox["q", "149"]}], "-", 
+    RowBox[{"916114836", " ", 
+     SuperscriptBox["q", "150"]}]}]}], ";"}]}], "Input",
+ CellChangeTimes->{{3.965453890432394*^9, 3.965453890556267*^9}, {
+  3.9654539399970646`*^9, 3.965453967491379*^9}},
+ CellLabel->
+  "In[1377]:=",ExpressionUUID->"3a557f3c-5504-c147-bd54-bffd75728762"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{"Series", "[", 
+  RowBox[{
+   RowBox[{"27", 
+    RowBox[{
+     RowBox[{"t6", "^", "2"}], "/", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{"4", "-", "t6"}], ")"}], "^", "3"}]}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"q", ",", "0", ",", "10"}], "}"}]}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{"Series", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"c", "[", "q", "]"}], "^", "3"}], "/", 
+    RowBox[{
+     RowBox[{"a", "[", "q", "]"}], "^", "3"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"q", ",", "0", ",", "10"}], "}"}]}], "]"}]}], "Input",
+ CellChangeTimes->{{3.965453821389633*^9, 3.9654538787711086`*^9}, {
+  3.9654539189833775`*^9, 3.9654539532513313`*^9}, {3.9654539894663963`*^9, 
+  3.9654540414543934`*^9}},
+ CellLabel->
+  "In[1386]:=",ExpressionUUID->"2cf8c78c-aa22-7140-af4b-45e1fca65d61"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{
+   RowBox[{"27", " ", "q"}], "-", 
+   RowBox[{"405", " ", 
+    SuperscriptBox["q", "2"]}], "+", 
+   RowBox[{"4617", " ", 
+    SuperscriptBox["q", "3"]}], "-", 
+   RowBox[{"45333", " ", 
+    SuperscriptBox["q", "4"]}], "+", 
+   RowBox[{"406458", " ", 
+    SuperscriptBox["q", "5"]}], "-", 
+   RowBox[{"3428487", " ", 
+    SuperscriptBox["q", "6"]}], "+", 
+   RowBox[{"27673704", " ", 
+    SuperscriptBox["q", "7"]}], "-", 
+   RowBox[{"216059157", " ", 
+    SuperscriptBox["q", "8"]}], "+", 
+   RowBox[{"1643453955", " ", 
+    SuperscriptBox["q", "9"]}], "-", 
+   RowBox[{"12241539558", " ", 
+    SuperscriptBox["q", "10"]}], "+", 
+   InterpretationBox[
+    SuperscriptBox[
+     RowBox[{"O", "[", "q", "]"}], "11"],
+    SeriesData[$CellContext`q, 0, {}, 1, 11, 1],
+    Editable->False]}],
+  SeriesData[$CellContext`q, 0, {27, -405, 4617, -45333, 406458, -3428487, 
+   27673704, -216059157, 1643453955, -12241539558}, 1, 11, 1],
+  Editable->False]], "Output",
+ CellChangeTimes->{{3.965453848575428*^9, 3.965454042345211*^9}},
+ CellLabel->
+  "Out[1386]=",ExpressionUUID->"175105ac-c22b-2043-bbae-da469ab59aca"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{
+   RowBox[{"27", " ", "q"}], "-", 
+   RowBox[{"405", " ", 
+    SuperscriptBox["q", "2"]}], "+", 
+   RowBox[{"4617", " ", 
+    SuperscriptBox["q", "3"]}], "-", 
+   RowBox[{"45333", " ", 
+    SuperscriptBox["q", "4"]}], "+", 
+   RowBox[{"406458", " ", 
+    SuperscriptBox["q", "5"]}], "-", 
+   RowBox[{"3428487", " ", 
+    SuperscriptBox["q", "6"]}], "+", 
+   RowBox[{"27673704", " ", 
+    SuperscriptBox["q", "7"]}], "-", 
+   RowBox[{"216059157", " ", 
+    SuperscriptBox["q", "8"]}], "+", 
+   RowBox[{"1643453955", " ", 
+    SuperscriptBox["q", "9"]}], "-", 
+   RowBox[{"12241539558", " ", 
+    SuperscriptBox["q", "10"]}], "+", 
+   InterpretationBox[
+    SuperscriptBox[
+     RowBox[{"O", "[", "q", "]"}], "11"],
+    SeriesData[$CellContext`q, 0, {}, 1, 11, 1],
+    Editable->False]}],
+  SeriesData[$CellContext`q, 0, {27, -405, 4617, -45333, 406458, -3428487, 
+   27673704, -216059157, 1643453955, -12241539558}, 1, 11, 1],
+  Editable->False]], "Output",
+ CellChangeTimes->{{3.965453848575428*^9, 3.965454042361372*^9}},
+ CellLabel->
+  "Out[1387]=",ExpressionUUID->"a872c592-0273-2542-a40d-a87ba0ed2d32"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"CoefficientList", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"Series", "[", 
+     RowBox[{
+      RowBox[{"3", 
+       RowBox[{"f18", "/", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"a", "[", 
+            RowBox[{"q", "^", "3"}], "]"}], "^", "2"}], "*", "q", "*", 
+          RowBox[{
+           RowBox[{"D", "[", 
+            RowBox[{
+             RowBox[{"t6", "/.", 
+              RowBox[{"{", 
+               RowBox[{"q", "->", 
+                RowBox[{"q", "^", "3"}]}], "}"}]}], ",", "q"}], "]"}], "/", 
+           RowBox[{"(", 
+            RowBox[{"t6", "/.", 
+             RowBox[{"{", 
+              RowBox[{"q", "->", 
+               RowBox[{"q", "^", "3"}]}], "}"}]}], ")"}]}]}], ")"}]}]}], ",", 
+      RowBox[{"{", 
+       RowBox[{"q", ",", "0", ",", "148"}], "}"}]}], "]"}], "//", "Normal"}], 
+   ",", "q"}], "]"}]], "Input",
+ CellChangeTimes->{{3.9654541383943214`*^9, 3.9654541516035633`*^9}, {
+  3.9654543238529243`*^9, 3.9654543454333916`*^9}, {3.9654544365760193`*^9, 
+  3.9654544404404335`*^9}, {3.965455031713249*^9, 3.965455032738884*^9}},
+ CellLabel->
+  "In[1397]:=",ExpressionUUID->"90187a4f-e2a1-7044-aa43-3ad72c5ff3ae"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"0", ",", 
+   RowBox[{"-", "1"}], ",", 
+   RowBox[{"-", "2"}], ",", "0", ",", "5", ",", "24", ",", "0", ",", 
+   RowBox[{"-", "32"}], ",", 
+   RowBox[{"-", "230"}], ",", "0", ",", "198", ",", "1920", ",", "0", ",", 
+   RowBox[{"-", "1214"}], ",", 
+   RowBox[{"-", "14896"}], ",", "0", ",", "7445", ",", "110520", ",", "0", 
+   ",", 
+   RowBox[{"-", "45668"}], ",", 
+   RowBox[{"-", "795396"}], ",", "0", ",", "280116", ",", "5599392", ",", "0",
+    ",", 
+   RowBox[{"-", "1718143"}], ",", 
+   RowBox[{"-", "38765356"}], ",", "0", ",", "10538584", ",", "264888408", 
+   ",", "0", ",", 
+   RowBox[{"-", "64640600"}], ",", 
+   RowBox[{"-", "1791051542"}], ",", "0", ",", "396486522", ",", 
+   "12005843232", ",", "0", ",", 
+   RowBox[{"-", "2431932302"}], ",", 
+   RowBox[{"-", "79897061560"}], ",", "0", ",", "14916761190", ",", 
+   "528442162008", ",", "0", ",", 
+   RowBox[{"-", "91495048604"}], ",", 
+   RowBox[{"-", "3476702669496"}], ",", "0", ",", "561203857224", ",", 
+   "22768909108896", ",", "0", ",", 
+   RowBox[{"-", "3442260255465"}], ",", 
+   RowBox[{"-", "148513870666382"}], ",", "0", ",", "21113817223198", ",", 
+   "965261012538744", ",", "0", ",", 
+   RowBox[{"-", "129505977075816"}], ",", 
+   RowBox[{"-", "6253813963843792"}], ",", "0", ",", "794351770741710", ",", 
+   "40402726428868512", ",", "0", ",", 
+   RowBox[{"-", "4872321339355382"}], ",", 
+   RowBox[{"-", "260353723403822848"}], ",", "0", ",", "29885393484766997", 
+   ",", "1673820939829346256", ",", "0", ",", 
+   RowBox[{"-", "183308259355799012"}], ",", 
+   RowBox[{"-", "10738332577352345148"}], ",", "0", ",", 
+   "1124359228034935632", ",", "68758475191180774560", ",", "0", ",", 
+   RowBox[{"-", "6896490524267932514"}], ",", 
+   RowBox[{"-", "439487252732640701020"}], ",", "0", ",", 
+   "42301055005740181324", ",", "2804515877325523176384", ",", "0", ",", 
+   RowBox[{"-", "259462294380314597192"}], ",", 
+   RowBox[{"-", "17869609101015460993908"}], ",", "0", ",", 
+   "1591465796679579970626", ",", "113701383059987118482112", ",", "0", ",", 
+   RowBox[{"-", "9761585543865177956532"}], ",", 
+   RowBox[{"-", "722525047128751705154056"}], ",", "0", ",", 
+   "59874709547014335426420", ",", "4585799355337257873886008", ",", "0", ",", 
+   RowBox[{"-", "367253949394764790907296"}], ",", 
+   RowBox[{"-", "29072800777440467383829040"}], ",", "0", ",", 
+   "2252628269372173519813392", ",", "184119482647456493122850880", ",", "0", 
+   ",", 
+   RowBox[{"-", "13816962699345196567408202"}], ",", 
+   RowBox[{"-", "1164882501346326271671131538"}], ",", "0", ",", 
+   "84749206440663330914683695", ",", "7363086187509118802596565538", ",", 
+   "0", ",", 
+   RowBox[{"-", "519826835217739670594015532"}], ",", 
+   RowBox[{"-", "46500396114283315330025509998"}], ",", "0", ",", 
+   "3188465709135388864766690682", ",", "293422920626965864320576522684", ",",
+    "0", ",", 
+   RowBox[{"-", "19557115734653980009638763620"}], ",", 
+   RowBox[{"-", "1850085735704162317636738351944"}], ",", "0", ",", 
+   "119957625626266177754033794434", ",", "11656504485896030416329116332302", 
+   ",", "0", ",", 
+   RowBox[{"-", "735784976738341539766509248532"}], ",", 
+   RowBox[{"-", "73390572103007840195730475879560"}], ",", "0", ",", 
+   "4513089761217315916020534849792", ",", 
+   "461767306906752017085362612728296", ",", "0", ",", 
+   RowBox[{"-", "27681972093387538389790600023996"}], ",", 
+   RowBox[{"-", "2903564096033515622439786378816672"}], ",", "0", ",", 
+   "169793117248435712560298752417185", ",", 
+   "18246446321554959554259648071956440", ",", "0", ",", 
+   RowBox[{"-", "1041461300794666285759392475243752"}], ",", 
+   RowBox[{"-", "114597773171231481104099944903705650"}], ",", "0", ",", 
+   "6388018893992660143697539825480170", ",", 
+   "719343928418129099528188607515525284", ",", "0", ",", 
+   RowBox[{"-", "39182238801259734546628577410574640"}], ",", 
+   RowBox[{"-", "4513050935213499817077386087997806112"}], ",", "0", ",", 
+   "240332388328203320567380324086962349", ",", 
+   "28300046944985518907851022274919665714", ",", "0", ",", 
+   RowBox[{"-", "1474128550247141799609869427521292000"}], ",", 
+   RowBox[{"-", "177376758564292552421336104232444156622"}], ",", "0", ",", 
+   "9041873206395166576464650225707381728", ",", 
+   "1111239535986024859046896022869091325576", ",", "0", ",", 
+   RowBox[{"-", "55460204652314939433834540331890929376"}], ",", 
+   RowBox[{"-", "6958702916633941740356292957454498502580"}], ",", "0", ",", 
+   "340176668027281027846068199192785339369"}], "}"}]], "Output",
+ CellChangeTimes->{{3.9654541485348682`*^9, 3.965454152097191*^9}, {
+   3.9654543413143234`*^9, 3.965454345847582*^9}, {3.9654544379116726`*^9, 
+   3.965454440741337*^9}, 3.9654550333650208`*^9},
+ CellLabel->
+  "Out[1397]=",ExpressionUUID->"626768e0-8ea0-c243-a65c-3f4fd3e41a7a"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"CoefficientList", "[", 
+  RowBox[{"t6", ",", "q"}], "]"}]], "Input",
+ CellChangeTimes->{{3.9654541644917316`*^9, 3.9654541827086926`*^9}},
+ CellLabel->
+  "In[1392]:=",ExpressionUUID->"0753c6f8-0c45-1e47-8034-e14c49c32876"],
+
+Cell[BoxData[
+ TemplateBox[{
+  "CoefficientList", "poly", 
+   "\"\\!\\(\\*RowBox[{RowBox[{\\\"-\\\", \\\"3\\\"}], \\\"-\\\", \
+FractionBox[\\\"1\\\", \\\"q\\\"], \\\"-\\\", RowBox[{\\\"6\\\", \\\" \\\", \
+\\\"q\\\"}], \\\"-\\\", RowBox[{\\\"4\\\", \\\" \\\", \
+SuperscriptBox[\\\"q\\\", \\\"2\\\"]}], \\\"+\\\", RowBox[{\\\"3\\\", \\\" \\\
+\", SuperscriptBox[\\\"q\\\", \\\"3\\\"]}], \\\"+\\\", RowBox[{\\\"12\\\", \\\
+\" \\\", SuperscriptBox[\\\"q\\\", \\\"4\\\"]}], \\\"+\\\", \
+RowBox[{\\\"8\\\", \\\" \\\", SuperscriptBox[\\\"q\\\", \\\"5\\\"]}], \\\"-\\\
+\", RowBox[{\\\"12\\\", \\\" \\\", SuperscriptBox[\\\"q\\\", \\\"6\\\"]}], \\\
+\"-\\\", RowBox[{\\\"30\\\", \\\" \\\", SuperscriptBox[\\\"q\\\", \
+\\\"7\\\"]}], \\\"-\\\", RowBox[{\\\"20\\\", \\\" \\\", \
+SuperscriptBox[\\\"q\\\", \\\"8\\\"]}], \\\"+\\\", \
+RowBox[{\\\"\[LeftSkeleton]\\\", \\\"142\\\", \\\"\[RightSkeleton]\\\"}]}]\\) \
+\:4e0d\:662f\:591a\:9879\:5f0f.\"", 2, 1392, 112, 23252244863660413766, 
+   "Local"},
+  "MessageTemplate"]], "Message", "MSG",
+ CellChangeTimes->{3.965454183038857*^9},
+ CellLabel->
+  "\:6b63\:5728\:8ba1\:7b97In[1392]:=",ExpressionUUID->"d64e487b-930b-6848-\
+9d6a-f333a77f8066"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"-", "3"}], "-", 
+    FractionBox["1", "q"]}], ",", 
+   RowBox[{"-", "6"}], ",", 
+   RowBox[{"-", "4"}], ",", "3", ",", "12", ",", "8", ",", 
+   RowBox[{"-", "12"}], ",", 
+   RowBox[{"-", "30"}], ",", 
+   RowBox[{"-", "20"}], ",", "30", ",", "72", ",", "46", ",", 
+   RowBox[{"-", "60"}], ",", 
+   RowBox[{"-", "156"}], ",", 
+   RowBox[{"-", "96"}], ",", "117", ",", "300", ",", "188", ",", 
+   RowBox[{"-", "228"}], ",", 
+   RowBox[{"-", "552"}], ",", 
+   RowBox[{"-", "344"}], ",", "420", ",", "1008", ",", "603", ",", 
+   RowBox[{"-", "732"}], ",", 
+   RowBox[{"-", "1770"}], ",", 
+   RowBox[{"-", "1048"}], ",", "1245", ",", "2976", ",", "1776", ",", 
+   RowBox[{"-", "2088"}], ",", 
+   RowBox[{"-", "4908"}], ",", 
+   RowBox[{"-", "2900"}], ",", "3420", ",", "7992", ",", "4658", ",", 
+   RowBox[{"-", "5460"}], ",", 
+   RowBox[{"-", "12756"}], ",", 
+   RowBox[{"-", "7408"}], ",", "8583", ",", "19944", ",", "11564", ",", 
+   RowBox[{"-", "13344"}], ",", 
+   RowBox[{"-", "30756"}], ",", 
+   RowBox[{"-", "17744"}], ",", "20448", ",", "46944", ",", "26916", ",", 
+   RowBox[{"-", "30876"}], ",", 
+   RowBox[{"-", "70758"}], ",", 
+   RowBox[{"-", "40412"}], ",", "46116", ",", "105288", ",", "60016", ",", 
+   RowBox[{"-", "68268"}], ",", 
+   RowBox[{"-", "155142"}], ",", 
+   RowBox[{"-", "88160"}], ",", "100068", ",", "226728", ",", "128312", ",", 
+   RowBox[{"-", "145224"}], ",", 
+   RowBox[{"-", "328404"}], ",", 
+   RowBox[{"-", "185344"}], ",", "209049", ",", "471468", ",", "265600", ",", 
+   RowBox[{"-", "298800"}], ",", 
+   RowBox[{"-", "671808"}], ",", 
+   RowBox[{"-", "377512"}], ",", "423936", ",", "950976", ",", "532915", ",", 
+   RowBox[{"-", "597108"}], ",", 
+   RowBox[{"-", "1337052"}], ",", 
+   RowBox[{"-", "747704"}], ",", "835671", ",", "1867344", ",", "1042448", 
+   ",", 
+   RowBox[{"-", "1162824"}], ",", 
+   RowBox[{"-", "2592570"}], ",", 
+   RowBox[{"-", "1444504"}], ",", "1608690", ",", "3580056", ",", "1990666", 
+   ",", 
+   RowBox[{"-", "2212896"}], ",", 
+   RowBox[{"-", "4917024"}], ",", 
+   RowBox[{"-", "2729360"}], ",", "3028392", ",", "6717744", ",", "3723364", 
+   ",", 
+   RowBox[{"-", "4124664"}], ",", 
+   RowBox[{"-", "9133692"}], ",", 
+   RowBox[{"-", "5054496"}], ",", "5591292", ",", "12362688", ",", "6830339", 
+   ",", 
+   RowBox[{"-", "7544604"}], ",", 
+   RowBox[{"-", "16659084"}], ",", 
+   RowBox[{"-", "9190948"}], ",", "10136844", ",", "22351764", ",", 
+   "12315856", ",", 
+   RowBox[{"-", "13565016"}], ",", 
+   RowBox[{"-", "29868852"}], ",", 
+   RowBox[{"-", "16436088"}], ",", "18081000", ",", "39761928", ",", 
+   "21851096", ",", 
+   RowBox[{"-", "24008028"}], ",", 
+   RowBox[{"-", "52734252"}], ",", 
+   RowBox[{"-", "28945120"}], ",", "31762671", ",", "69685152", ",", 
+   "38206404", ",", 
+   RowBox[{"-", "41877456"}], ",", 
+   RowBox[{"-", "91768356"}], ",", 
+   RowBox[{"-", "50257528"}], ",", "55027644", ",", "120453552", ",", 
+   "65893847", ",", 
+   RowBox[{"-", "72070920"}], ",", 
+   RowBox[{"-", "157599294"}], ",", 
+   RowBox[{"-", "86124632"}], ",", "94098762", ",", "205558656", ",", 
+   "112223312", ",", 
+   RowBox[{"-", "122492256"}], ",", 
+   RowBox[{"-", "267315294"}], ",", 
+   RowBox[{"-", "145797204"}], ",", "158988732", ",", "346632624", ",", 
+   "188876716", ",", 
+   RowBox[{"-", "205774704"}], ",", 
+   RowBox[{"-", "448232784"}], ",", 
+   RowBox[{"-", "244015920"}], ",", "265603896", ",", "578042136", ",", 
+   "314411452", ",", 
+   RowBox[{"-", "341929440"}], ",", 
+   RowBox[{"-", "743500992"}], ",", 
+   RowBox[{"-", "404063552"}], ",", "439062840", ",", "953913888", ",", 
+   "517980379", ",", 
+   RowBox[{"-", "562386228"}], ",", 
+   RowBox[{"-", "1220870664"}], ",", 
+   RowBox[{"-", "662408168"}], ",", "718617645", ",", "1558802472", ",", 
+   "845108520", ",", 
+   RowBox[{"-", "916114836"}]}], "}"}]], "Output",
+ CellChangeTimes->{{3.9654541690215645`*^9, 3.965454183055311*^9}},
+ CellLabel->
+  "Out[1392]=",ExpressionUUID->"5e5ef3b3-ec7e-684f-97f7-0df56559db22"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"27", 
+  RowBox[{
+   RowBox[{"z", "^", "2"}], "/", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"4", "-", "z"}], ")"}], "^", "3"}]}]}]], "Input",
+ CellChangeTimes->{{3.965734165002535*^9, 3.9657341752970924`*^9}, 
+   3.9657342982752457`*^9},
+ CellLabel->"In[44]:=",ExpressionUUID->"031904c3-c35f-1a4e-9a98-ecfb7db87d44"],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{"27", " ", 
+   SuperscriptBox["z", "2"]}], 
+  SuperscriptBox[
+   RowBox[{"(", 
+    RowBox[{"4", "-", "z"}], ")"}], "3"]]], "Output",
+ CellChangeTimes->{{3.965734163131277*^9, 3.965734176205057*^9}, 
+   3.965734298547537*^9},
+ CellLabel->"Out[44]=",ExpressionUUID->"3fff6228-65c4-ef48-b896-b71a191ffb60"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"NIntegrate", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"Hypergeometric2F1", "[", 
+      RowBox[{
+       RowBox[{"1", "/", "3"}], ",", 
+       RowBox[{"2", "/", "3"}], ",", "1", ",", 
+       FractionBox[
+        RowBox[{"27", " ", 
+         SuperscriptBox["z", "2"]}], 
+        SuperscriptBox[
+         RowBox[{"(", 
+          RowBox[{"4", "-", "z"}], ")"}], "3"]]}], "]"}], "^", "2"}], "*", 
+    FractionBox[
+     RowBox[{"8", "+", 
+      SuperscriptBox["z", "2"], " "}], 
+     SuperscriptBox[
+      RowBox[{"(", 
+       RowBox[{"4", "-", "z"}], ")"}], "2"]], 
+    SqrtBox[
+     FractionBox["1", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"1", "-", "z"}], ")"}], "z", 
+       RowBox[{"(", 
+        RowBox[{"8", "+", "z"}], ")"}]}]]]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"z", ",", "0", ",", "1"}], "}"}], ",", 
+   RowBox[{"WorkingPrecision", "->", "40"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.9657341802298565`*^9, 3.9657343466424923`*^9}, {
+  3.965734380798332*^9, 3.9657343874503098`*^9}, {3.965735588323738*^9, 
+  3.9657356033185654`*^9}},
+ CellLabel->
+  "In[107]:=",ExpressionUUID->"10aaf884-f13a-954c-8001-f6d6e470cdba"],
+
+Cell[BoxData["1.3908313073104117318155955550440214870330528207171570865965`40.\
+"], "Output",
+ CellChangeTimes->{
+  3.9657341937173157`*^9, {3.96573422827417*^9, 3.965734254331175*^9}, {
+   3.9657343261749496`*^9, 3.9657343471653214`*^9}, {3.9657343814842663`*^9, 
+   3.965734388406725*^9}, 3.965735604303053*^9},
+ CellLabel->
+  "Out[107]=",ExpressionUUID->"55604375-349d-4e4d-8954-292aa7ab7577"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"NIntegrate", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"Hypergeometric2F1", "[", 
+      RowBox[{
+       RowBox[{"1", "/", "3"}], ",", 
+       RowBox[{"2", "/", "3"}], ",", "1", ",", 
+       FractionBox[
+        RowBox[{"27", " ", 
+         SuperscriptBox["a", "6"]}], 
+        SuperscriptBox[
+         RowBox[{"(", 
+          RowBox[{"4", "-", 
+           SuperscriptBox["a", "3"]}], ")"}], "3"]]}], "]"}], "^", "2"}], "*", 
+    FractionBox[
+     RowBox[{"3", 
+      RowBox[{"(", 
+       RowBox[{"8", "+", 
+        SuperscriptBox["a", "6"]}], ")"}], " "}], 
+     SuperscriptBox[
+      RowBox[{"(", 
+       RowBox[{"4", "-", 
+        RowBox[{"a", "^", "3"}]}], ")"}], "2"]], 
+    SqrtBox[
+     FractionBox["a", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"1", "-", 
+         RowBox[{"a", "^", "3"}]}], ")"}], 
+       RowBox[{"(", 
+        RowBox[{"8", "+", 
+         RowBox[{"a", "^", "3"}]}], ")"}]}]]]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"a", ",", "0", ",", "1"}], "}"}], ",", 
+   RowBox[{"WorkingPrecision", "->", "40"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.965735617893152*^9, 3.965735666426304*^9}, 
+   3.965735726675909*^9},
+ CellLabel->
+  "In[111]:=",ExpressionUUID->"1a6aceea-9c07-7d43-9f3d-5cc35a5b1e09"],
+
+Cell[BoxData["1.3908313073104117318155955550440214870330561961570865519793`40.\
+"], "Output",
+ CellChangeTimes->{3.9657356676826763`*^9, 3.9657357274161396`*^9},
+ CellLabel->
+  "Out[111]=",ExpressionUUID->"210e72a3-56d3-204a-9def-e19129f22c38"]
+}, Open  ]],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.96573561940926*^9, 
+  3.9657356198668423`*^9}},ExpressionUUID->"d0c64b75-cc3e-d14b-b056-\
+027876f120af"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"x", "=", 
+  RowBox[{
+   RowBox[{"q", "/", "4"}], "+", 
+   RowBox[{"Sum", "[", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"a", "[", "k", "]"}], 
+      RowBox[{"q", "^", "k"}]}], ",", 
+     RowBox[{"{", 
+      RowBox[{"k", ",", "2", ",", "5"}], "}"}]}], "]"}]}]}]], "Input",
+ CellChangeTimes->{{3.9657806169246006`*^9, 3.965780642749357*^9}},
+ CellLabel->
+  "In[134]:=",ExpressionUUID->"81e048a2-9637-4447-aad1-f0021c0ece9a"],
+
+Cell[BoxData[
+ RowBox[{
+  FractionBox["q", "4"], "+", 
+  RowBox[{
+   SuperscriptBox["q", "2"], " ", 
+   RowBox[{"a", "[", "2", "]"}]}], "+", 
+  RowBox[{
+   SuperscriptBox["q", "3"], " ", 
+   RowBox[{"a", "[", "3", "]"}]}], "+", 
+  RowBox[{
+   SuperscriptBox["q", "4"], " ", 
+   RowBox[{"a", "[", "4", "]"}]}], "+", 
+  RowBox[{
+   SuperscriptBox["q", "5"], " ", 
+   RowBox[{"a", "[", "5", "]"}]}]}]], "Output",
+ CellChangeTimes->{3.9657806429569893`*^9},
+ CellLabel->
+  "Out[134]=",ExpressionUUID->"fbea3de9-021f-0248-be4c-0f7b051896e4"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Series", "[", 
+  RowBox[{
+   RowBox[{"64", "x", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{"1", "-", "x"}], ")"}], "^", "3"}], "/", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{"1", "+", 
+        RowBox[{"8", "x"}]}], ")"}], "^", "3"}]}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"q", ",", "0", ",", "5"}], "}"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.96578064719421*^9, 3.9657806762449074`*^9}},
+ CellLabel->
+  "In[137]:=",ExpressionUUID->"71c89bbc-fa3a-2940-88d5-a30267d920cb"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{
+   RowBox[{"16", " ", "q"}], "+", 
+   RowBox[{"64", " ", 
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"-", 
+       FractionBox["27", "16"]}], "+", 
+      RowBox[{"a", "[", "2", "]"}]}], ")"}], " ", 
+    SuperscriptBox["q", "2"]}], "+", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"459", "-", 
+      RowBox[{"864", " ", 
+       RowBox[{"a", "[", "2", "]"}]}], "+", 
+      RowBox[{"64", " ", 
+       RowBox[{"a", "[", "3", "]"}]}]}], ")"}], " ", 
+    SuperscriptBox["q", "3"]}], "+", 
+   RowBox[{
+    FractionBox["1", "4"], " ", 
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"-", "6345"}], "+", 
+      RowBox[{"22032", " ", 
+       RowBox[{"a", "[", "2", "]"}]}], "-", 
+      RowBox[{"6912", " ", 
+       SuperscriptBox[
+        RowBox[{"a", "[", "2", "]"}], "2"]}], "-", 
+      RowBox[{"3456", " ", 
+       RowBox[{"a", "[", "3", "]"}]}], "+", 
+      RowBox[{"256", " ", 
+       RowBox[{"a", "[", "4", "]"}]}]}], ")"}], " ", 
+    SuperscriptBox["q", "4"]}], "+", 
+   RowBox[{
+    FractionBox["1", "2"], " ", 
+    RowBox[{"(", 
+     RowBox[{"9747", "-", 
+      RowBox[{"50760", " ", 
+       RowBox[{"a", "[", "2", "]"}]}], "+", 
+      RowBox[{"44064", " ", 
+       SuperscriptBox[
+        RowBox[{"a", "[", "2", "]"}], "2"]}], "+", 
+      RowBox[{"11016", " ", 
+       RowBox[{"a", "[", "3", "]"}]}], "-", 
+      RowBox[{"6912", " ", 
+       RowBox[{"a", "[", "2", "]"}], " ", 
+       RowBox[{"a", "[", "3", "]"}]}], "-", 
+      RowBox[{"1728", " ", 
+       RowBox[{"a", "[", "4", "]"}]}], "+", 
+      RowBox[{"128", " ", 
+       RowBox[{"a", "[", "5", "]"}]}]}], ")"}], " ", 
+    SuperscriptBox["q", "5"]}], "+", 
+   InterpretationBox[
+    SuperscriptBox[
+     RowBox[{"O", "[", "q", "]"}], "6"],
+    SeriesData[$CellContext`q, 0, {}, 1, 6, 1],
+    Editable->False]}],
+  SeriesData[$CellContext`q, 0, {
+   16, 64 (Rational[-27, 16] + $CellContext`a[2]), 459 - 
+    864 $CellContext`a[2] + 64 $CellContext`a[3], 
+    Rational[1, 4] (-6345 + 22032 $CellContext`a[2] - 
+     6912 $CellContext`a[2]^2 - 3456 $CellContext`a[3] + 
+     256 $CellContext`a[4]), 
+    Rational[1, 2] (9747 - 50760 $CellContext`a[2] + 
+     44064 $CellContext`a[2]^2 + 11016 $CellContext`a[3] - 
+     6912 $CellContext`a[2] $CellContext`a[3] - 1728 $CellContext`a[4] + 
+     128 $CellContext`a[5])}, 1, 6, 1],
+  Editable->False]], "Output",
+ CellChangeTimes->{{3.9657806678805733`*^9, 3.9657806765473537`*^9}},
+ CellLabel->
+  "Out[137]=",ExpressionUUID->"dcdd485d-f5bb-f942-829e-40dee66ef636"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"x", "=", 
+   RowBox[{"1", "+", 
+    RowBox[{"Sum", "[", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"a", "[", "k", "]"}], 
+       RowBox[{"q", "^", 
+        RowBox[{"(", 
+         RowBox[{"k", "/", "3"}], ")"}]}]}], ",", 
+      RowBox[{"{", 
+       RowBox[{"k", ",", "1", ",", "5"}], "}"}]}], "]"}]}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{"Series", "[", 
+  RowBox[{
+   RowBox[{"64", "x", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{"1", "-", "x"}], ")"}], "^", "3"}], "/", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{"1", "+", 
+        RowBox[{"8", "x"}]}], ")"}], "^", "3"}]}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"q", ",", "0", ",", "2"}], "}"}]}], "]"}]}], "Input",
+ CellChangeTimes->{{3.9657824696599865`*^9, 3.965782512892061*^9}, {
+  3.965782562638256*^9, 3.965782575255354*^9}},
+ CellLabel->
+  "In[150]:=",ExpressionUUID->"c242906f-3962-a04f-97dd-1290e34b24b3"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{
+   RowBox[{"-", 
+    RowBox[{
+     FractionBox["64", "729"], " ", 
+     SuperscriptBox[
+      RowBox[{"a", "[", "1", "]"}], "3"], " ", "q"}]}], "+", 
+   FractionBox[
+    RowBox[{"64", " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"5", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "4"]}], "-", 
+       RowBox[{"9", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "2"], " ", 
+        RowBox[{"a", "[", "2", "]"}]}]}], ")"}], " ", 
+     SuperscriptBox["q", 
+      RowBox[{"4", "/", "3"}]]}], "2187"], "-", 
+   FractionBox[
+    RowBox[{"64", " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"56", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "5"]}], "-", 
+       RowBox[{"180", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "3"], " ", 
+        RowBox[{"a", "[", "2", "]"}]}], "+", 
+       RowBox[{"81", " ", 
+        RowBox[{"a", "[", "1", "]"}], " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "2", "]"}], "2"]}], "+", 
+       RowBox[{"81", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "2"], " ", 
+        RowBox[{"a", "[", "3", "]"}]}]}], ")"}], " ", 
+     SuperscriptBox["q", 
+      RowBox[{"5", "/", "3"}]]}], "19683"], "+", 
+   FractionBox[
+    RowBox[{"64", " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"1664", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "6"]}], "-", 
+       RowBox[{"7560", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "4"], " ", 
+        RowBox[{"a", "[", "2", "]"}]}], "+", 
+       RowBox[{"7290", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "2"], " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "2", "]"}], "2"]}], "-", 
+       RowBox[{"729", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "2", "]"}], "3"]}], "+", 
+       RowBox[{"4860", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "3"], " ", 
+        RowBox[{"a", "[", "3", "]"}]}], "-", 
+       RowBox[{"4374", " ", 
+        RowBox[{"a", "[", "1", "]"}], " ", 
+        RowBox[{"a", "[", "2", "]"}], " ", 
+        RowBox[{"a", "[", "3", "]"}]}], "-", 
+       RowBox[{"2187", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "2"], " ", 
+        RowBox[{"a", "[", "4", "]"}]}]}], ")"}], " ", 
+     SuperscriptBox["q", "2"]}], "531441"], "-", 
+   RowBox[{
+    FractionBox["1", "1594323"], 
+    RowBox[{"64", " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"5120", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "7"]}], "-", 
+       RowBox[{"29952", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "5"], " ", 
+        RowBox[{"a", "[", "2", "]"}]}], "+", 
+       RowBox[{"45360", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "3"], " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "2", "]"}], "2"]}], "-", 
+       RowBox[{"14580", " ", 
+        RowBox[{"a", "[", "1", "]"}], " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "2", "]"}], "3"]}], "+", 
+       RowBox[{"22680", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "4"], " ", 
+        RowBox[{"a", "[", "3", "]"}]}], "-", 
+       RowBox[{"43740", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "2"], " ", 
+        RowBox[{"a", "[", "2", "]"}], " ", 
+        RowBox[{"a", "[", "3", "]"}]}], "+", 
+       RowBox[{"6561", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "2", "]"}], "2"], " ", 
+        RowBox[{"a", "[", "3", "]"}]}], "+", 
+       RowBox[{"6561", " ", 
+        RowBox[{"a", "[", "1", "]"}], " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "3", "]"}], "2"]}], "-", 
+       RowBox[{"14580", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "3"], " ", 
+        RowBox[{"a", "[", "4", "]"}]}], "+", 
+       RowBox[{"13122", " ", 
+        RowBox[{"a", "[", "1", "]"}], " ", 
+        RowBox[{"a", "[", "2", "]"}], " ", 
+        RowBox[{"a", "[", "4", "]"}]}], "+", 
+       RowBox[{"6561", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "2"], " ", 
+        RowBox[{"a", "[", "5", "]"}]}]}], ")"}], " ", 
+     SuperscriptBox["q", 
+      RowBox[{"7", "/", "3"}]]}]}], "+", 
+   RowBox[{
+    FractionBox["1", "14348907"], 
+    RowBox[{"64", " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"45056", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "8"]}], "-", 
+       RowBox[{"322560", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "6"], " ", 
+        RowBox[{"a", "[", "2", "]"}]}], "+", 
+       RowBox[{"673920", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "4"], " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "2", "]"}], "2"]}], "-", 
+       RowBox[{"408240", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "2"], " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "2", "]"}], "3"]}], "+", 
+       RowBox[{"32805", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "2", "]"}], "4"]}], "+", 
+       RowBox[{"269568", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "5"], " ", 
+        RowBox[{"a", "[", "3", "]"}]}], "-", 
+       RowBox[{"816480", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "3"], " ", 
+        RowBox[{"a", "[", "2", "]"}], " ", 
+        RowBox[{"a", "[", "3", "]"}]}], "+", 
+       RowBox[{"393660", " ", 
+        RowBox[{"a", "[", "1", "]"}], " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "2", "]"}], "2"], " ", 
+        RowBox[{"a", "[", "3", "]"}]}], "+", 
+       RowBox[{"196830", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "2"], " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "3", "]"}], "2"]}], "-", 
+       RowBox[{"59049", " ", 
+        RowBox[{"a", "[", "2", "]"}], " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "3", "]"}], "2"]}], "-", 
+       RowBox[{"204120", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "4"], " ", 
+        RowBox[{"a", "[", "4", "]"}]}], "+", 
+       RowBox[{"393660", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "2"], " ", 
+        RowBox[{"a", "[", "2", "]"}], " ", 
+        RowBox[{"a", "[", "4", "]"}]}], "-", 
+       RowBox[{"59049", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "2", "]"}], "2"], " ", 
+        RowBox[{"a", "[", "4", "]"}]}], "-", 
+       RowBox[{"118098", " ", 
+        RowBox[{"a", "[", "1", "]"}], " ", 
+        RowBox[{"a", "[", "3", "]"}], " ", 
+        RowBox[{"a", "[", "4", "]"}]}], "+", 
+       RowBox[{"131220", " ", 
+        SuperscriptBox[
+         RowBox[{"a", "[", "1", "]"}], "3"], " ", 
+        RowBox[{"a", "[", "5", "]"}]}], "-", 
+       RowBox[{"118098", " ", 
+        RowBox[{"a", "[", "1", "]"}], " ", 
+        RowBox[{"a", "[", "2", "]"}], " ", 
+        RowBox[{"a", "[", "5", "]"}]}]}], ")"}], " ", 
+     SuperscriptBox["q", 
+      RowBox[{"8", "/", "3"}]]}]}], "+", 
+   InterpretationBox[
+    SuperscriptBox[
+     RowBox[{"O", "[", "q", "]"}], "3"],
+    SeriesData[$CellContext`q, 0, {}, 3, 9, 3],
+    Editable->False]}],
+  SeriesData[$CellContext`q, 0, {
+   Rational[-64, 729] $CellContext`a[1]^3, 
+    Rational[64, 2187] (5 $CellContext`a[1]^4 - 
+     9 $CellContext`a[1]^2 $CellContext`a[2]), 
+    Rational[-64, 19683] (56 $CellContext`a[1]^5 - 
+     180 $CellContext`a[1]^3 $CellContext`a[2] + 
+     81 $CellContext`a[1] $CellContext`a[2]^2 + 
+     81 $CellContext`a[1]^2 $CellContext`a[3]), 
+    Rational[64, 531441] (1664 $CellContext`a[1]^6 - 
+     7560 $CellContext`a[1]^4 $CellContext`a[2] + 
+     7290 $CellContext`a[1]^2 $CellContext`a[2]^2 - 729 $CellContext`a[2]^3 + 
+     4860 $CellContext`a[1]^3 $CellContext`a[3] - 
+     4374 $CellContext`a[1] $CellContext`a[2] $CellContext`a[3] - 
+     2187 $CellContext`a[1]^2 $CellContext`a[4]), 
+    Rational[-64, 1594323] (5120 $CellContext`a[1]^7 - 
+     29952 $CellContext`a[1]^5 $CellContext`a[2] + 
+     45360 $CellContext`a[1]^3 $CellContext`a[2]^2 - 
+     14580 $CellContext`a[1] $CellContext`a[2]^3 + 
+     22680 $CellContext`a[1]^4 $CellContext`a[3] - 
+     43740 $CellContext`a[1]^2 $CellContext`a[2] $CellContext`a[3] + 
+     6561 $CellContext`a[2]^2 $CellContext`a[3] + 
+     6561 $CellContext`a[1] $CellContext`a[3]^2 - 
+     14580 $CellContext`a[1]^3 $CellContext`a[4] + 
+     13122 $CellContext`a[1] $CellContext`a[2] $CellContext`a[4] + 
+     6561 $CellContext`a[1]^2 $CellContext`a[5]), 
+    Rational[64, 14348907] (45056 $CellContext`a[1]^8 - 
+     322560 $CellContext`a[1]^6 $CellContext`a[2] + 
+     673920 $CellContext`a[1]^4 $CellContext`a[2]^2 - 
+     408240 $CellContext`a[1]^2 $CellContext`a[2]^3 + 
+     32805 $CellContext`a[2]^4 + 269568 $CellContext`a[1]^5 $CellContext`a[3] - 
+     816480 $CellContext`a[1]^3 $CellContext`a[2] $CellContext`a[3] + 
+     393660 $CellContext`a[1] $CellContext`a[2]^2 $CellContext`a[3] + 
+     196830 $CellContext`a[1]^2 $CellContext`a[3]^2 - 
+     59049 $CellContext`a[2] $CellContext`a[3]^2 - 
+     204120 $CellContext`a[1]^4 $CellContext`a[4] + 
+     393660 $CellContext`a[1]^2 $CellContext`a[2] $CellContext`a[4] - 
+     59049 $CellContext`a[2]^2 $CellContext`a[4] - 
+     118098 $CellContext`a[1] $CellContext`a[3] $CellContext`a[4] + 
+     131220 $CellContext`a[1]^3 $CellContext`a[5] - 
+     118098 $CellContext`a[1] $CellContext`a[2] $CellContext`a[5])}, 3, 9, 3],
+  Editable->False]], "Output",
+ CellChangeTimes->{{3.965782476999399*^9, 3.9657825131296406`*^9}, {
+  3.9657825711923027`*^9, 3.96578257553668*^9}},
+ CellLabel->
+  "Out[151]=",ExpressionUUID->"afe180e0-bbab-644a-b1ee-d399b02b2a79"]
+}, Open  ]],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{"at", "[", "q_", "]"}], ":=", 
+   RowBox[{"1", "+", 
+    RowBox[{"2", " ", "q"}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "4"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "9"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "16"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "25"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "36"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "49"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "64"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "81"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "100"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "121"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "144"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "169"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "196"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "225"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "256"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "289"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "324"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "361"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "400"]}]}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"bt", "[", "q_", "]"}], ":=", 
+   RowBox[{"1", "-", 
+    RowBox[{"2", " ", "q"}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "4"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "9"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "16"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "25"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "36"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "49"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "64"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "81"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "100"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "121"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "144"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "169"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "196"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "225"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "256"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "289"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "324"]}], "-", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "361"]}], "+", 
+    RowBox[{"2", " ", 
+     SuperscriptBox["q", "400"]}]}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"ct", "[", "q_", "]"}], ":=", 
+   RowBox[{
+    RowBox[{"q", "^", 
+     RowBox[{"(", 
+      RowBox[{"1", "/", "4"}], ")"}]}], 
+    RowBox[{"(", 
+     RowBox[{"2", "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "2"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "6"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "12"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "20"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "30"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "42"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "56"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "72"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "90"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "110"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "132"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "156"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "182"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "210"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "240"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "272"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "306"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "342"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "380"]}], "+", 
+      RowBox[{"2", " ", 
+       SuperscriptBox["q", "420"]}]}], ")"}]}]}], ";"}]}], "Input",
+ CellLabel->"In[77]:=",ExpressionUUID->"7e9eb2de-0760-0445-8f7b-4671c70c9e98"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"tt", "=", 
+  RowBox[{"Series", "[", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"ct", "[", "q", "]"}], "/", 
+       RowBox[{"at", "[", "q", "]"}]}], ")"}], "^", "4"}], ",", 
+    RowBox[{"{", 
+     RowBox[{"q", ",", "0", ",", "50"}], "}"}]}], "]"}]}]], "Input",
+ CellChangeTimes->{{3.9657852075030136`*^9, 3.9657852282663736`*^9}, {
+  3.965785304190243*^9, 3.96578530637232*^9}},
+ CellLabel->
+  "In[257]:=",ExpressionUUID->"59a7e416-0688-b140-9975-24dd2cea22de"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{
+   RowBox[{"16", " ", "q"}], "-", 
+   RowBox[{"128", " ", 
+    SuperscriptBox["q", "2"]}], "+", 
+   RowBox[{"704", " ", 
+    SuperscriptBox["q", "3"]}], "-", 
+   RowBox[{"3072", " ", 
+    SuperscriptBox["q", "4"]}], "+", 
+   RowBox[{"11488", " ", 
+    SuperscriptBox["q", "5"]}], "-", 
+   RowBox[{"38400", " ", 
+    SuperscriptBox["q", "6"]}], "+", 
+   RowBox[{"117632", " ", 
+    SuperscriptBox["q", "7"]}], "-", 
+   RowBox[{"335872", " ", 
+    SuperscriptBox["q", "8"]}], "+", 
+   RowBox[{"904784", " ", 
+    SuperscriptBox["q", "9"]}], "-", 
+   RowBox[{"2320128", " ", 
+    SuperscriptBox["q", "10"]}], "+", 
+   RowBox[{"5702208", " ", 
+    SuperscriptBox["q", "11"]}], "-", 
+   RowBox[{"13504512", " ", 
+    SuperscriptBox["q", "12"]}], "+", 
+   RowBox[{"30952544", " ", 
+    SuperscriptBox["q", "13"]}], "-", 
+   RowBox[{"68901888", " ", 
+    SuperscriptBox["q", "14"]}], "+", 
+   RowBox[{"149403264", " ", 
+    SuperscriptBox["q", "15"]}], "-", 
+   RowBox[{"316342272", " ", 
+    SuperscriptBox["q", "16"]}], "+", 
+   RowBox[{"655445792", " ", 
+    SuperscriptBox["q", "17"]}], "-", 
+   RowBox[{"1331327616", " ", 
+    SuperscriptBox["q", "18"]}], "+", 
+   RowBox[{"2655115712", " ", 
+    SuperscriptBox["q", "19"]}], "-", 
+   RowBox[{"5206288384", " ", 
+    SuperscriptBox["q", "20"]}], "+", 
+   RowBox[{"10049485312", " ", 
+    SuperscriptBox["q", "21"]}], "-", 
+   RowBox[{"19115905536", " ", 
+    SuperscriptBox["q", "22"]}], "+", 
+   RowBox[{"35867019904", " ", 
+    SuperscriptBox["q", "23"]}], "-", 
+   RowBox[{"66437873664", " ", 
+    SuperscriptBox["q", "24"]}], "+", 
+   RowBox[{"121587699568", " ", 
+    SuperscriptBox["q", "25"]}], "-", 
+   RowBox[{"219997823744", " ", 
+    SuperscriptBox["q", "26"]}], "+", 
+   RowBox[{"393799671680", " ", 
+    SuperscriptBox["q", "27"]}], "-", 
+   RowBox[{"697765502976", " ", 
+    SuperscriptBox["q", "28"]}], "+", 
+   RowBox[{"1224470430560", " ", 
+    SuperscriptBox["q", "29"]}], "-", 
+   RowBox[{"2129120769024", " ", 
+    SuperscriptBox["q", "30"]}], "+", 
+   RowBox[{"3669925002752", " ", 
+    SuperscriptBox["q", "31"]}], "-", 
+   RowBox[{"6273295187968", " ", 
+    SuperscriptBox["q", "32"]}], "+", 
+   RowBox[{"10638472274688", " ", 
+    SuperscriptBox["q", "33"]}], "-", 
+   RowBox[{"17904375855360", " ", 
+    SuperscriptBox["q", "34"]}], "+", 
+   RowBox[{"29914108051712", " ", 
+    SuperscriptBox["q", "35"]}], "-", 
+   RowBox[{"49631878364160", " ", 
+    SuperscriptBox["q", "36"]}], "+", 
+   RowBox[{"81796581923552", " ", 
+    SuperscriptBox["q", "37"]}], "-", 
+   RowBox[{"133940954877440", " ", 
+    SuperscriptBox["q", "38"]}], "+", 
+   RowBox[{"217972711694464", " ", 
+    SuperscriptBox["q", "39"]}], "-", 
+   RowBox[{"352615521042432", " ", 
+    SuperscriptBox["q", "40"]}], "+", 
+   RowBox[{"567159563764128", " ", 
+    SuperscriptBox["q", "41"]}], "-", 
+   RowBox[{"907197891465216", " ", 
+    SuperscriptBox["q", "42"]}], "+", 
+   RowBox[{"1443361173729344", " ", 
+    SuperscriptBox["q", "43"]}], "-", 
+   RowBox[{"2284561115754496", " ", 
+    SuperscriptBox["q", "44"]}], "+", 
+   RowBox[{"3597986508088416", " ", 
+    SuperscriptBox["q", "45"]}], "-", 
+   RowBox[{"5639173569598464", " ", 
+    SuperscriptBox["q", "46"]}], "+", 
+   RowBox[{"8797049785486592", " ", 
+    SuperscriptBox["q", "47"]}], "-", 
+   RowBox[{"13661151873466368", " ", 
+    SuperscriptBox["q", "48"]}], "+", 
+   RowBox[{"21121565013141648", " ", 
+    SuperscriptBox["q", "49"]}], "-", 
+   RowBox[{"32516981110373248", " ", 
+    SuperscriptBox["q", "50"]}], "+", 
+   InterpretationBox[
+    SuperscriptBox[
+     RowBox[{"O", "[", "q", "]"}], "51"],
+    SeriesData[$CellContext`q, 0, {}, 1, 51, 1],
+    Editable->False]}],
+  SeriesData[$CellContext`q, 0, CompressedData["
+1:eJw1kklulDEQhVsMAQIkNDfgAJFqHo5gKascgQUSKxbh/uK53Gy6/Vd9Nbxn
+//j55+WXXC6X13f4ef79+ne9wYFj7e8nllpvcUiy9X4HlFLmxGxV625iZURz
+ZM5QWR8mql5gd7jJsmx93GFRod11M54kQrU+zSh1MmcZTKld3Oykopq46oBs
+baQStu5nDIeaCCbtZDiKPFvW59NTWSUDcjYsSDN78i3tQiFV2H++mQi9yxX5
+L1PeoJvcNQaAokjihp4DRJhmpeJ/AiwM0dHtUevryAXdWaJpB9HW7I7kKDpI
+dCYWI+mMibCIGRxX8qD1cNpIsxBak9hAmNktTiTpcqCQVGnnysb4h1EUEJew
+xwL2PY6oxPqaXlvWaS/dbExFztubwaxD0ak0jG9YoTS8uEUdM7/dHMZ1tFsl
+FNLUCriUZI42gzMDqkswyphMTM8Qhw0OrzQxBG9iwKZkOIaNAnRMkM1UA69L
+U1rh5HVMkTJHFDeKW++Dqnd2hUNNFVY/KGY0qj3au/7vBJ/gMmZh+3C8me9H
+UaDndlEtQuHkdTTtu0VbVlgVVgdWcags7EAK863+AWJvink=
+   "], 1, 51, 1],
+  Editable->False]], "Output",
+ CellChangeTimes->{{3.965785216092028*^9, 3.965785228632601*^9}, 
+   3.965785306635113*^9, 3.966204615577751*^9, 3.966228097796747*^9},
+ CellLabel->
+  "Out[257]=",ExpressionUUID->"83167289-637d-434b-93ed-73347235f41c"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"CoefficientList", "[", 
+  RowBox[{
+   RowBox[{"t", "//", "Normal"}], ",", "q"}], "]"}]], "Input",
+ CellChangeTimes->{{3.9662280895726795`*^9, 3.9662281100988216`*^9}, 
+   3.9662293520428886`*^9},
+ CellLabel->
+  "In[271]:=",ExpressionUUID->"d7ad1426-e337-4749-b6e4-ff70d287d27b"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+  "0", ",", "1", ",", "24", ",", "300", ",", "2624", ",", "18126", ",", 
+   "105504", ",", "538296", ",", "2471424", ",", "10400997", ",", "40674128", 
+   ",", "149343012", ",", "519045888", ",", "1718732998", ",", "5451292992", 
+   ",", "16633756008", ",", "49010118656", ",", "139877936370", ",", 
+   "387749049720", ",", "1046413709980", ",", "2754808758144", ",", 
+   "7087483527072", ",", "17848133716832", ",", "44056043512488", ",", 
+   "106727749011456", ",", "254038914924791", ",", "594727796789904", ",", 
+   "1370672890379256", ",", "3112527757630976", ",", "6969326980985910", ",", 
+   "15398305232347584", ",", "33592387385401312", ",", "72402560110657536", 
+   ",", "154259370820898352", ",", "325054005510289072", ",", 
+   "677753303673755664", ",", "1398915135310801728", ",", 
+   "2859520058421923246", ",", "5790867529442344608", ",", 
+   "11622478180198598664", ",", "23126217803830162432", ",", 
+   "45635040211476100122", ",", "89332443520260830976", ",", 
+   "173523544573593276932", ",", "334549647523673157888", ",", 
+   "640359531494616346182", ",", "1217168171378980569024", ",", 
+   "2297933848083202067664", ",", "4309991844062803968000", ",", 
+   "8032568516459357451913"}], "}"}]], "Output",
+ CellChangeTimes->{{3.9662280948259926`*^9, 3.9662281106928844`*^9}, 
+   3.966229352377266*^9, 3.9662304797688637`*^9},
+ CellLabel->
+  "Out[271]=",ExpressionUUID->"3b72b2d5-4cd1-6547-a907-4b857da7f68b"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"t", "=", 
+  RowBox[{
+   RowBox[{"q", " ", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"QPochhammer", "[", 
+       RowBox[{"q", "^", "2"}], "]"}], "^", "24"}], "/", 
+     RowBox[{
+      RowBox[{"QPochhammer", "[", "q", "]"}], "^", "24"}]}]}], "+", 
+   RowBox[{
+    RowBox[{"O", "[", "q", "]"}], "^", "50"}]}]}]], "Input",
+ CellChangeTimes->{{3.966228140591078*^9, 3.9662281872503967`*^9}, {
+  3.9662293336108093`*^9, 3.9662293452188816`*^9}, {3.9662304746332912`*^9, 
+  3.9662304777813416`*^9}},
+ CellLabel->
+  "In[270]:=",ExpressionUUID->"6bcc6b23-479d-3345-9d4d-13c60ac6e15d"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"q", "+", 
+   RowBox[{"24", " ", 
+    SuperscriptBox["q", "2"]}], "+", 
+   RowBox[{"300", " ", 
+    SuperscriptBox["q", "3"]}], "+", 
+   RowBox[{"2624", " ", 
+    SuperscriptBox["q", "4"]}], "+", 
+   RowBox[{"18126", " ", 
+    SuperscriptBox["q", "5"]}], "+", 
+   RowBox[{"105504", " ", 
+    SuperscriptBox["q", "6"]}], "+", 
+   RowBox[{"538296", " ", 
+    SuperscriptBox["q", "7"]}], "+", 
+   RowBox[{"2471424", " ", 
+    SuperscriptBox["q", "8"]}], "+", 
+   RowBox[{"10400997", " ", 
+    SuperscriptBox["q", "9"]}], "+", 
+   RowBox[{"40674128", " ", 
+    SuperscriptBox["q", "10"]}], "+", 
+   RowBox[{"149343012", " ", 
+    SuperscriptBox["q", "11"]}], "+", 
+   RowBox[{"519045888", " ", 
+    SuperscriptBox["q", "12"]}], "+", 
+   RowBox[{"1718732998", " ", 
+    SuperscriptBox["q", "13"]}], "+", 
+   RowBox[{"5451292992", " ", 
+    SuperscriptBox["q", "14"]}], "+", 
+   RowBox[{"16633756008", " ", 
+    SuperscriptBox["q", "15"]}], "+", 
+   RowBox[{"49010118656", " ", 
+    SuperscriptBox["q", "16"]}], "+", 
+   RowBox[{"139877936370", " ", 
+    SuperscriptBox["q", "17"]}], "+", 
+   RowBox[{"387749049720", " ", 
+    SuperscriptBox["q", "18"]}], "+", 
+   RowBox[{"1046413709980", " ", 
+    SuperscriptBox["q", "19"]}], "+", 
+   RowBox[{"2754808758144", " ", 
+    SuperscriptBox["q", "20"]}], "+", 
+   RowBox[{"7087483527072", " ", 
+    SuperscriptBox["q", "21"]}], "+", 
+   RowBox[{"17848133716832", " ", 
+    SuperscriptBox["q", "22"]}], "+", 
+   RowBox[{"44056043512488", " ", 
+    SuperscriptBox["q", "23"]}], "+", 
+   RowBox[{"106727749011456", " ", 
+    SuperscriptBox["q", "24"]}], "+", 
+   RowBox[{"254038914924791", " ", 
+    SuperscriptBox["q", "25"]}], "+", 
+   RowBox[{"594727796789904", " ", 
+    SuperscriptBox["q", "26"]}], "+", 
+   RowBox[{"1370672890379256", " ", 
+    SuperscriptBox["q", "27"]}], "+", 
+   RowBox[{"3112527757630976", " ", 
+    SuperscriptBox["q", "28"]}], "+", 
+   RowBox[{"6969326980985910", " ", 
+    SuperscriptBox["q", "29"]}], "+", 
+   RowBox[{"15398305232347584", " ", 
+    SuperscriptBox["q", "30"]}], "+", 
+   RowBox[{"33592387385401312", " ", 
+    SuperscriptBox["q", "31"]}], "+", 
+   RowBox[{"72402560110657536", " ", 
+    SuperscriptBox["q", "32"]}], "+", 
+   RowBox[{"154259370820898352", " ", 
+    SuperscriptBox["q", "33"]}], "+", 
+   RowBox[{"325054005510289072", " ", 
+    SuperscriptBox["q", "34"]}], "+", 
+   RowBox[{"677753303673755664", " ", 
+    SuperscriptBox["q", "35"]}], "+", 
+   RowBox[{"1398915135310801728", " ", 
+    SuperscriptBox["q", "36"]}], "+", 
+   RowBox[{"2859520058421923246", " ", 
+    SuperscriptBox["q", "37"]}], "+", 
+   RowBox[{"5790867529442344608", " ", 
+    SuperscriptBox["q", "38"]}], "+", 
+   RowBox[{"11622478180198598664", " ", 
+    SuperscriptBox["q", "39"]}], "+", 
+   RowBox[{"23126217803830162432", " ", 
+    SuperscriptBox["q", "40"]}], "+", 
+   RowBox[{"45635040211476100122", " ", 
+    SuperscriptBox["q", "41"]}], "+", 
+   RowBox[{"89332443520260830976", " ", 
+    SuperscriptBox["q", "42"]}], "+", 
+   RowBox[{"173523544573593276932", " ", 
+    SuperscriptBox["q", "43"]}], "+", 
+   RowBox[{"334549647523673157888", " ", 
+    SuperscriptBox["q", "44"]}], "+", 
+   RowBox[{"640359531494616346182", " ", 
+    SuperscriptBox["q", "45"]}], "+", 
+   RowBox[{"1217168171378980569024", " ", 
+    SuperscriptBox["q", "46"]}], "+", 
+   RowBox[{"2297933848083202067664", " ", 
+    SuperscriptBox["q", "47"]}], "+", 
+   RowBox[{"4309991844062803968000", " ", 
+    SuperscriptBox["q", "48"]}], "+", 
+   RowBox[{"8032568516459357451913", " ", 
+    SuperscriptBox["q", "49"]}], "+", 
+   InterpretationBox[
+    SuperscriptBox[
+     RowBox[{"O", "[", "q", "]"}], "50"],
+    SeriesData[$CellContext`q, 0, {}, 1, 50, 1],
+    Editable->False]}],
+  SeriesData[$CellContext`q, 0, {
+   1, 24, 300, 2624, 18126, 105504, 538296, 2471424, 10400997, 40674128, 
+    149343012, 519045888, 1718732998, 5451292992, 16633756008, 49010118656, 
+    139877936370, 387749049720, 1046413709980, 2754808758144, 7087483527072, 
+    17848133716832, 44056043512488, 106727749011456, 254038914924791, 
+    594727796789904, 1370672890379256, 3112527757630976, 6969326980985910, 
+    15398305232347584, 33592387385401312, 72402560110657536, 
+    154259370820898352, 325054005510289072, 677753303673755664, 
+    1398915135310801728, 2859520058421923246, 5790867529442344608, 
+    11622478180198598664, 23126217803830162432, 45635040211476100122, 
+    89332443520260830976, 173523544573593276932, 334549647523673157888, 
+    640359531494616346182, 1217168171378980569024, 2297933848083202067664, 
+    4309991844062803968000, 8032568516459357451913}, 1, 50, 1],
+  Editable->False]], "Output",
+ CellChangeTimes->{{3.9662281679342117`*^9, 3.9662281875534954`*^9}, 
+   3.966229345591072*^9, 3.9662304780751667`*^9},
+ CellLabel->
+  "Out[270]=",ExpressionUUID->"a519a5bf-4184-8646-a72f-d858b867625b"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"tt", "/", 
+   RowBox[{"(", 
+    RowBox[{"1", "-", "tt"}], ")"}]}], "-", 
+  RowBox[{"16", "t"}]}]], "Input",
+ CellChangeTimes->{
+  3.9662281953444633`*^9, {3.9662283483486176`*^9, 3.966228373739027*^9}},
+ CellLabel->
+  "In[267]:=",ExpressionUUID->"4000e3aa-0a03-1440-be94-9235aa93c27a"],
+
+Cell[BoxData[
+ InterpretationBox[
+  SuperscriptBox[
+   RowBox[{"O", "[", "q", "]"}], "50"],
+  SeriesData[$CellContext`q, 0, {}, 50, 50, 1],
+  Editable->False]], "Output",
+ CellChangeTimes->{
+  3.9662281957236576`*^9, {3.9662283495887623`*^9, 3.9662283739362717`*^9}},
+ CellLabel->
+  "Out[267]=",ExpressionUUID->"0311690d-d8f8-c14b-859a-88b0cf465d2b"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"iv", "=", 
+  RowBox[{
+   RowBox[{"InverseSeries", "[", 
+    RowBox[{"Series", "[", 
+     RowBox[{
+      RowBox[{"z", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{"2", "+", "z"}], ")"}], "^", "3"}], "/", 
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{"1", "+", 
+           RowBox[{"2", "z"}]}], ")"}], "^", "3"}]}]}], ",", 
+      RowBox[{"{", 
+       RowBox[{"z", ",", "0", ",", "50"}], "}"}]}], "]"}], "]"}], "/.", 
+   RowBox[{"{", 
+    RowBox[{"z", "->", "tt"}], "}"}]}]}]], "Input",
+ CellChangeTimes->{{3.965785245437172*^9, 3.965785311144989*^9}, {
+  3.965792558655691*^9, 3.965792565008316*^9}, {3.966204619412775*^9, 
+  3.9662046195710297`*^9}, {3.9662158529583397`*^9, 3.9662158553265247`*^9}},
+ CellLabel->
+  "In[244]:=",ExpressionUUID->"ff446f42-f004-6244-bdd7-45757aa92c3c"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{
+   RowBox[{"2", " ", "q"}], "+", 
+   RowBox[{"2", " ", 
+    SuperscriptBox["q", "2"]}], "-", 
+   RowBox[{"2", " ", 
+    SuperscriptBox["q", "3"]}], "-", 
+   RowBox[{"6", " ", 
+    SuperscriptBox["q", "4"]}], "-", 
+   RowBox[{"4", " ", 
+    SuperscriptBox["q", "5"]}], "+", 
+   RowBox[{"6", " ", 
+    SuperscriptBox["q", "6"]}], "+", 
+   RowBox[{"16", " ", 
+    SuperscriptBox["q", "7"]}], "+", 
+   RowBox[{"10", " ", 
+    SuperscriptBox["q", "8"]}], "-", 
+   RowBox[{"14", " ", 
+    SuperscriptBox["q", "9"]}], "-", 
+   RowBox[{"36", " ", 
+    SuperscriptBox["q", "10"]}], "-", 
+   RowBox[{"24", " ", 
+    SuperscriptBox["q", "11"]}], "+", 
+   RowBox[{"30", " ", 
+    SuperscriptBox["q", "12"]}], "+", 
+   RowBox[{"76", " ", 
+    SuperscriptBox["q", "13"]}], "+", 
+   RowBox[{"48", " ", 
+    SuperscriptBox["q", "14"]}], "-", 
+   RowBox[{"60", " ", 
+    SuperscriptBox["q", "15"]}], "-", 
+   RowBox[{"150", " ", 
+    SuperscriptBox["q", "16"]}], "-", 
+   RowBox[{"92", " ", 
+    SuperscriptBox["q", "17"]}], "+", 
+   RowBox[{"114", " ", 
+    SuperscriptBox["q", "18"]}], "+", 
+   RowBox[{"280", " ", 
+    SuperscriptBox["q", "19"]}], "+", 
+   RowBox[{"172", " ", 
+    SuperscriptBox["q", "20"]}], "-", 
+   RowBox[{"208", " ", 
+    SuperscriptBox["q", "21"]}], "-", 
+   RowBox[{"504", " ", 
+    SuperscriptBox["q", "22"]}], "-", 
+   RowBox[{"304", " ", 
+    SuperscriptBox["q", "23"]}], "+", 
+   RowBox[{"366", " ", 
+    SuperscriptBox["q", "24"]}], "+", 
+   RowBox[{"878", " ", 
+    SuperscriptBox["q", "25"]}], "+", 
+   RowBox[{"524", " ", 
+    SuperscriptBox["q", "26"]}], "-", 
+   RowBox[{"626", " ", 
+    SuperscriptBox["q", "27"]}], "-", 
+   RowBox[{"1488", " ", 
+    SuperscriptBox["q", "28"]}], "-", 
+   RowBox[{"884", " ", 
+    SuperscriptBox["q", "29"]}], "+", 
+   RowBox[{"1044", " ", 
+    SuperscriptBox["q", "30"]}], "+", 
+   RowBox[{"2464", " ", 
+    SuperscriptBox["q", "31"]}], "+", 
+   RowBox[{"1450", " ", 
+    SuperscriptBox["q", "32"]}], "-", 
+   RowBox[{"1704", " ", 
+    SuperscriptBox["q", "33"]}], "-", 
+   RowBox[{"3996", " ", 
+    SuperscriptBox["q", "34"]}], "-", 
+   RowBox[{"2336", " ", 
+    SuperscriptBox["q", "35"]}], "+", 
+   RowBox[{"2730", " ", 
+    SuperscriptBox["q", "36"]}], "+", 
+   RowBox[{"6364", " ", 
+    SuperscriptBox["q", "37"]}], "+", 
+   RowBox[{"3704", " ", 
+    SuperscriptBox["q", "38"]}], "-", 
+   RowBox[{"4300", " ", 
+    SuperscriptBox["q", "39"]}], "-", 
+   RowBox[{"9972", " ", 
+    SuperscriptBox["q", "40"]}], "-", 
+   RowBox[{"5772", " ", 
+    SuperscriptBox["q", "41"]}], "+", 
+   RowBox[{"6672", " ", 
+    SuperscriptBox["q", "42"]}], "+", 
+   RowBox[{"15400", " ", 
+    SuperscriptBox["q", "43"]}], "+", 
+   RowBox[{"8872", " ", 
+    SuperscriptBox["q", "44"]}], "-", 
+   RowBox[{"10212", " ", 
+    SuperscriptBox["q", "45"]}], "-", 
+   RowBox[{"23472", " ", 
+    SuperscriptBox["q", "46"]}], "-", 
+   RowBox[{"13472", " ", 
+    SuperscriptBox["q", "47"]}], "+", 
+   RowBox[{"15438", " ", 
+    SuperscriptBox["q", "48"]}], "+", 
+   RowBox[{"35346", " ", 
+    SuperscriptBox["q", "49"]}], "+", 
+   RowBox[{"20206", " ", 
+    SuperscriptBox["q", "50"]}], "+", 
+   InterpretationBox[
+    SuperscriptBox[
+     RowBox[{"O", "[", "q", "]"}], "51"],
+    SeriesData[$CellContext`q, 0, {}, 1, 51, 1],
+    Editable->False]}],
+  SeriesData[$CellContext`q, 0, {2, 2, -2, -6, -4, 6, 16, 10, -14, -36, -24, 
+   30, 76, 48, -60, -150, -92, 114, 280, 172, -208, -504, -304, 366, 878, 
+   524, -626, -1488, -884, 1044, 2464, 1450, -1704, -3996, -2336, 2730, 6364, 
+   3704, -4300, -9972, -5772, 6672, 15400, 8872, -10212, -23472, -13472, 
+   15438, 35346, 20206}, 1, 51, 1],
+  Editable->False]], "Output",
+ CellChangeTimes->{{3.965785275867447*^9, 3.965785311345307*^9}, 
+   3.965792566441429*^9, 3.966204620239731*^9, 3.966215856178156*^9},
+ CellLabel->
+  "Out[244]=",ExpressionUUID->"93ac099d-2189-224a-a1a7-5ce60e7312e9"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"CoefficientList", "[", 
+  RowBox[{"iv", ",", "q"}], "]"}]], "Input",
+ CellChangeTimes->{{3.965785319646437*^9, 3.96578533188642*^9}, {
+  3.965792577272753*^9, 3.965792577799217*^9}, {3.9662046269012203`*^9, 
+  3.9662046279305115`*^9}, {3.9662158802291527`*^9, 3.9662158806983128`*^9}},
+ CellLabel->
+  "In[245]:=",ExpressionUUID->"2c9bb58a-f428-cb4a-86e8-ef4126fcef0f"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"0", ",", "2", ",", "2", ",", 
+   RowBox[{"-", "2"}], ",", 
+   RowBox[{"-", "6"}], ",", 
+   RowBox[{"-", "4"}], ",", "6", ",", "16", ",", "10", ",", 
+   RowBox[{"-", "14"}], ",", 
+   RowBox[{"-", "36"}], ",", 
+   RowBox[{"-", "24"}], ",", "30", ",", "76", ",", "48", ",", 
+   RowBox[{"-", "60"}], ",", 
+   RowBox[{"-", "150"}], ",", 
+   RowBox[{"-", "92"}], ",", "114", ",", "280", ",", "172", ",", 
+   RowBox[{"-", "208"}], ",", 
+   RowBox[{"-", "504"}], ",", 
+   RowBox[{"-", "304"}], ",", "366", ",", "878", ",", "524", ",", 
+   RowBox[{"-", "626"}], ",", 
+   RowBox[{"-", "1488"}], ",", 
+   RowBox[{"-", "884"}], ",", "1044", ",", "2464", ",", "1450", ",", 
+   RowBox[{"-", "1704"}], ",", 
+   RowBox[{"-", "3996"}], ",", 
+   RowBox[{"-", "2336"}], ",", "2730", ",", "6364", ",", "3704", ",", 
+   RowBox[{"-", "4300"}], ",", 
+   RowBox[{"-", "9972"}], ",", 
+   RowBox[{"-", "5772"}], ",", "6672", ",", "15400", ",", "8872", ",", 
+   RowBox[{"-", "10212"}], ",", 
+   RowBox[{"-", "23472"}], ",", 
+   RowBox[{"-", "13472"}], ",", "15438", ",", "35346", ",", "20206"}], 
+  "}"}]], "Output",
+ CellChangeTimes->{{3.965785322870651*^9, 3.965785332363575*^9}, 
+   3.9657925779903593`*^9, {3.9662046240897045`*^9, 3.9662046281350727`*^9}, 
+   3.966215881148035*^9},
+ CellLabel->
+  "Out[245]=",ExpressionUUID->"3b3008c9-53e8-5b4a-b510-8cbd6f7880d1"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"z", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{"2", "+", "z"}], ")"}], "^", "3"}], "/", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{"1", "+", 
+       RowBox[{"2", "z"}]}], ")"}], "^", "3"}]}]}], "/.", 
+  RowBox[{"{", 
+   RowBox[{"z", "->", "iv"}], "}"}]}]], "Input",
+ CellChangeTimes->{{3.9662046316817684`*^9, 3.966204655587641*^9}, {
+  3.966215884318283*^9, 3.9662158864169674`*^9}},
+ CellLabel->
+  "In[246]:=",ExpressionUUID->"1862abad-3d62-2b42-900e-ac0a1c38c5d2"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{
+   RowBox[{"16", " ", "q"}], "-", 
+   RowBox[{"128", " ", 
+    SuperscriptBox["q", "2"]}], "+", 
+   RowBox[{"704", " ", 
+    SuperscriptBox["q", "3"]}], "-", 
+   RowBox[{"3072", " ", 
+    SuperscriptBox["q", "4"]}], "+", 
+   RowBox[{"11488", " ", 
+    SuperscriptBox["q", "5"]}], "-", 
+   RowBox[{"38400", " ", 
+    SuperscriptBox["q", "6"]}], "+", 
+   RowBox[{"117632", " ", 
+    SuperscriptBox["q", "7"]}], "-", 
+   RowBox[{"335872", " ", 
+    SuperscriptBox["q", "8"]}], "+", 
+   RowBox[{"904784", " ", 
+    SuperscriptBox["q", "9"]}], "-", 
+   RowBox[{"2320128", " ", 
+    SuperscriptBox["q", "10"]}], "+", 
+   RowBox[{"5702208", " ", 
+    SuperscriptBox["q", "11"]}], "-", 
+   RowBox[{"13504512", " ", 
+    SuperscriptBox["q", "12"]}], "+", 
+   RowBox[{"30952544", " ", 
+    SuperscriptBox["q", "13"]}], "-", 
+   RowBox[{"68901888", " ", 
+    SuperscriptBox["q", "14"]}], "+", 
+   RowBox[{"149403264", " ", 
+    SuperscriptBox["q", "15"]}], "-", 
+   RowBox[{"316342272", " ", 
+    SuperscriptBox["q", "16"]}], "+", 
+   RowBox[{"655445792", " ", 
+    SuperscriptBox["q", "17"]}], "-", 
+   RowBox[{"1331327616", " ", 
+    SuperscriptBox["q", "18"]}], "+", 
+   RowBox[{"2655115712", " ", 
+    SuperscriptBox["q", "19"]}], "-", 
+   RowBox[{"5206288384", " ", 
+    SuperscriptBox["q", "20"]}], "+", 
+   RowBox[{"10049485312", " ", 
+    SuperscriptBox["q", "21"]}], "-", 
+   RowBox[{"19115905536", " ", 
+    SuperscriptBox["q", "22"]}], "+", 
+   RowBox[{"35867019904", " ", 
+    SuperscriptBox["q", "23"]}], "-", 
+   RowBox[{"66437873664", " ", 
+    SuperscriptBox["q", "24"]}], "+", 
+   RowBox[{"121587699568", " ", 
+    SuperscriptBox["q", "25"]}], "-", 
+   RowBox[{"219997823744", " ", 
+    SuperscriptBox["q", "26"]}], "+", 
+   RowBox[{"393799671680", " ", 
+    SuperscriptBox["q", "27"]}], "-", 
+   RowBox[{"697765502976", " ", 
+    SuperscriptBox["q", "28"]}], "+", 
+   RowBox[{"1224470430560", " ", 
+    SuperscriptBox["q", "29"]}], "-", 
+   RowBox[{"2129120769024", " ", 
+    SuperscriptBox["q", "30"]}], "+", 
+   RowBox[{"3669925002752", " ", 
+    SuperscriptBox["q", "31"]}], "-", 
+   RowBox[{"6273295187968", " ", 
+    SuperscriptBox["q", "32"]}], "+", 
+   RowBox[{"10638472274688", " ", 
+    SuperscriptBox["q", "33"]}], "-", 
+   RowBox[{"17904375855360", " ", 
+    SuperscriptBox["q", "34"]}], "+", 
+   RowBox[{"29914108051712", " ", 
+    SuperscriptBox["q", "35"]}], "-", 
+   RowBox[{"49631878364160", " ", 
+    SuperscriptBox["q", "36"]}], "+", 
+   RowBox[{"81796581923552", " ", 
+    SuperscriptBox["q", "37"]}], "-", 
+   RowBox[{"133940954877440", " ", 
+    SuperscriptBox["q", "38"]}], "+", 
+   RowBox[{"217972711694464", " ", 
+    SuperscriptBox["q", "39"]}], "-", 
+   RowBox[{"352615521042432", " ", 
+    SuperscriptBox["q", "40"]}], "+", 
+   RowBox[{"567159563764128", " ", 
+    SuperscriptBox["q", "41"]}], "-", 
+   RowBox[{"907197891465216", " ", 
+    SuperscriptBox["q", "42"]}], "+", 
+   RowBox[{"1443361173729344", " ", 
+    SuperscriptBox["q", "43"]}], "-", 
+   RowBox[{"2284561115754496", " ", 
+    SuperscriptBox["q", "44"]}], "+", 
+   RowBox[{"3597986508088416", " ", 
+    SuperscriptBox["q", "45"]}], "-", 
+   RowBox[{"5639173569598464", " ", 
+    SuperscriptBox["q", "46"]}], "+", 
+   RowBox[{"8797049785486592", " ", 
+    SuperscriptBox["q", "47"]}], "-", 
+   RowBox[{"13661151873466368", " ", 
+    SuperscriptBox["q", "48"]}], "+", 
+   RowBox[{"21121565013141648", " ", 
+    SuperscriptBox["q", "49"]}], "-", 
+   RowBox[{"32516981110373248", " ", 
+    SuperscriptBox["q", "50"]}], "+", 
+   InterpretationBox[
+    SuperscriptBox[
+     RowBox[{"O", "[", "q", "]"}], "51"],
+    SeriesData[$CellContext`q, 0, {}, 1, 51, 1],
+    Editable->False]}],
+  SeriesData[$CellContext`q, 0, CompressedData["
+1:eJw1kklulDEQhVsMAQIkNDfgAJFqHo5gKascgQUSKxbh/uK53Gy6/Vd9Nbxn
+//j55+WXXC6X13f4ef79+ne9wYFj7e8nllpvcUiy9X4HlFLmxGxV625iZURz
+ZM5QWR8mql5gd7jJsmx93GFRod11M54kQrU+zSh1MmcZTKld3Oykopq46oBs
+baQStu5nDIeaCCbtZDiKPFvW59NTWSUDcjYsSDN78i3tQiFV2H++mQi9yxX5
+L1PeoJvcNQaAokjihp4DRJhmpeJ/AiwM0dHtUevryAXdWaJpB9HW7I7kKDpI
+dCYWI+mMibCIGRxX8qD1cNpIsxBak9hAmNktTiTpcqCQVGnnysb4h1EUEJew
+xwL2PY6oxPqaXlvWaS/dbExFztubwaxD0ak0jG9YoTS8uEUdM7/dHMZ1tFsl
+FNLUCriUZI42gzMDqkswyphMTM8Qhw0OrzQxBG9iwKZkOIaNAnRMkM1UA69L
+U1rh5HVMkTJHFDeKW++Dqnd2hUNNFVY/KGY0qj3au/7vBJ/gMmZh+3C8me9H
+UaDndlEtQuHkdTTtu0VbVlgVVgdWcags7EAK863+AWJvink=
+   "], 1, 51, 1],
+  Editable->False]], "Output",
+ CellChangeTimes->{{3.9662046446798553`*^9, 3.9662046559077873`*^9}, 
+   3.9662158867204056`*^9},
+ CellLabel->
+  "Out[246]=",ExpressionUUID->"7bcbe570-4b3f-824d-82d2-a73a8162be51"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   RowBox[{"(", 
+    RowBox[{"1", "-", "l", "+", 
+     RowBox[{"l", "^", "2"}]}], ")"}], "/.", 
+   RowBox[{"{", 
+    RowBox[{"l", "->", 
+     RowBox[{"p", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"2", "+", "p"}], ")"}], "/", 
+       RowBox[{"(", 
+        RowBox[{"1", "+", 
+         RowBox[{"2", "p"}]}], ")"}]}]}]}], "}"}]}], "//", 
+  "Factor"}]], "Input",
+ CellChangeTimes->{{3.9657859214593945`*^9, 3.965785943106863*^9}, {
+  3.965785974670641*^9, 3.96578598068342*^9}, {3.9657860831976185`*^9, 
+  3.9657860889467506`*^9}, {3.9657862201658745`*^9, 3.965786231300514*^9}},
+ CellLabel->
+  "In[175]:=",ExpressionUUID->"f7e81187-d4ed-4341-8dfd-3e8bf9d3897c"],
+
+Cell[BoxData[
+ FractionBox[
+  SuperscriptBox[
+   RowBox[{"(", 
+    RowBox[{"1", "+", "p", "+", 
+     SuperscriptBox["p", "2"]}], ")"}], "2"], 
+  SuperscriptBox[
+   RowBox[{"(", 
+    RowBox[{"1", "+", 
+     RowBox[{"2", " ", "p"}]}], ")"}], "2"]]], "Output",
+ CellChangeTimes->{{3.96578593257255*^9, 3.965785943344761*^9}, {
+   3.965785977002884*^9, 3.965785980853136*^9}, 3.965786089360773*^9, {
+   3.965786229058531*^9, 3.9657862315394917`*^9}},
+ CellLabel->
+  "Out[175]=",ExpressionUUID->"63a6c6c1-27da-2647-8e5f-b7dc965f7802"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"D", "[", 
+   RowBox[{
+    RowBox[{"p", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{"2", "+", "p"}], ")"}], "/", 
+      RowBox[{"(", 
+       RowBox[{"1", "+", 
+        RowBox[{"2", "p"}]}], ")"}]}]}], ",", "p"}], "]"}], "//", 
+  "Factor"}]], "Input",
+ CellChangeTimes->{{3.9657862587132607`*^9, 3.965786263803753*^9}},
+ CellLabel->
+  "In[177]:=",ExpressionUUID->"68784655-e581-6243-ad4c-62166cb341ba"],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{"2", " ", 
+   RowBox[{"(", 
+    RowBox[{"1", "+", "p", "+", 
+     SuperscriptBox["p", "2"]}], ")"}]}], 
+  SuperscriptBox[
+   RowBox[{"(", 
+    RowBox[{"1", "+", 
+     RowBox[{"2", " ", "p"}]}], ")"}], "2"]]], "Output",
+ CellChangeTimes->{{3.9657862611595993`*^9, 3.965786264134287*^9}},
+ CellLabel->
+  "Out[177]=",ExpressionUUID->"e04710ec-95ad-e446-b543-5482e0c0f7b8"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"NIntegrate", "[", 
+   RowBox[{
+    RowBox[{
+     RowBox[{
+      RowBox[{"Hypergeometric2F1", "[", 
+       RowBox[{
+        RowBox[{"1", "/", "2"}], ",", 
+        RowBox[{"1", "/", "2"}], ",", "1", ",", "l"}], "]"}], "^", "2"}], "/", 
+     RowBox[{"Sqrt", "[", 
+      RowBox[{"1", "-", "l", "+", 
+       RowBox[{"l", "^", "2"}]}], "]"}]}], ",", 
+    RowBox[{"{", 
+     RowBox[{"l", ",", "0", ",", "1"}], "}"}], ",", 
+    RowBox[{"WorkingPrecision", "->", "20"}]}], "]"}], "/", 
+  RowBox[{"(", 
+   RowBox[{"16", "Pi"}], ")"}]}]], "Input",
+ CellChangeTimes->{{3.9657863352661495`*^9, 3.965786372553749*^9}},
+ CellLabel->
+  "In[180]:=",ExpressionUUID->"af6a4fd2-a6dd-ba46-bfdf-508d75556e54"],
+
+Cell[BoxData["0.03689294626090249543440909739538037639`20."], "Output",
+ CellChangeTimes->{{3.965786362566223*^9, 3.9657863729348793`*^9}},
+ CellLabel->
+  "Out[180]=",ExpressionUUID->"1cb8984b-c385-3643-b04b-ad7bde12222e"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"NIntegrate", "[", 
+   RowBox[{
+    RowBox[{
+     RowBox[{
+      RowBox[{"Hypergeometric2F1", "[", 
+       RowBox[{
+        RowBox[{"1", "/", "2"}], ",", 
+        RowBox[{"1", "/", "2"}], ",", "1", ",", 
+        RowBox[{"p", 
+         RowBox[{
+          RowBox[{"(", 
+           RowBox[{"2", "+", "p"}], ")"}], "/", 
+          RowBox[{"(", 
+           RowBox[{"1", "+", 
+            RowBox[{"2", "p"}]}], ")"}]}]}]}], "]"}], "^", "2"}], "/", 
+     RowBox[{"(", 
+      RowBox[{"1", "+", 
+       RowBox[{"2", "p"}]}], ")"}]}], ",", 
+    RowBox[{"{", 
+     RowBox[{"p", ",", "0", ",", "1"}], "}"}], ",", 
+    RowBox[{"WorkingPrecision", "->", "30"}]}], "]"}], "/", 
+  RowBox[{"(", 
+   RowBox[{"8", "Pi"}], ")"}]}]], "Input",
+ CellChangeTimes->{{3.9657863895824986`*^9, 3.965786405031536*^9}, {
+  3.965786435093582*^9, 3.9657864396222486`*^9}, {3.965787788540051*^9, 
+  3.965787789255245*^9}, {3.966204463549923*^9, 3.9662044660078106`*^9}},
+ CellLabel->"In[76]:=",ExpressionUUID->"0a2936df-1ba6-f948-92b5-b3694b65ce05"],
+
+Cell[BoxData["0.0368929462609024954111347069897253888796555428919306512002`30.\
+"], "Output",
+ CellChangeTimes->{{3.965786401507601*^9, 3.9657864059067287`*^9}, {
+   3.965786436908352*^9, 3.965786439861452*^9}, 3.9657877895238037`*^9, 
+   3.9662044663405476`*^9},
+ CellLabel->"Out[76]=",ExpressionUUID->"08e682c3-90b6-ad41-b908-d7b755653e6a"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"NIntegrate", "[", 
+   RowBox[{
+    RowBox[{"2", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"Hypergeometric2F1", "[", 
+        RowBox[{
+         RowBox[{"1", "/", "2"}], ",", 
+         RowBox[{"1", "/", "2"}], ",", "1", ",", 
+         RowBox[{"p", 
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"2", "+", "p"}], ")"}], "/", 
+           RowBox[{"(", 
+            RowBox[{"1", "+", 
+             RowBox[{"2", "p"}]}], ")"}]}]}]}], "]"}], "^", "2"}], "/", 
+      RowBox[{"(", 
+       RowBox[{"1", "+", 
+        RowBox[{"2", "p"}]}], ")"}]}]}], ",", 
+    RowBox[{"{", 
+     RowBox[{"p", ",", 
+      RowBox[{
+       RowBox[{"-", "1"}], "/", "2"}], ",", "0"}], "}"}], ",", 
+    RowBox[{"WorkingPrecision", "->", "30"}]}], "]"}], "/", 
+  RowBox[{"(", 
+   RowBox[{"16", "Pi"}], ")"}]}]], "Input",
+ CellChangeTimes->{{3.965787764953455*^9, 3.965787791838909*^9}},
+ CellLabel->
+  "In[195]:=",ExpressionUUID->"279fb022-4875-494f-8515-8ccdcd4501da"],
+
+Cell[BoxData["0.0368929462609024954111347069897253888449195707788458850769`30.\
+"], "Output",
+ CellChangeTimes->{{3.9657877663028526`*^9, 3.965787792078764*^9}},
+ CellLabel->
+  "Out[195]=",ExpressionUUID->"0eba3dfc-5807-7440-ad99-d65a9d7c7d07"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"NIntegrate", "[", 
+   RowBox[{
+    RowBox[{"2", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"Hypergeometric2F1", "[", 
+        RowBox[{
+         RowBox[{"1", "/", "2"}], ",", 
+         RowBox[{"1", "/", "2"}], ",", "1", ",", 
+         RowBox[{"p", 
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"2", "+", "p"}], ")"}], "/", 
+           RowBox[{"(", 
+            RowBox[{"1", "+", 
+             RowBox[{"2", "p"}]}], ")"}]}]}]}], "]"}], "^", "2"}], "/", 
+      RowBox[{"(", 
+       RowBox[{"1", "+", 
+        RowBox[{"2", "p"}]}], ")"}]}]}], ",", 
+    RowBox[{"{", 
+     RowBox[{"p", ",", 
+      RowBox[{"-", "1"}], ",", 
+      RowBox[{
+       RowBox[{"-", "1"}], "/", "2"}]}], "}"}], ",", 
+    RowBox[{"WorkingPrecision", "->", "30"}]}], "]"}], "/", 
+  RowBox[{"(", 
+   RowBox[{"16", "Pi"}], ")"}]}]], "Input",
+ CellChangeTimes->{{3.9657878237236633`*^9, 3.9657878266108627`*^9}},
+ CellLabel->
+  "In[196]:=",ExpressionUUID->"b44cfebd-8b74-f24f-857e-e844425b5927"],
+
+Cell[BoxData[
+ RowBox[{"0``38.044957733403784", "+", 
+  RowBox[{
+  "0.0682588832425370723780413185860289233272786914545368157943`30.\
+15051499783199", " ", "\[ImaginaryI]"}]}]], "Output",
+ CellChangeTimes->{3.965787826855894*^9},
+ CellLabel->
+  "Out[196]=",ExpressionUUID->"4175e5e4-89a7-674b-a4c5-75debe6aab72"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Solve", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{"64", "z", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"1", "-", "z"}], ")"}], "^", "3"}], "/", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"1", "+", 
+         RowBox[{"8", "z"}]}], ")"}], "^", "3"}]}]}], "==", "1"}], ",", "z"}],
+   "]"}]], "Input",
+ CellChangeTimes->{{3.965786867348467*^9, 3.9657868758122196`*^9}},
+ CellLabel->
+  "In[190]:=",ExpressionUUID->"a0c8bb6d-c48d-9141-b652-352d11c371f2"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{"z", "\[Rule]", 
+     RowBox[{
+      FractionBox["1", "4"], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "5"}], "-", 
+        RowBox[{"3", " ", 
+         SqrtBox["3"]}]}], ")"}]}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"z", "\[Rule]", 
+     RowBox[{
+      FractionBox["1", "4"], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "5"}], "-", 
+        RowBox[{"3", " ", 
+         SqrtBox["3"]}]}], ")"}]}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"z", "\[Rule]", 
+     RowBox[{
+      FractionBox["1", "4"], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "5"}], "+", 
+        RowBox[{"3", " ", 
+         SqrtBox["3"]}]}], ")"}]}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"z", "\[Rule]", 
+     RowBox[{
+      FractionBox["1", "4"], " ", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "5"}], "+", 
+        RowBox[{"3", " ", 
+         SqrtBox["3"]}]}], ")"}]}]}], "}"}]}], "}"}]], "Output",
+ CellChangeTimes->{3.965786876209276*^9},
+ CellLabel->
+  "Out[190]=",ExpressionUUID->"83d3e3e1-33f3-7e41-b9e6-9e2ed2418fc4"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"4", "-", "t"}], ")"}], "^", "3"}], "+", 
+   RowBox[{"216", 
+    RowBox[{"t", "^", "2"}]}]}], "//", "Factor"}]], "Input",
+ CellChangeTimes->{{3.965787099939749*^9, 3.9657871052447243`*^9}},
+ CellLabel->
+  "In[191]:=",ExpressionUUID->"7a2f8c7c-b4c9-b548-8d6d-0cb109cd9db3"],
+
+Cell[BoxData[
+ RowBox[{"64", "-", 
+  RowBox[{"48", " ", "t"}], "+", 
+  RowBox[{"228", " ", 
+   SuperscriptBox["t", "2"]}], "-", 
+  SuperscriptBox["t", "3"]}]], "Output",
+ CellChangeTimes->{3.9657871055957794`*^9},
+ CellLabel->
+  "Out[191]=",ExpressionUUID->"7c96533b-7da3-ca4c-a086-d127a1f7c17c"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"sol", "=", 
+  RowBox[{
+   RowBox[{"Solve", "[", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"27", 
+       RowBox[{"p", "^", "2"}], 
+       RowBox[{
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{"1", "+", "p"}], ")"}], "^", "2"}], "/", 
+        RowBox[{"(", 
+         RowBox[{"4", 
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"1", "+", "p", "+", 
+             RowBox[{"p", "^", "2"}]}], ")"}], "^", "3"}]}], ")"}]}]}], "==", 
+      RowBox[{"27", 
+       RowBox[{
+        RowBox[{"t", "^", "2"}], "/", 
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{"4", "-", "t"}], ")"}], "^", "3"}]}]}]}], ",", "t"}], "]"}],
+    "//", "FullSimplify"}]}]], "Input",
+ CellChangeTimes->{{3.965789289431181*^9, 3.9657893257477474`*^9}, {
+  3.965789548171503*^9, 3.965789548679291*^9}},
+ CellLabel->
+  "In[215]:=",ExpressionUUID->"169797f8-8f28-5844-b85b-53c9ff7cd812"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{"t", "\[Rule]", 
+     FractionBox[
+      RowBox[{"4", " ", "p"}], 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"1", "+", "p"}], ")"}], "2"]]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"t", "\[Rule]", 
+     RowBox[{"-", 
+      FractionBox[
+       RowBox[{"4", " ", 
+        RowBox[{"(", 
+         RowBox[{"1", "+", "p"}], ")"}]}], 
+       SuperscriptBox["p", "2"]]}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"t", "\[Rule]", 
+     RowBox[{
+      RowBox[{"-", "4"}], " ", "p", " ", 
+      RowBox[{"(", 
+       RowBox[{"1", "+", "p"}], ")"}]}]}], "}"}]}], "}"}]], "Output",
+ CellChangeTimes->{{3.9657893223051605`*^9, 3.965789326082178*^9}, 
+   3.965789549141426*^9},
+ CellLabel->
+  "Out[215]=",ExpressionUUID->"f1515544-d97a-b847-8691-cd2f038a7298"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"8", "+", 
+         RowBox[{"t", "^", "2"}]}], ")"}], "/", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{"4", "-", "t"}], ")"}], "^", "2"}]}], ")"}], "^", "2"}], "/", 
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{"1", "-", "t"}], ")"}], "t", 
+      RowBox[{"(", 
+       RowBox[{"8", "+", "t"}], ")"}]}], ")"}]}], "/.", "sol"}], "//", 
+  "Factor"}]], "Input",
+ CellChangeTimes->{{3.9657895340582294`*^9, 3.9657895820807686`*^9}, {
+  3.96578991123435*^9, 3.9657899201675625`*^9}},
+ CellLabel->
+  "In[226]:=",ExpressionUUID->"609b5ae7-30fd-8b45-b5cb-ef345dc64856"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   FractionBox[
+    RowBox[{
+     SuperscriptBox[
+      RowBox[{"(", 
+       RowBox[{"1", "+", "p"}], ")"}], "6"], " ", 
+     SuperscriptBox[
+      RowBox[{"(", 
+       RowBox[{"1", "+", 
+        RowBox[{"4", " ", "p"}], "+", 
+        RowBox[{"8", " ", 
+         SuperscriptBox["p", "2"]}], "+", 
+        RowBox[{"4", " ", 
+         SuperscriptBox["p", "3"]}], "+", 
+        SuperscriptBox["p", "4"]}], ")"}], "2"]}], 
+    RowBox[{"64", " ", 
+     SuperscriptBox[
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "1"}], "+", "p"}], ")"}], "2"], " ", "p", " ", 
+     RowBox[{"(", 
+      RowBox[{"2", "+", "p"}], ")"}], " ", 
+     RowBox[{"(", 
+      RowBox[{"1", "+", 
+       RowBox[{"2", " ", "p"}]}], ")"}], " ", 
+     SuperscriptBox[
+      RowBox[{"(", 
+       RowBox[{"1", "+", "p", "+", 
+        SuperscriptBox["p", "2"]}], ")"}], "4"]}]], ",", 
+   RowBox[{"-", 
+    FractionBox[
+     RowBox[{
+      SuperscriptBox["p", "6"], " ", 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"2", "+", 
+         RowBox[{"4", " ", "p"}], "+", 
+         RowBox[{"2", " ", 
+          SuperscriptBox["p", "2"]}], "+", 
+         SuperscriptBox["p", "4"]}], ")"}], "2"]}], 
+     RowBox[{"64", " ", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "1"}], "+", "p"}], ")"}], " ", 
+      RowBox[{"(", 
+       RowBox[{"1", "+", "p"}], ")"}], " ", 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"2", "+", "p"}], ")"}], "2"], " ", 
+      RowBox[{"(", 
+       RowBox[{"1", "+", 
+        RowBox[{"2", " ", "p"}]}], ")"}], " ", 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"1", "+", "p", "+", 
+         SuperscriptBox["p", "2"]}], ")"}], "4"]}]]}], ",", 
+   FractionBox[
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{"1", "+", 
+       RowBox[{"2", " ", 
+        SuperscriptBox["p", "2"]}], "+", 
+       RowBox[{"4", " ", 
+        SuperscriptBox["p", "3"]}], "+", 
+       RowBox[{"2", " ", 
+        SuperscriptBox["p", "4"]}]}], ")"}], "2"], 
+    RowBox[{"64", " ", 
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", "p"}], ")"}], " ", "p", " ", 
+     RowBox[{"(", 
+      RowBox[{"1", "+", "p"}], ")"}], " ", 
+     RowBox[{"(", 
+      RowBox[{"2", "+", "p"}], ")"}], " ", 
+     SuperscriptBox[
+      RowBox[{"(", 
+       RowBox[{"1", "+", 
+        RowBox[{"2", " ", "p"}]}], ")"}], "2"], " ", 
+     SuperscriptBox[
+      RowBox[{"(", 
+       RowBox[{"1", "+", "p", "+", 
+        SuperscriptBox["p", "2"]}], ")"}], "4"]}]]}], "}"}]], "Output",
+ CellChangeTimes->{{3.9657895518157177`*^9, 3.9657895823345833`*^9}, 
+   3.965789920670315*^9},
+ CellLabel->
+  "Out[226]=",ExpressionUUID->"536e12b8-ed11-1145-a495-dc416d03e633"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"D", "[", 
+   RowBox[{
+    RowBox[{"t", "/.", "sol"}], ",", "p"}], "]"}], "//", "Factor"}]], "Input",
+ CellChangeTimes->{{3.9657896946896324`*^9, 3.965789713990719*^9}},
+ CellLabel->
+  "In[222]:=",ExpressionUUID->"a2e41e31-b9ea-b14d-9caf-caf05e1964d9"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"-", 
+    FractionBox[
+     RowBox[{"4", " ", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"-", "1"}], "+", "p"}], ")"}]}], 
+     SuperscriptBox[
+      RowBox[{"(", 
+       RowBox[{"1", "+", "p"}], ")"}], "3"]]}], ",", 
+   FractionBox[
+    RowBox[{"4", " ", 
+     RowBox[{"(", 
+      RowBox[{"2", "+", "p"}], ")"}]}], 
+    SuperscriptBox["p", "3"]], ",", 
+   RowBox[{
+    RowBox[{"-", "4"}], " ", 
+    RowBox[{"(", 
+     RowBox[{"1", "+", 
+      RowBox[{"2", " ", "p"}]}], ")"}]}]}], "}"}]], "Output",
+ CellChangeTimes->{{3.965789704532753*^9, 3.965789714583252*^9}},
+ CellLabel->
+  "Out[222]=",ExpressionUUID->"0d13fd45-2b89-4a41-9cba-2ba8dbb46be2"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.965789744052849*^9, 3.965789821509079*^9}, {
+   3.965797148279396*^9, 3.9657971505061016`*^9}, 
+   3.9658142069245815`*^9},ExpressionUUID->"33bec508-019d-4644-b81e-\
+b2f60516de82"],
+
+Cell[BoxData[
+ RowBox[{"-", 
+  FractionBox[
+   RowBox[{
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"-", "1"}], "+", "p"}], ")"}], "3"], " ", 
+    RowBox[{"(", 
+     RowBox[{"1", "+", "p"}], ")"}], " ", 
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{"1", "+", 
+       RowBox[{"2", " ", "p"}]}], ")"}], "3"]}], 
+   RowBox[{"p", " ", 
+    SuperscriptBox[
+     RowBox[{"(", 
+      RowBox[{"2", "+", "p"}], ")"}], "3"], " ", 
+    RowBox[{"(", 
+     RowBox[{"1", "+", 
+      RowBox[{"70", " ", "p"}], "+", 
+      RowBox[{"108", " ", 
+       SuperscriptBox["p", "2"]}], "+", 
+      RowBox[{"56", " ", 
+       SuperscriptBox["p", "3"]}], "+", 
+      RowBox[{"8", " ", 
+       SuperscriptBox["p", "4"]}]}], ")"}]}]]}]], "Output",
+ CellChangeTimes->{3.9657897900541744`*^9, 3.965789821746174*^9, 
+  3.9657971510166035`*^9},
+ CellLabel->
+  "Out[231]=",ExpressionUUID->"e4d950bb-8fcc-b746-a555-eb221e63ef27"]
+}, Open  ]],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.965789744378065*^9, 
+  3.9657897456132717`*^9}},ExpressionUUID->"98e385cd-9a71-8248-9509-\
+aab91b3139ab"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"Solve", "[", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"27", 
+      RowBox[{"p", "^", "2"}], 
+      RowBox[{
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{"1", "+", "p"}], ")"}], "^", "2"}], "/", 
+       RowBox[{"(", 
+        RowBox[{"4", 
+         RowBox[{
+          RowBox[{"(", 
+           RowBox[{"1", "+", "p", "+", 
+            RowBox[{"p", "^", "2"}]}], ")"}], "^", "3"}]}], ")"}]}]}], "==", 
+     RowBox[{"27", 
+      RowBox[{"q", "^", "2"}], 
+      RowBox[{
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{"1", "+", "q"}], ")"}], "^", "2"}], "/", 
+       RowBox[{"(", 
+        RowBox[{"4", 
+         RowBox[{
+          RowBox[{"(", 
+           RowBox[{"1", "+", "q", "+", 
+            RowBox[{"q", "^", "2"}]}], ")"}], "^", "3"}]}], ")"}]}]}]}], ",", 
+    "q"}], "]"}], "//", "Factor"}]], "Input",
+ CellChangeTimes->{{3.965790093916313*^9, 3.9657901039227524`*^9}},
+ CellLabel->
+  "In[228]:=",ExpressionUUID->"27d3ae67-b36d-244b-b8bb-46a2698e6e36"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{"q", "\[Rule]", 
+     RowBox[{"-", 
+      FractionBox["1", 
+       RowBox[{"1", "+", "p"}]]}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"q", "\[Rule]", 
+     RowBox[{
+      RowBox[{"-", "1"}], "-", "p"}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"q", "\[Rule]", 
+     FractionBox["1", "p"]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"q", "\[Rule]", 
+     RowBox[{"-", 
+      FractionBox[
+       RowBox[{"1", "+", "p"}], "p"]}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"q", "\[Rule]", "p"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"q", "\[Rule]", 
+     RowBox[{"-", 
+      FractionBox["p", 
+       RowBox[{"1", "+", "p"}]]}]}], "}"}]}], "}"}]], "Output",
+ CellChangeTimes->{{3.965790100977461*^9, 3.9657901042980843`*^9}},
+ CellLabel->
+  "Out[228]=",ExpressionUUID->"07dfbe14-4753-5049-aa9a-1530f3697d55"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{"(", 
+    RowBox[{"1", "-", "l", "+", 
+     RowBox[{"l", "^", "2"}]}], ")"}], "/.", 
+   RowBox[{"{", 
+    RowBox[{"l", "->", 
+     RowBox[{
+      RowBox[{"p", "^", "3"}], 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"2", "+", "p"}], ")"}], "/", 
+       RowBox[{"(", 
+        RowBox[{"1", "+", 
+         RowBox[{"2", "p"}]}], ")"}]}]}]}], "}"}]}], "//", 
+  "Factor"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"D", "[", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"p", "^", "3"}], 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{"2", "+", "p"}], ")"}], "/", 
+      RowBox[{"(", 
+       RowBox[{"1", "+", 
+        RowBox[{"2", "p"}]}], ")"}]}]}], ",", "p"}], "]"}], "//", 
+  "Factor"}]}], "Input",
+ CellChangeTimes->{{3.9658139699519405`*^9, 3.96581400404471*^9}},
+ CellLabel->
+  "In[233]:=",ExpressionUUID->"049df632-6667-a443-9293-5239606aec13"],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   RowBox[{"(", 
+    RowBox[{"1", "+", "p", "+", 
+     SuperscriptBox["p", "2"]}], ")"}], " ", 
+   RowBox[{"(", 
+    RowBox[{"1", "+", 
+     RowBox[{"3", " ", "p"}], "-", 
+     RowBox[{"5", " ", 
+      SuperscriptBox["p", "3"]}], "+", 
+     RowBox[{"3", " ", 
+      SuperscriptBox["p", "5"]}], "+", 
+     SuperscriptBox["p", "6"]}], ")"}]}], 
+  SuperscriptBox[
+   RowBox[{"(", 
+    RowBox[{"1", "+", 
+     RowBox[{"2", " ", "p"}]}], ")"}], "2"]]], "Output",
+ CellChangeTimes->{{3.965813988121277*^9, 3.965814004349964*^9}},
+ CellLabel->
+  "Out[233]=",ExpressionUUID->"11261613-44b5-ce4b-9bbf-6646f862999c"],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{"6", " ", 
+   SuperscriptBox["p", "2"], " ", 
+   SuperscriptBox[
+    RowBox[{"(", 
+     RowBox[{"1", "+", "p"}], ")"}], "2"]}], 
+  SuperscriptBox[
+   RowBox[{"(", 
+    RowBox[{"1", "+", 
+     RowBox[{"2", " ", "p"}]}], ")"}], "2"]]], "Output",
+ CellChangeTimes->{{3.965813988121277*^9, 3.965814004349964*^9}},
+ CellLabel->
+  "Out[234]=",ExpressionUUID->"a38b1d40-6bc6-2947-810d-69d20ac2be75"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{"1", "-", "l"}], ")"}], "/", 
+    RowBox[{"(", 
+     RowBox[{"l", 
+      RowBox[{"(", 
+       RowBox[{"1", "+", 
+        RowBox[{"8", "l"}]}], ")"}]}], ")"}]}], "/.", 
+   RowBox[{"{", 
+    RowBox[{"l", "->", 
+     RowBox[{"27", 
+      RowBox[{"p", "^", "2"}], 
+      RowBox[{
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{"1", "+", "p"}], ")"}], "^", "2"}], "/", 
+       RowBox[{"(", 
+        RowBox[{"4", 
+         RowBox[{
+          RowBox[{"(", 
+           RowBox[{"1", "+", "p", "+", 
+            RowBox[{"p", "^", "2"}]}], ")"}], "^", "3"}]}], ")"}]}]}]}], 
+    "}"}]}], "//", "Factor"}]], "Input",
+ CellChangeTimes->{{3.96581423035446*^9, 3.965814241418967*^9}},
+ CellLabel->
+  "In[235]:=",ExpressionUUID->"c00cd3a7-8fec-6b47-97a5-49ff865defc1"],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{
+   SuperscriptBox[
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"-", "1"}], "+", "p"}], ")"}], "2"], " ", 
+   SuperscriptBox[
+    RowBox[{"(", 
+     RowBox[{"2", "+", "p"}], ")"}], "2"], " ", 
+   SuperscriptBox[
+    RowBox[{"(", 
+     RowBox[{"1", "+", 
+      RowBox[{"2", " ", "p"}]}], ")"}], "2"], " ", 
+   SuperscriptBox[
+    RowBox[{"(", 
+     RowBox[{"1", "+", "p", "+", 
+      SuperscriptBox["p", "2"]}], ")"}], "3"]}], 
+  RowBox[{"27", " ", 
+   SuperscriptBox["p", "2"], " ", 
+   SuperscriptBox[
+    RowBox[{"(", 
+     RowBox[{"1", "+", "p"}], ")"}], "2"], " ", 
+   RowBox[{"(", 
+    RowBox[{"1", "+", 
+     RowBox[{"3", " ", "p"}], "+", 
+     RowBox[{"60", " ", 
+      SuperscriptBox["p", "2"]}], "+", 
+     RowBox[{"115", " ", 
+      SuperscriptBox["p", "3"]}], "+", 
+     RowBox[{"60", " ", 
+      SuperscriptBox["p", "4"]}], "+", 
+     RowBox[{"3", " ", 
+      SuperscriptBox["p", "5"]}], "+", 
+     SuperscriptBox["p", "6"]}], ")"}]}]]], "Output",
+ CellChangeTimes->{3.9658142416443806`*^9},
+ CellLabel->
+  "Out[235]=",ExpressionUUID->"6c3f58c3-5349-0040-b86b-1f7b5a7eef04"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"a1", "=", 
+  RowBox[{
+   RowBox[{"p", "/.", 
+    RowBox[{
+     RowBox[{"Solve", "[", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"1", "+", 
+         RowBox[{"3", " ", "p"}], "-", 
+         RowBox[{"5", " ", 
+          SuperscriptBox["p", "3"]}], "+", 
+         RowBox[{"3", " ", 
+          SuperscriptBox["p", "5"]}], "+", 
+         SuperscriptBox["p", "6"]}], ")"}], "==", "0"}], "]"}], "[", 
+     RowBox[{"[", "1", "]"}], "]"}]}], "//", "ToRadicals"}]}]], "Input",
+ CellChangeTimes->{{3.965814249744623*^9, 3.965814286805538*^9}, {
+  3.9658144893503456`*^9, 3.9658144912270527`*^9}},
+ CellLabel->
+  "In[243]:=",ExpressionUUID->"9871c71d-8fcc-e948-9fee-9350f5f93014"],
+
+Cell[BoxData[
+ RowBox[{
+  FractionBox["1", "2"], " ", 
+  RowBox[{"(", 
+   RowBox[{
+    RowBox[{"-", "1"}], "-", 
+    RowBox[{"\[ImaginaryI]", " ", 
+     SqrtBox[
+      RowBox[{
+       RowBox[{"-", "1"}], "-", 
+       RowBox[{"4", " ", 
+        RowBox[{"(", 
+         RowBox[{"1", "-", 
+          SuperscriptBox["2", 
+           RowBox[{"1", "/", "3"}]]}], ")"}]}]}]]}]}], ")"}]}]], "Output",
+ CellChangeTimes->{{3.9658142569897976`*^9, 3.9658142872287045`*^9}, 
+   3.965814491514353*^9},
+ CellLabel->
+  "Out[243]=",ExpressionUUID->"04906a80-a992-654b-916b-168e6e2e0fc6"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"a2", "=", 
+  RowBox[{
+   RowBox[{"p", "/.", 
+    RowBox[{
+     RowBox[{"Solve", "[", 
+      RowBox[{
+       RowBox[{"(", 
+        RowBox[{"1", "+", 
+         RowBox[{"3", " ", "p"}], "+", 
+         RowBox[{"60", " ", 
+          SuperscriptBox["p", "2"]}], "+", 
+         RowBox[{"115", " ", 
+          SuperscriptBox["p", "3"]}], "+", 
+         RowBox[{"60", " ", 
+          SuperscriptBox["p", "4"]}], "+", 
+         RowBox[{"3", " ", 
+          SuperscriptBox["p", "5"]}], "+", 
+         SuperscriptBox["p", "6"]}], ")"}], "==", "0"}], "]"}], "[", 
+     RowBox[{"[", "1", "]"}], "]"}]}], "//", "ToRadicals"}]}]], "Input",
+ CellChangeTimes->{{3.9658142768187256`*^9, 3.965814289307808*^9}, {
+  3.965814498366392*^9, 3.965814499775593*^9}},
+ CellLabel->
+  "In[244]:=",ExpressionUUID->"a076d00c-5a37-f148-98aa-683dd03d542a"],
+
+Cell[BoxData[
+ RowBox[{
+  FractionBox["1", "2"], " ", 
+  RowBox[{"(", 
+   RowBox[{
+    RowBox[{"-", "1"}], "-", 
+    RowBox[{"\[ImaginaryI]", " ", 
+     SqrtBox[
+      RowBox[{
+       RowBox[{"-", "1"}], "-", 
+       RowBox[{"4", " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "19"}], "-", 
+          RowBox[{"15", " ", 
+           SuperscriptBox["2", 
+            RowBox[{"1", "/", "3"}]]}], "-", 
+          RowBox[{"12", " ", 
+           SuperscriptBox["2", 
+            RowBox[{"2", "/", "3"}]]}]}], ")"}]}]}]]}]}], ")"}]}]], "Output",
+ CellChangeTimes->{{3.9658142812694225`*^9, 3.965814289621397*^9}, 
+   3.9658145001067657`*^9},
+ CellLabel->
+  "Out[244]=",ExpressionUUID->"43326754-eea4-b940-9d7f-46a8c14bd835"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"FindIntegerNullVector", "[", 
+  RowBox[{"{", 
+   RowBox[{"1", ",", "a1", ",", "a2", ",", 
+    RowBox[{"a1", " ", "a2"}]}], "}"}], "]"}]], "Input",
+ CellChangeTimes->{{3.9658142907987633`*^9, 3.9658142980244217`*^9}},
+ CellLabel->
+  "In[242]:=",ExpressionUUID->"bab1ccbf-1df1-db42-af85-3fa37379726a"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"2", ",", "1", ",", "1", ",", "2"}], "}"}]], "Output",
+ CellChangeTimes->{3.9658142982145004`*^9},
+ CellLabel->
+  "Out[242]=",ExpressionUUID->"7bb98a3d-1293-874b-89ad-4ceecf5dc249"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{"NIntegrate", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"Hypergeometric2F1", "[", 
+      RowBox[{
+       RowBox[{"1", "/", "2"}], ",", 
+       RowBox[{"1", "/", "2"}], ",", "1", ",", "l"}], "]"}], "^", "2"}], "*", 
+    RowBox[{"Sqrt", "[", "l", "]"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"l", ",", "0", ",", "1"}], "}"}], ",", 
+   RowBox[{"WorkingPrecision", "->", "25"}]}], "]"}], "\[IndentingNewLine]", 
+ RowBox[{"NIntegrate", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"Hypergeometric2F1", "[", 
+      RowBox[{
+       RowBox[{"1", "/", "2"}], ",", 
+       RowBox[{"1", "/", "2"}], ",", "1", ",", "l"}], "]"}], "^", "2"}], "/", 
+    RowBox[{"Sqrt", "[", "l", "]"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"l", ",", "0", ",", "1"}], "}"}], ",", 
+   RowBox[{"WorkingPrecision", "->", "25"}]}], "]"}]}], "Input",
+ CellChangeTimes->{{3.966214243601944*^9, 3.9662143333437347`*^9}, {
+  3.9662148996303253`*^9, 3.9662149214004803`*^9}},
+ CellLabel->
+  "In[242]:=",ExpressionUUID->"d326333d-1092-d248-864d-e3949676df83"],
+
+Cell[BoxData["1.28490331593769608980087991316265475388`25."], "Output",
+ CellChangeTimes->{{3.9662142529451847`*^9, 3.966214333768244*^9}, {
+  3.9662149045235767`*^9, 3.9662149218859386`*^9}},
+ CellLabel->
+  "Out[242]=",ExpressionUUID->"756ce7d1-2266-c643-9ac9-264390b28a10"],
+
+Cell[BoxData["2.83600546984771775012447913197438244214`25."], "Output",
+ CellChangeTimes->{{3.9662142529451847`*^9, 3.966214333768244*^9}, {
+  3.9662149045235767`*^9, 3.9662149218939533`*^9}},
+ CellLabel->
+  "Out[243]=",ExpressionUUID->"4c7e3c20-4588-ff48-9865-793abc30a0a1"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"NIntegrate", "[", 
+   RowBox[{
+    RowBox[{
+     RowBox[{
+      RowBox[{"Hypergeometric2F1", "[", 
+       RowBox[{
+        RowBox[{"1", "/", "2"}], ",", 
+        RowBox[{"1", "/", "2"}], ",", "1", ",", "l"}], "]"}], "^", "2"}], "/", 
+     RowBox[{"Sqrt", "[", 
+      RowBox[{"1", "-", "l"}], "]"}]}], ",", 
+    RowBox[{"{", 
+     RowBox[{"l", ",", "0", ",", "1"}], "}"}], ",", 
+    RowBox[{"WorkingPrecision", "->", "25"}]}], "]"}], "/", "2"}]], "Input",
+ CellChangeTimes->{{3.9662143585433445`*^9, 3.9662143861438007`*^9}, {
+  3.966214656158127*^9, 3.9662146586478615`*^9}},
+ CellLabel->
+  "In[239]:=",ExpressionUUID->"29eeaf1d-db19-6f4c-bdc7-6397d4a0fbe5"],
+
+Cell[BoxData["2.83600546984771775012447913203899869441`25."], "Output",
+ CellChangeTimes->{{3.966214359232004*^9, 3.966214386511898*^9}, 
+   3.9662146590592346`*^9},
+ CellLabel->
+  "Out[239]=",ExpressionUUID->"13a0f6c4-03d4-0442-96ee-05659367d1d7"]
+}, Open  ]],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.9662144342421284`*^9, 
+  3.9662144349623833`*^9}},ExpressionUUID->"aab74c2a-703c-ac46-b124-\
+ccb8bf182b54"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"N", "[", 
+  RowBox[{
+   RowBox[{
+    RowBox[{
+     RowBox[{"4", "q", " ", 
+      RowBox[{
+       RowBox[{"QPochhammer", "[", 
+        RowBox[{"q", "^", "2"}], "]"}], "^", "4"}], 
+      RowBox[{
+       RowBox[{
+        RowBox[{"QPochhammer", "[", 
+         RowBox[{"q", "^", "8"}], "]"}], "^", "8"}], "/", 
+       RowBox[{
+        RowBox[{"QPochhammer", "[", 
+         RowBox[{"q", "^", "4"}], "]"}], "^", "12"}]}]}], "/.", 
+     RowBox[{"{", 
+      RowBox[{"q", "->", 
+       RowBox[{"Exp", "[", 
+        RowBox[{"2", "Pi", " ", "I", " ", "z"}], "]"}]}], "}"}]}], "/.", 
+    RowBox[{"{", 
+     RowBox[{"z", "->", 
+      RowBox[{
+       RowBox[{"1", "/", "8"}], "+", 
+       RowBox[{"I", "/", "1000"}]}]}], "}"}]}], ",", "50"}], "]"}]], "Input",
+ CellChangeTimes->{{3.966231824500557*^9, 3.9662319527887554`*^9}},
+ CellLabel->
+  "In[285]:=",ExpressionUUID->"54a5f081-06e4-114e-ba6c-649a3c03fd01"],
+
+Cell[BoxData[
+ RowBox[{"6.\
+528056971678097111339626670080249318025640083449586466039866581866293655`50.*^-\
+43", "-", 
+  RowBox[{
+  "6.528056971678097111339626670080249318025640083449586466039866581866293655`\
+50.*^-43", " ", "\[ImaginaryI]"}]}]], "Output",
+ CellChangeTimes->{{3.9662318460511303`*^9, 3.9662319530930805`*^9}},
+ CellLabel->
+  "Out[285]=",ExpressionUUID->"045c504b-4846-e548-877a-07e4813d24cd"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Series", "[", 
+  RowBox[{
+   RowBox[{"Sqrt", "[", 
+    RowBox[{"1", "-", 
+     RowBox[{"x", "^", "4"}]}], "]"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"x", ",", "Infinity", ",", "2"}], "}"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.9662323728088455`*^9, 3.9662323797706776`*^9}},
+ CellLabel->
+  "In[286]:=",ExpressionUUID->"9ea79274-cc04-4840-b2e9-a9c4f8985ccc"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{
+   FractionBox[
+    RowBox[{
+     SqrtBox[
+      RowBox[{"-", 
+       SuperscriptBox["x", "4"]}]], " ", 
+     SuperscriptBox["x", "2"]}], 
+    SuperscriptBox["x", "2"]], "-", 
+   FractionBox[
+    SqrtBox[
+     RowBox[{"-", 
+      SuperscriptBox["x", "4"]}]], 
+    RowBox[{"2", " ", 
+     SuperscriptBox["x", "2"], " ", 
+     SuperscriptBox["x", "2"]}]], "+", 
+   InterpretationBox[
+    SuperscriptBox[
+     RowBox[{"O", "[", 
+      FractionBox["1", "x"], "]"}], "3"],
+    SeriesData[$CellContext`x, 
+     DirectedInfinity[1], {}, -2, 3, 1],
+    Editable->False]}],
+  SeriesData[$CellContext`x, 
+   DirectedInfinity[
+   1], {$CellContext`x^(-2) (-$CellContext`x^4)^Rational[1, 2], 0, 0, 0, 
+    Rational[-1, 2] $CellContext`x^(-2) (-$CellContext`x^4)^
+     Rational[1, 2]}, -2, 3, 1],
+  Editable->False]], "Output",
+ CellChangeTimes->{3.9662323800946484`*^9},
+ CellLabel->
+  "Out[286]=",ExpressionUUID->"fb15151c-b74e-8246-8662-3ebc5a0c29ca"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Integrate", "[", 
+  RowBox[{
+   RowBox[{"1", "/", 
+    RowBox[{"Sqrt", "[", 
+     RowBox[{"x", 
+      RowBox[{"(", 
+       RowBox[{"1", "-", "x"}], ")"}], 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"1", "/", "E"}], "-", "x"}], ")"}]}], "]"}]}], ",", 
+   RowBox[{"{", 
+    RowBox[{"x", ",", "0", ",", 
+     RowBox[{"1", "/", "E"}]}], "}"}]}], "]"}]], "Input",
+ CellChangeTimes->{{3.9662906560433636`*^9, 3.9662907080616093`*^9}},
+ CellLabel->
+  "In[288]:=",ExpressionUUID->"46a3bc57-7aad-f24f-9b25-38caac1ad17f"],
+
+Cell[BoxData[
+ RowBox[{"2", " ", 
+  RowBox[{"EllipticK", "[", 
+   FractionBox["1", "\[ExponentialE]"], "]"}]}]], "Output",
+ CellChangeTimes->{{3.9662906974453716`*^9, 3.966290711767023*^9}},
+ CellLabel->
+  "Out[288]=",ExpressionUUID->"72b18cd3-7eb8-7642-927a-14bdf2d59c17"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"27", "*", "s", "*", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{"s", "+", "8"}], ")"}], "^", "3"}], "/", 
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"s", "^", "3"}], "-", 
+      RowBox[{"3", "*", 
+       RowBox[{"s", "^", "2"}]}], "+", 
+      RowBox[{"3", "*", "s"}], "-", "1"}], ")"}]}]}], "//", 
+  "Factor"}]], "Input",
+ CellChangeTimes->{{3.966293517755348*^9, 3.9662935319944897`*^9}},
+ CellLabel->
+  "In[290]:=",ExpressionUUID->"86f4217b-87b6-f04c-a959-aa73b76b8cdf"],
+
+Cell[BoxData[
+ FractionBox[
+  RowBox[{"27", " ", "s", " ", 
+   SuperscriptBox[
+    RowBox[{"(", 
+     RowBox[{"8", "+", "s"}], ")"}], "3"]}], 
+  SuperscriptBox[
+   RowBox[{"(", 
+    RowBox[{
+     RowBox[{"-", "1"}], "+", "s"}], ")"}], "3"]]], "Output",
+ CellChangeTimes->{{3.966293529308447*^9, 3.9662935323075104`*^9}},
+ CellLabel->
+  "Out[290]=",ExpressionUUID->"8a28186a-d05a-e64f-8283-a8a27bdf3ba9"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"Solve", "[", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"27", "*", "s", "*", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"(", 
+           RowBox[{"s", "+", "8"}], ")"}], "^", "3"}], "/", 
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"s", "^", "3"}], "-", 
+           RowBox[{"3", "*", 
+            RowBox[{"s", "^", "2"}]}], "+", 
+           RowBox[{"3", "*", "s"}], "-", "1"}], ")"}]}]}], "/.", 
+       RowBox[{"{", 
+        RowBox[{"s", "->", "E"}], "}"}]}], ")"}], "==", 
+     RowBox[{"27", "*", "x", "*", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{"x", "+", "8"}], ")"}], "^", "3"}], "/", 
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"x", "^", "3"}], "-", 
+         RowBox[{"3", "*", 
+          RowBox[{"x", "^", "2"}]}], "+", 
+         RowBox[{"3", "*", "x"}], "-", "1"}], ")"}]}]}]}], ",", "x"}], "]"}], 
+  "//", "FullSimplify"}]], "Input",
+ CellChangeTimes->{{3.966293535285145*^9, 3.9662936335717144`*^9}, {
+  3.966293671362028*^9, 3.9662936974574013`*^9}},
+ CellLabel->
+  "In[304]:=",ExpressionUUID->"44be52c6-51ac-d44e-b94a-17666686435f"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{"x", "\[Rule]", "\[ExponentialE]"}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"x", "\[Rule]", 
+     FractionBox[
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{"2", "+", 
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"1", "/", "3"}]]}], ")"}], "3"], 
+      SuperscriptBox[
+       RowBox[{"(", 
+        RowBox[{
+         RowBox[{"-", "1"}], "+", 
+         SuperscriptBox["\[ExponentialE]", 
+          RowBox[{"1", "/", "3"}]]}], ")"}], "3"]]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"x", "\[Rule]", 
+     InterpretationBox[
+      TemplateBox[{"Root", 
+        RowBox[{
+          InterpretationBox[
+           StyleBox[
+            TemplateBox[{"\"0.356\"", 
+              DynamicBox[
+               FEPrivate`FrontEndResource[
+               "FEExpressions", "NumericalApproximationElider"]]}, 
+             "RowDefault"], ShowStringCharacters -> False], 
+           0.35591376463722218526086749079695437104`15.864375676206153, 
+           Editable -> False], "-", 
+          RowBox[{
+            InterpretationBox[
+             StyleBox[
+              TemplateBox[{"\"0.507\"", 
+                DynamicBox[
+                 FEPrivate`FrontEndResource[
+                 "FEExpressions", "NumericalApproximationElider"]]}, 
+               "RowDefault"], ShowStringCharacters -> False], 
+             0.50711261237527538447977804025867953897`16.018135303939182, 
+             Editable -> False], " ", "\[ImaginaryI]"}]}], 
+        TagBox[
+         RowBox[{"Root", "[", 
+           RowBox[{
+             RowBox[{
+               RowBox[{
+                 RowBox[{"-", "512"}], "-", 
+                 RowBox[{"192", " ", "\[ExponentialE]"}], "-", 
+                 RowBox[{"24", " ", 
+                   SuperscriptBox["\[ExponentialE]", "2"]}], "-", 
+                 SuperscriptBox["\[ExponentialE]", "3"], "+", 
+                 RowBox[{
+                   RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"-", "192"}], "+", 
+                    RowBox[{"2088", " ", "\[ExponentialE]"}], "-", 
+                    RowBox[{"441", " ", 
+                    SuperscriptBox["\[ExponentialE]", "2"]}], "+", 
+                    RowBox[{"3", " ", 
+                    SuperscriptBox["\[ExponentialE]", "3"]}]}], ")"}], " ", 
+                   "#1"}], "+", 
+                 RowBox[{
+                   RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"-", "24"}], "-", 
+                    RowBox[{"441", " ", "\[ExponentialE]"}], "-", 
+                    RowBox[{"261", " ", 
+                    SuperscriptBox["\[ExponentialE]", "2"]}], "-", 
+                    RowBox[{"3", " ", 
+                    SuperscriptBox["\[ExponentialE]", "3"]}]}], ")"}], " ", 
+                   SuperscriptBox["#1", "2"]}], "+", 
+                 RowBox[{
+                   RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"-", "1"}], "+", 
+                    RowBox[{"3", " ", "\[ExponentialE]"}], "-", 
+                    RowBox[{"3", " ", 
+                    SuperscriptBox["\[ExponentialE]", "2"]}], "+", 
+                    SuperscriptBox["\[ExponentialE]", "3"]}], ")"}], " ", 
+                   SuperscriptBox["#1", "3"]}]}], "&"}], ",", "2"}], "]"}], 
+         Short[#, 7]& ], 
+        Complex[0.3559137646372222, -0.5071126123752754]},
+       "NumericalApproximation"],
+      Root[-512 - 192 E - 24 E^2 - 
+       E^3 + (-192 + 2088 E - 441 E^2 + 3 E^3) # + (-24 - 441 E - 261 E^2 - 3 
+         E^3) #^2 + (-1 + 3 E - 3 E^2 + E^3) #^3& , 2]]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{"x", "\[Rule]", 
+     InterpretationBox[
+      TemplateBox[{"Root", 
+        RowBox[{
+          InterpretationBox[
+           StyleBox[
+            TemplateBox[{"\"0.356\"", 
+              DynamicBox[
+               FEPrivate`FrontEndResource[
+               "FEExpressions", "NumericalApproximationElider"]]}, 
+             "RowDefault"], ShowStringCharacters -> False], 
+           0.35591376463722218526086749079695437104`15.864375676206153, 
+           Editable -> False], "+", 
+          RowBox[{
+            InterpretationBox[
+             StyleBox[
+              TemplateBox[{"\"0.507\"", 
+                DynamicBox[
+                 FEPrivate`FrontEndResource[
+                 "FEExpressions", "NumericalApproximationElider"]]}, 
+               "RowDefault"], ShowStringCharacters -> False], 
+             0.50711261237527538447977804025867953897`16.018135303939182, 
+             Editable -> False], " ", "\[ImaginaryI]"}]}], 
+        TagBox[
+         RowBox[{"Root", "[", 
+           RowBox[{
+             RowBox[{
+               RowBox[{
+                 RowBox[{"-", "512"}], "-", 
+                 RowBox[{"192", " ", "\[ExponentialE]"}], "-", 
+                 RowBox[{"24", " ", 
+                   SuperscriptBox["\[ExponentialE]", "2"]}], "-", 
+                 SuperscriptBox["\[ExponentialE]", "3"], "+", 
+                 RowBox[{
+                   RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"-", "192"}], "+", 
+                    RowBox[{"2088", " ", "\[ExponentialE]"}], "-", 
+                    RowBox[{"441", " ", 
+                    SuperscriptBox["\[ExponentialE]", "2"]}], "+", 
+                    RowBox[{"3", " ", 
+                    SuperscriptBox["\[ExponentialE]", "3"]}]}], ")"}], " ", 
+                   "#1"}], "+", 
+                 RowBox[{
+                   RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"-", "24"}], "-", 
+                    RowBox[{"441", " ", "\[ExponentialE]"}], "-", 
+                    RowBox[{"261", " ", 
+                    SuperscriptBox["\[ExponentialE]", "2"]}], "-", 
+                    RowBox[{"3", " ", 
+                    SuperscriptBox["\[ExponentialE]", "3"]}]}], ")"}], " ", 
+                   SuperscriptBox["#1", "2"]}], "+", 
+                 RowBox[{
+                   RowBox[{"(", 
+                    RowBox[{
+                    RowBox[{"-", "1"}], "+", 
+                    RowBox[{"3", " ", "\[ExponentialE]"}], "-", 
+                    RowBox[{"3", " ", 
+                    SuperscriptBox["\[ExponentialE]", "2"]}], "+", 
+                    SuperscriptBox["\[ExponentialE]", "3"]}], ")"}], " ", 
+                   SuperscriptBox["#1", "3"]}]}], "&"}], ",", "3"}], "]"}], 
+         Short[#, 7]& ], 
+        Complex[0.3559137646372222, 0.5071126123752754]},
+       "NumericalApproximation"],
+      Root[-512 - 192 E - 24 E^2 - 
+       E^3 + (-192 + 2088 E - 441 E^2 + 3 E^3) # + (-24 - 441 E - 261 E^2 - 3 
+         E^3) #^2 + (-1 + 3 E - 3 E^2 + E^3) #^3& , 3]]}], "}"}]}], 
+  "}"}]], "Output",
+ CellChangeTimes->{{3.966293543420147*^9, 3.9662936348316765`*^9}, {
+  3.9662936774007015`*^9, 3.9662937038740177`*^9}},
+ CellLabel->
+  "Out[304]=",ExpressionUUID->"364ca0b8-be79-4841-b8be-cec02615d3db"]
+}, Open  ]]
+},
+WindowSize->{1200, 682.5},
+WindowMargins->{{-4.875, Automatic}, {Automatic, -4.875}},
+FrontEndVersion->"14.0 for Microsoft Windows (64-bit) (2023\:5e7412\:670812\
+\:65e5)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"33ead400-2537-a047-bc6c-b3fd81e07a28"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[558, 20, 11374, 333, 333, "Input",ExpressionUUID->"3a557f3c-5504-c147-bd54-bffd75728762"],
+Cell[CellGroupData[{
+Cell[11957, 357, 835, 24, 78, "Input",ExpressionUUID->"2cf8c78c-aa22-7140-af4b-45e1fca65d61"],
+Cell[12795, 383, 1151, 32, 32, "Output",ExpressionUUID->"175105ac-c22b-2043-bbae-da469ab59aca"],
+Cell[13949, 417, 1151, 32, 32, "Output",ExpressionUUID->"a872c592-0273-2542-a40d-a87ba0ed2d32"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[15137, 454, 1200, 32, 43, "Input",ExpressionUUID->"90187a4f-e2a1-7044-aa43-3ad72c5ff3ae"],
+Cell[16340, 488, 4821, 89, 375, "Output",ExpressionUUID->"626768e0-8ea0-c243-a65c-3f4fd3e41a7a"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[21198, 582, 246, 5, 43, "Input",ExpressionUUID->"0753c6f8-0c45-1e47-8034-e14c49c32876"],
+Cell[21447, 589, 1176, 21, 43, "Message",ExpressionUUID->"d64e487b-930b-6848-9d6a-f333a77f8066"],
+Cell[22626, 612, 4038, 96, 231, "Output",ExpressionUUID->"5e5ef3b3-ec7e-684f-97f7-0df56559db22"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[26701, 713, 342, 9, 28, "Input",ExpressionUUID->"031904c3-c35f-1a4e-9a98-ecfb7db87d44"],
+Cell[27046, 724, 341, 9, 53, "Output",ExpressionUUID->"3fff6228-65c4-ef48-b896-b71a191ffb60"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[27424, 738, 1176, 35, 71, "Input",ExpressionUUID->"10aaf884-f13a-954c-8001-f6d6e470cdba"],
+Cell[28603, 775, 396, 7, 32, "Output",ExpressionUUID->"55604375-349d-4e4d-8954-292aa7ab7577"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[29036, 787, 1265, 40, 71, "Input",ExpressionUUID->"1a6aceea-9c07-7d43-9f3d-5cc35a5b1e09"],
+Cell[30304, 829, 244, 4, 32, "Output",ExpressionUUID->"210e72a3-56d3-204a-9def-e19129f22c38"]
+}, Open  ]],
+Cell[30563, 836, 153, 3, 28, "Input",ExpressionUUID->"d0c64b75-cc3e-d14b-b056-027876f120af"],
+Cell[CellGroupData[{
+Cell[30741, 843, 446, 13, 43, "Input",ExpressionUUID->"81e048a2-9637-4447-aad1-f0021c0ece9a"],
+Cell[31190, 858, 536, 17, 46, "Output",ExpressionUUID->"fbea3de9-021f-0248-be4c-0f7b051896e4"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[31763, 880, 527, 16, 43, "Input",ExpressionUUID->"71c89bbc-fa3a-2940-88d5-a30267d920cb"],
+Cell[32293, 898, 2513, 71, 84, "Output",ExpressionUUID->"dcdd485d-f5bb-f942-829e-40dee66ef636"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[34843, 974, 939, 30, 78, "Input",ExpressionUUID->"c242906f-3962-a04f-97dd-1290e34b24b3"],
+Cell[35785, 1006, 9754, 250, 232, "Output",ExpressionUUID->"afe180e0-bbab-644a-b1ee-d399b02b2a79"]
+}, Open  ]],
+Cell[45554, 1259, 4377, 136, 69, "Input",ExpressionUUID->"7e9eb2de-0760-0445-8f7b-4671c70c9e98"],
+Cell[CellGroupData[{
+Cell[49956, 1399, 516, 14, 43, "Input",ExpressionUUID->"59a7e416-0688-b140-9975-24dd2cea22de"],
+Cell[50475, 1415, 4638, 123, 128, "Output",ExpressionUUID->"83167289-637d-434b-93ed-73347235f41c"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[55150, 1543, 302, 7, 43, "Input",ExpressionUUID->"d7ad1426-e337-4749-b6e4-ff70d287d27b"],
+Cell[55455, 1552, 1465, 24, 128, "Output",ExpressionUUID->"3b72b2d5-4cd1-6547-a907-4b857da7f68b"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[56957, 1581, 599, 16, 43, "Input",ExpressionUUID->"6bcc6b23-479d-3345-9d4d-13c60ac6e15d"],
+Cell[57559, 1599, 4892, 121, 147, "Output",ExpressionUUID->"a519a5bf-4184-8646-a72f-d858b867625b"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[62488, 1725, 320, 9, 28, "Input",ExpressionUUID->"4000e3aa-0a03-1440-be94-9235aa93c27a"],
+Cell[62811, 1736, 350, 9, 32, "Output",ExpressionUUID->"0311690d-d8f8-c14b-859a-88b0cf465d2b"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[63198, 1750, 849, 23, 43, "Input",ExpressionUUID->"ff446f42-f004-6244-bdd7-45757aa92c3c"],
+Cell[64050, 1775, 3915, 116, 71, "Output",ExpressionUUID->"93ac099d-2189-224a-a1a7-5ce60e7312e9"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[68002, 1896, 392, 7, 43, "Input",ExpressionUUID->"2c9bb58a-f428-cb4a-86e8-ef4126fcef0f"],
+Cell[68397, 1905, 1382, 32, 52, "Output",ExpressionUUID->"3b3008c9-53e8-5b4a-b510-8cbd6f7880d1"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[69816, 1942, 522, 16, 28, "Input",ExpressionUUID->"1862abad-3d62-2b42-900e-ac0a1c38c5d2"],
+Cell[70341, 1960, 4600, 123, 128, "Output",ExpressionUUID->"7bcbe570-4b3f-824d-82d2-a73a8162be51"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[74978, 2088, 704, 20, 43, "Input",ExpressionUUID->"f7e81187-d4ed-4341-8dfd-3e8bf9d3897c"],
+Cell[75685, 2110, 529, 14, 56, "Output",ExpressionUUID->"63a6c6c1-27da-2647-8e5f-b7dc965f7802"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[76251, 2129, 441, 14, 43, "Input",ExpressionUUID->"68784655-e581-6243-ad4c-62166cb341ba"],
+Cell[76695, 2145, 407, 12, 56, "Output",ExpressionUUID->"e04710ec-95ad-e446-b543-5482e0c0f7b8"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[77139, 2162, 722, 20, 43, "Input",ExpressionUUID->"af6a4fd2-a6dd-ba46-bfdf-508d75556e54"],
+Cell[77864, 2184, 222, 3, 32, "Output",ExpressionUUID->"1cb8984b-c385-3643-b04b-ad7bde12222e"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[78123, 2192, 1050, 28, 43, "Input",ExpressionUUID->"0a2936df-1ba6-f948-92b5-b3694b65ce05"],
+Cell[79176, 2222, 342, 5, 32, "Output",ExpressionUUID->"08e682c3-90b6-ad41-b908-d7b755653e6a"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[79555, 2232, 991, 30, 43, "Input",ExpressionUUID->"279fb022-4875-494f-8515-8ccdcd4501da"],
+Cell[80549, 2264, 244, 4, 32, "Output",ExpressionUUID->"0eba3dfc-5807-7440-ad99-d65a9d7c7d07"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[80830, 2273, 1017, 31, 43, "Input",ExpressionUUID->"b44cfebd-8b74-f24f-857e-e844425b5927"],
+Cell[81850, 2306, 312, 7, 32, "Output",ExpressionUUID->"4175e5e4-89a7-674b-a4c5-75debe6aab72"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[82199, 2318, 505, 16, 43, "Input",ExpressionUUID->"a0c8bb6d-c48d-9141-b652-352d11c371f2"],
+Cell[82707, 2336, 1150, 41, 47, "Output",ExpressionUUID->"83d3e3e1-33f3-7e41-b9e6-9e2ed2418fc4"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[83894, 2382, 350, 10, 43, "Input",ExpressionUUID->"7a2f8c7c-b4c9-b548-8d6d-0cb109cd9db3"],
+Cell[84247, 2394, 296, 8, 32, "Output",ExpressionUUID->"7c96533b-7da3-ca4c-a086-d127a1f7c17c"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[84580, 2407, 913, 28, 43, "Input",ExpressionUUID->"169797f8-8f28-5844-b85b-53c9ff7cd812"],
+Cell[85496, 2437, 836, 27, 51, "Output",ExpressionUUID->"f1515544-d97a-b847-8691-cd2f038a7298"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[86369, 2469, 724, 23, 43, "Input",ExpressionUUID->"609b5ae7-30fd-8b45-b5cb-ef345dc64856"],
+Cell[87096, 2494, 2716, 87, 59, "Output",ExpressionUUID->"536e12b8-ed11-1145-a495-dc416d03e633"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[89849, 2586, 286, 7, 43, "Input",ExpressionUUID->"a2e41e31-b9ea-b14d-9caf-caf05e1964d9"],
+Cell[90138, 2595, 709, 24, 51, "Output",ExpressionUUID->"0d13fd45-2b89-4a41-9cba-2ba8dbb46be2"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[90884, 2624, 229, 4, 28, "Input",ExpressionUUID->"33bec508-019d-4644-b81e-b2f60516de82"],
+Cell[91116, 2630, 929, 30, 56, "Output",ExpressionUUID->"e4d950bb-8fcc-b746-a555-eb221e63ef27"]
+}, Open  ]],
+Cell[92060, 2663, 154, 3, 28, "Input",ExpressionUUID->"98e385cd-9a71-8248-9509-aab91b3139ab"],
+Cell[CellGroupData[{
+Cell[92239, 2670, 1005, 32, 43, "Input",ExpressionUUID->"27d3ae67-b36d-244b-b8bb-46a2698e6e36"],
+Cell[93247, 2704, 888, 29, 50, "Output",ExpressionUUID->"07dfbe14-4753-5049-aa9a-1530f3697d55"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[94172, 2738, 900, 31, 78, "Input",ExpressionUUID->"049df632-6667-a443-9293-5239606aec13"],
+Cell[95075, 2771, 645, 20, 56, "Output",ExpressionUUID->"11261613-44b5-ce4b-9bbf-6646f862999c"],
+Cell[95723, 2793, 430, 13, 54, "Output",ExpressionUUID->"a38b1d40-6bc6-2947-810d-69d20ac2be75"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[96190, 2811, 838, 28, 43, "Input",ExpressionUUID->"c00cd3a7-8fec-6b47-97a5-49ff865defc1"],
+Cell[97031, 2841, 1126, 37, 59, "Output",ExpressionUUID->"6c3f58c3-5349-0040-b86b-1f7b5a7eef04"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[98194, 2883, 701, 19, 45, "Input",ExpressionUUID->"9871c71d-8fcc-e948-9fee-9350f5f93014"],
+Cell[98898, 2904, 570, 18, 47, "Output",ExpressionUUID->"04906a80-a992-654b-916b-168e6e2e0fc6"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[99505, 2927, 847, 23, 45, "Input",ExpressionUUID->"a076d00c-5a37-f148-98aa-683dd03d542a"],
+Cell[100355, 2952, 739, 23, 47, "Output",ExpressionUUID->"43326754-eea4-b940-9d7f-46a8c14bd835"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[101131, 2980, 323, 7, 43, "Input",ExpressionUUID->"bab1ccbf-1df1-db42-af85-3fa37379726a"],
+Cell[101457, 2989, 220, 5, 32, "Output",ExpressionUUID->"7bb98a3d-1293-874b-89ad-4ceecf5dc249"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[101714, 2999, 1063, 28, 78, "Input",ExpressionUUID->"d326333d-1092-d248-864d-e3949676df83"],
+Cell[102780, 3029, 275, 4, 32, "Output",ExpressionUUID->"756ce7d1-2266-c643-9ac9-264390b28a10"],
+Cell[103058, 3035, 275, 4, 32, "Output",ExpressionUUID->"4c7e3c20-4588-ff48-9865-793abc30a0a1"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[103370, 3044, 693, 18, 43, "Input",ExpressionUUID->"29eeaf1d-db19-6f4c-bdc7-6397d4a0fbe5"],
+Cell[104066, 3064, 248, 4, 32, "Output",ExpressionUUID->"13a0f6c4-03d4-0442-96ee-05659367d1d7"]
+}, Open  ]],
+Cell[104329, 3071, 156, 3, 28, "Input",ExpressionUUID->"aab74c2a-703c-ac46-b124-ccb8bf182b54"],
+Cell[CellGroupData[{
+Cell[104510, 3078, 919, 27, 43, "Input",ExpressionUUID->"54a5f081-06e4-114e-ba6c-649a3c03fd01"],
+Cell[105432, 3107, 411, 9, 32, "Output",ExpressionUUID->"045c504b-4846-e548-877a-07e4813d24cd"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[105880, 3121, 384, 10, 43, "Input",ExpressionUUID->"9ea79274-cc04-4840-b2e9-a9c4f8985ccc"],
+Cell[106267, 3133, 986, 32, 53, "Output",ExpressionUUID->"fb15151c-b74e-8246-8662-3ebc5a0c29ca"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[107290, 3170, 545, 16, 43, "Input",ExpressionUUID->"46a3bc57-7aad-f24f-9b25-38caac1ad17f"],
+Cell[107838, 3188, 273, 6, 48, "Output",ExpressionUUID->"72b18cd3-7eb8-7642-927a-14bdf2d59c17"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[108148, 3199, 525, 16, 43, "Input",ExpressionUUID->"86f4217b-87b6-f04c-a959-aa73b76b8cdf"],
+Cell[108676, 3217, 403, 12, 53, "Output",ExpressionUUID->"8a28186a-d05a-e64f-8283-a8a27bdf3ba9"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[109116, 3234, 1180, 35, 43, "Input",ExpressionUUID->"44be52c6-51ac-d44e-b94a-17666686435f"],
+Cell[110299, 3271, 6900, 161, 107, "Output",ExpressionUUID->"364ca0b8-be79-4841-b8be-cec02615d3db"]
+}, Open  ]]
+}
+]
+*)
+

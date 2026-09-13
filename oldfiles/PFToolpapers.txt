@@ -1,0 +1,189 @@
+D:\PFTool\papers\eta
+D:\PFTool\papers\K3
+D:\PFTool\papers\New
+D:\PFTool\papers\Transformation Formulas for Generalized Dedekind Eta Functions
+D:\PFTool\papers\[1502.02778] Arithmetic and intermediate Jacobians of some rigid Calabi-Yau threefolds_files
+D:\PFTool\papers\2-ADIC PROPERTIES OF MODULAR FUNCTIONS ASSOCIATED TO FERMAT CURVES.pdf
+D:\PFTool\papers\A Cubic Counterpart of Jacobi's Identity and the AGM.pdf
+D:\PFTool\papers\A Detailed Proof of the Chudnovsky Formula with Means of Basic Complex Analysis.pdf
+D:\PFTool\papers\A dictionary of modular threefolds.pdf
+D:\PFTool\papers\A FINITE FIELD HYPERGEOMETRIC FUNCTION ASSOCIATED TO EIGENVALUES OF A SIEGEL EIGENFORM.pdf
+D:\PFTool\papers\A HYPERGEOMETRIC VERSION OF THE MODULARITY OF RIGID CALABI–YAU MANIFOLDS.pdf
+D:\PFTool\papers\A one parameter family of Calabi-Yau manifolds with attractor points of rank two.pdf
+D:\PFTool\papers\A pair of Calabi-Yau manifolds as an exactly soluble superconformal.pdf
+D:\PFTool\papers\A user’s guide to basic knot and link theory.pdf
+D:\PFTool\papers\a004016 Modular Forms on non-compact arithmetic triangle groups.pdf
+D:\PFTool\papers\AESZ Tables of Calabi-Yau equations.pdf
+D:\PFTool\papers\ALGEBRAIC CURVES UNIFORMIZED BY CONGRUENCE SUBGROUPS OF TRIANGLE GROUPS.pdf
+D:\PFTool\papers\Algebraic transformations of Gauss hypergeometric functions.pdf
+D:\PFTool\papers\Apery-like sequences defined by four-term recurrence relations.pdf
+D:\PFTool\papers\artin_notes_deformationthy.pdf
+D:\PFTool\papers\Atkin and Swinnerton-Dyer congruences and noncongruence modular forms.pdf
+D:\PFTool\papers\Attractors and The Holomorphic Anomaly.pdf
+D:\PFTool\papers\Automorphic forms for triangle groups.pdf
+D:\PFTool\papers\A_Gaussian_hypergeometric_series_evaluation_and_Ap.pdf
+D:\PFTool\papers\Beauville.pdf
+D:\PFTool\papers\Bönisch_2023_Modularity of special motives of rank four associated with Calabi-Yau threefolds.pdf
+D:\PFTool\papers\Calabi-Yau manifolds over finite fields I.pdf
+D:\PFTool\papers\Calabi-Yau manifolds over finite fields II.pdf
+D:\PFTool\papers\Calabi-Yau manifolds realizing symplectically rigid monodromy tuples.pdf
+D:\PFTool\papers\Calabi-Yau operators of degree two.pdf
+D:\PFTool\papers\CALABI-YAU THREEFOLDS FIBRED BY KUMMER SURFACES ASSOCIATED TO PRODUCTS OF ELLIPTIC CURVES.pdf
+D:\PFTool\papers\Calabi-Yau Threefolds with Small Hodge Numbers.pdf
+D:\PFTool\papers\Categorical Mirror Symmetry The Elliptic Curve.pdf
+D:\PFTool\papers\CLASSIFICATION OF TORSION-FREE GENUS ZERO CONGRUENCE GROUPS.pdf
+D:\PFTool\papers\Congruence Subgroups of Groups Commensurable with PSL2Z of Genus 0 and 1.pdf
+D:\PFTool\papers\Continued Fractions and Modular Functions level5 Ramanujan W Duke.pdf
+D:\PFTool\papers\CORRESPONDENCES BETWEEN MODULAR CALABI-YAU FIBER PRODUCTS.pdf
+D:\PFTool\papers\Criteria for complex multiplication and transcendence properties of automorphic functions.pdf
+D:\PFTool\papers\CUSP FORMS OF WEIGHT 1 ASSOCIATED TO FERMAT CURVES.pdf
+D:\PFTool\papers\Cusps, Congruence Groups and Monstrous Dessins.pdf
+D:\PFTool\papers\D-brane masses at special ﬁbres of hypergeometric families of Calabi-Yau threefolds, modular forms, and periods.pdf
+D:\PFTool\papers\Degenerations of del Pezzo surfaces I.pdf
+D:\PFTool\papers\DIFFERENTIAL EQUATIONS, MIRROR MAPS AND ZETA VALUES.pdf
+D:\PFTool\papers\Elliptic surfaces with four singular fibres.pdf
+D:\PFTool\papers\EXPLICIT HYPERGEOMETRIC MODULARITY OF CERTAIN WEIGHT TWO AND FOUR HECKE EIGENFORM.pdf
+D:\PFTool\papers\FIBER PRODUCTS OF ELLIPTIC SURFACES WITH SECTION AND ASSOCIATED KUMMER FIBRATIONS.pdf
+D:\PFTool\papers\FIBERING OUT CALABI-YAU MOTIVES.pdf
+D:\PFTool\papers\Flux Modularity, F-Theory, and Rational Models.pdf
+D:\PFTool\papers\Frederik Denef Les Houches Lectures on Constructing String Vacua.pdf
+D:\PFTool\papers\Frobenius_constants_for_families_of_elliptic_curve.pdf
+D:\PFTool\papers\from sage.modular.hypergeometric_mo.txt
+D:\PFTool\papers\Fuchsian groups, automorphic functions and Schwarzians.pdf
+D:\PFTool\papers\GENERALIZATIONS OF CLAUSEN’S FORMULA AND ALGEBRAIC TRANSFORMATIONS OF CALABI-YAU DIFFERENTIAL EQUATIONS.pdf
+D:\PFTool\papers\Genus Zero Modular Functions.pdf
+D:\PFTool\papers\GKZ Hypergeometric Series for the Hesse Pencil, Chain Integrals and Orbifold Singularities.pdf
+D:\PFTool\papers\Hadamard products and BPS networks.pdf
+D:\PFTool\papers\Handbook of Special Functions Derivatives Integrals Series and Other Formulas.pdf
+D:\PFTool\papers\Hesse pencil.pdf
+D:\PFTool\papers\Hodge Numbers for All CICY Quotients.pdf
+D:\PFTool\papers\Hodge Numbers from Picard–Fuchs Equations.pdf
+D:\PFTool\papers\HYPERGEOMETRIC FUNCTIONS, CHARACTER SUMS AND APPLICATIONS.pdf
+D:\PFTool\papers\Hypergeometric local systems over Q with Hodge vector (1, 1, 1, 1).pdf
+D:\PFTool\papers\Hypergeometric motives and the generalized Fermat equation.pdf
+D:\PFTool\papers\HYPERGEOMETRIC MOTIVES FROM EULER INTEGRAL REPRESENTATIONS.pdf
+D:\PFTool\papers\HYPERGEOMETRIC SERIES, MODULAR LINEAR DIFFERENTIAL EQUATIONS, AND VECTOR-VALUED MODULAR FORMS.pdf
+D:\PFTool\papers\INTEGRAL SOLUTIONS OF APERY-LIKE RECURRENCE EQUATIONS.pdf
+D:\PFTool\papers\Interpolated Ap´ery numbers, quasiperiods of modular forms, and motivic gamma functions.pdf
+D:\PFTool\papers\Interpolated sequences and critical L-values of modular forms.pdf
+D:\PFTool\papers\Investigations in Calabi-Yau Modularity and Mirror Symmetry.pdf
+D:\PFTool\papers\Irrationality proofs using modular forms Beukers.pdf
+D:\PFTool\papers\j and q can never be algebraic at the same time Une preuve de la conjecture de Mahler-Manin.pdf
+D:\PFTool\papers\Joseph+McGovern+DPhil+Thesis+Data.nb
+D:\PFTool\papers\K3 surfaces with Picard rank 20.pdf
+D:\PFTool\papers\LAURENT POLYNOMIALS IN MIRROR SYMMETRY WHY AND HOW.pdf
+D:\PFTool\papers\LEVEL 14 AND 15 ANALOGUES OF RAMANUJAN’S ELLIPTIC FUNCTIONS TO ALTERNATIVE BASES.pdf
+D:\PFTool\papers\lmfdb_ec_curvedata_conductor1000.txt
+D:\PFTool\papers\Local Zeta Functions From Calabi-Yau Differential Equations.pdf
+D:\PFTool\papers\Mahler Measure Variations, Eisenstein Series and Instanton Expansions Jan Stienstra.pdf
+D:\PFTool\papers\MasterThesisBoenisch.pdf
+D:\PFTool\papers\Mirror Maps and Instanton Sums for Complete Intersections in Weighted Projective Space.pdf
+D:\PFTool\papers\Mirror Maps, Modular Relations and Hypergeometric Series I.pdf
+D:\PFTool\papers\MODULAR CALABI–YAU THREEFOLDS OF LEVEL EIGHT.pdf
+D:\PFTool\papers\MODULAR FORMS AND CERTAIN 2F1(1) HYPERGEOMETRIC SERIES.pdf
+D:\PFTool\papers\Modular Forms in PariGP.pdf
+D:\PFTool\papers\Modular Froms of Weight one half.pdf
+D:\PFTool\papers\Modular Linear Differential Equations for Hecke and Fricke Groups.pdf
+D:\PFTool\papers\modular subgroups, forms, curves and surfaces.pdf
+D:\PFTool\papers\MODULAR SYMBOLS FOR FERMAT CURVES.pdf
+D:\PFTool\papers\Modular-type functions attached to Calabi-Yau varieties integrality properties.pdf
+D:\PFTool\papers\ModularFn.nb
+D:\PFTool\papers\ModularFn.txt
+D:\PFTool\papers\ModularFn3456.nb
+D:\PFTool\papers\MODULARITY EXPERIMENTS ON S4-SYMMETRIC DOUBLE OCTICS.pdf
+D:\PFTool\papers\MODULARITY OF A CERTAIN “RANK-2 ATTRACTOR” CALABI-YAU THREEFOLD.pdf
+D:\PFTool\papers\Modularity of Calabi-Yau varieties 2011 and beyond.pdf
+D:\PFTool\papers\MODULARITY OF SOME NON–RIGID DOUBLE OCTIC CALABI-YAU THREEFOLDS.pdf
+D:\PFTool\papers\MOMENTS OF ELLIPTIC INTEGRALS AND CRITICAL L-VALUES.pdf
+D:\PFTool\papers\MOMENTS OF PRODUCTS OF ELLIPTIC INTEGRALS.pdf
+D:\PFTool\papers\Monodromy for the hypergeometric function nF_{n-1} Beukers-Heckman.pdf
+D:\PFTool\papers\MONSTROUS MOONSHINE 1979-conway.pdf
+D:\PFTool\papers\Monstrous Moonshine The first twenty five years.pdf
+D:\PFTool\papers\New Calabi-Yau Manifolds with Small Hodge Numbers.pdf
+D:\PFTool\papers\New representations for all sporadic Apery-like sequences, with applications to congruences.pdf
+D:\PFTool\papers\New representations for all sporadic Ap´ery-like sequences, with applications to congruences.pdf
+D:\PFTool\papers\Nonlinear differential equations satisfied by certain classical modular forms.pdf
+D:\PFTool\papers\NUMERICAL CALCULATION OF PERIODS ON SCHOEN'S CLASS OF CALABI-YAU THREEFOLDS.pdf
+D:\PFTool\papers\On Dwork’s accessory parameter problem.pdf
+D:\PFTool\papers\On Elliptic Modular Surface.pdf
+D:\PFTool\papers\On Fiber Products of Rational Elliptic Surfaces with Section.pdf
+D:\PFTool\papers\On Free Quotients of Complete Intersection Calabi-Yau Manifolds.pdf
+D:\PFTool\papers\On modularity of rigid and nonrigid Calabi-Yau varieties associated to the root lattice A4.pdf
+D:\PFTool\papers\ON RANK 2 HYPERGEOMETRIC MOTIVES.pdf
+D:\PFTool\papers\ON RATIONALLY PARAMETRIZED MODULAR EQUATIONS.pdf
+D:\PFTool\papers\On Siegel Modular Forms.pdf
+D:\PFTool\papers\ON SOME HYPERGEOMETRIC MODULARITY CONJECTURES OF DAWSEY AND MCCARTHY.pdf
+D:\PFTool\papers\On symplectically rigid local systems of rank four and Calabi-Yau operators.pdf
+D:\PFTool\papers\On the modularity of three Calabi-Yau threefolds with bad reduction 11.pdf
+D:\PFTool\papers\ON THE SINGULAR VALUES OF WEBER MODULAR FUNCTIONS.pdf
+D:\PFTool\papers\ON TRANSFORMATION PROPERTIES OF HYPERGEOMETRIC MOTIVES AND DIOPHANTINE EQUATIONS.pdf
+D:\PFTool\papers\on-linear-relations-between-roots-of-unity by Henry B Mann.pdf
+D:\PFTool\papers\O’NAN MOONSHINE AND ARITHMETIC.pdf
+D:\PFTool\papers\P1上具有四个奇异纤维的椭圆曲线稳定族.pdf
+D:\PFTool\papers\PERIODS OF DOUBLE OCTIC CALABI–YAU MANIFOLDS.pdf
+D:\PFTool\papers\Periods of generalized Fermat curves.pdf
+D:\PFTool\papers\Periods of modular forms and Jacobi theta functions.pdf
+D:\PFTool\papers\Picard-Fuchs equations of special one-parameter families of invertible polynomials.pdf
+D:\PFTool\papers\Picard-Fuchs Equations, Hauptmoduls and Integrable Systems (2).pdf
+D:\PFTool\papers\Picard-Fuchs Equations, Hauptmoduls and Integrable Systems.pdf
+D:\PFTool\papers\Refined stable pair invariants for E-, M- and [p,q]-strings.pdf
+D:\PFTool\papers\Reflexions on Mahler Dessins, Modularity and Gauge Theories.pdf
+D:\PFTool\papers\SMOOTHABLE DEL PEZZO SURFACES WITH QUOTIENT SINGULARITIES.pdf
+D:\PFTool\papers\SOME CUBIC MODULAR IDENTITIES OF RAMANUJAN.pdf
+D:\PFTool\papers\Some non-congruence subgroups and the associated modular forms.pdf
+D:\PFTool\papers\SOME TRANSCENDENTAL METHODS IN THE STUDY OF ALGEBRAIC CYCLES GRIFFITHS.pdf
+D:\PFTool\papers\Special Hypergeometric Motives and Their L-Functions  Asai Recognition.pdf
+D:\PFTool\papers\Special Polynomial Rings, Quasi Modular Forms and Duality of Topological Strings.pdf
+D:\PFTool\papers\Sporadic sequences, modular forms and new series for 1divpi.pdf
+D:\PFTool\papers\SUPERCONGRUENCES FOR RIGID HYPERGEOMETRIC CALABI–YAU THREEFOLDS.pdf
+D:\PFTool\papers\SUPERCONGRUENCES USING MODULAR FORMS Frits Beukers.pdf
+D:\PFTool\papers\Supersymmetric Flux Compactifications and Calabi-Yau Modularity.pdf
+D:\PFTool\papers\The arithmetic and topology of diﬀerential equations.pdf
+D:\PFTool\papers\The Arithmetic of Calabi-Yau Manifolds and Mirror Symmetry.pdf
+D:\PFTool\papers\THE EXPLICIT HYPERGEOMETRIC MODULARITY METHOD III.pdf
+D:\PFTool\papers\THE EXPLICIT HYPERGEOMETRIC-MODULARITY METHOD I.pdf
+D:\PFTool\papers\THE EXPLICIT HYPERGEOMETRIC-MODULARITY METHOD II.pdf
+D:\PFTool\papers\The Gopakumar-Vafa formula for symplectic manifolds By Eleny-Nicoleta Ionel and Thomas H. Parker.pdf
+D:\PFTool\papers\THE GROUP OF AUTOMORPHISMS OF THE HEISENBERG CURVE.pdf
+D:\PFTool\papers\THE MODULARITY THEOREM Zhou,Peter.pdf
+D:\PFTool\papers\THE PLATONIC ELLIPTIC SURFACES.pdf
+D:\PFTool\papers\THEORY OF THE SIEGEL MODULAR VARIETY.pdf
+D:\PFTool\papers\Time reversal and CP invariance in Calabi-Yau compactifications.pdf
+D:\PFTool\papers\TOPICS IN NUMBER THEORY SPECIAL VALUES OF LFUNCTIONS.pdf
+D:\PFTool\papers\TORSION-FREE GENUS ZERO CONGRUENCE SUBGROUPS OF PSL2(R).pdf
+D:\PFTool\papers\TRANSCENDENCE OF SPECIAL VALUES OF MODULAR AND HYPERGEOMETRIC FUNCTIONS.pdf
+D:\PFTool\papers\Triangle groups and Jacobians of CM type.pdf
+D:\PFTool\papers\Tropical disk potentials for almost toric manifolds.pdf
+D:\PFTool\papers\When is the derivative of an eta quotient another eta quotient.pdf
+D:\PFTool\papers\Yang-Hui He, John McKay and James Read-Modular subgroups, dessins d’enfants and elliptic K3 surfaces.pdf
+D:\PFTool\papers\[1502.02778] Arithmetic and intermediate Jacobians of some rigid Calabi-Yau threefolds.html
+D:\PFTool\papers\[Communications on Pure and Applied Mathematics 1976-nov vol. 29 iss. 6] Goro Shimura - The special values of the zeta functions associated with cusp forms (1976) [10.1002_cpa.3160290618] - libgen.li.pdf
+D:\PFTool\papers\[Proceedings of the London Mathematical Society 2004-apr 14 vol. 88 iss. 03] Lauder, Alan G. B. - Deformation theory and the computation of zeta functions (2004) [10.1112_S0024611503014461] - libgen.li.pdf
+D:\PFTool\papers\eta\ETA-QUOTIENTS AND THETA FUNCTIONS.pdf
+D:\PFTool\papers\eta\On The Hecke Eigenforms of Half-Integral Weight and Dedekind-Eta Products.pdf
+D:\PFTool\papers\K3\CALABI-YAU THREEFOLDS FIBRED BY KUMMER SURFACES ASSOCIATED TO PRODUCTS OF ELLIPTIC CURVES.pdf
+D:\PFTool\papers\K3\Calabi–Yau threefolds arising from fiber products of rational quasi-elliptic surfaces, I.pdf
+D:\PFTool\papers\K3\Fields of definition of singular K3 surfaces.pdf
+D:\PFTool\papers\K3\Modular Invariants for Lattice Polarized K3 Surfaces.pdf
+D:\PFTool\papers\New\02910091.pdf
+D:\PFTool\papers\New\0408338v1.pdf
+D:\PFTool\papers\New\1090349280.pdf
+D:\PFTool\papers\New\1153494143.pdf
+D:\PFTool\papers\New\2015-Yang-Yin-non-CongruenceSubgroup7.pdf
+D:\PFTool\papers\New\2109.09040v4.pdf
+D:\PFTool\papers\New\978-3-030-54663-2.pdf
+D:\PFTool\papers\New\algebraic-groups-and-rings-of-invariants.pdf
+D:\PFTool\papers\New\FINITE INDEX SUBGROUPS OF THE MODULAR GROUP AND THEIR MODULAR FORMS.pdf
+D:\PFTool\papers\Transformation Formulas for Generalized Dedekind Eta Functions\3d22bd9aaaa5f8a4448153c3f16bb25a-1.webp
+D:\PFTool\papers\Transformation Formulas for Generalized Dedekind Eta Functions\3d22bd9aaaa5f8a4448153c3f16bb25a-10.webpD:\PFTool\papers\Transformation Formulas for Generalized Dedekind Eta Functions\3d22bd9aaaa5f8a4448153c3f16bb25a-11.webpD:\PFTool\papers\Transformation Formulas for Generalized Dedekind Eta Functions\3d22bd9aaaa5f8a4448153c3f16bb25a-12.webpD:\PFTool\papers\Transformation Formulas for Generalized Dedekind Eta Functions\3d22bd9aaaa5f8a4448153c3f16bb25a-2.webp
+D:\PFTool\papers\Transformation Formulas for Generalized Dedekind Eta Functions\3d22bd9aaaa5f8a4448153c3f16bb25a-3.webp
+D:\PFTool\papers\Transformation Formulas for Generalized Dedekind Eta Functions\3d22bd9aaaa5f8a4448153c3f16bb25a-4.webp
+D:\PFTool\papers\Transformation Formulas for Generalized Dedekind Eta Functions\3d22bd9aaaa5f8a4448153c3f16bb25a-5.webp
+D:\PFTool\papers\Transformation Formulas for Generalized Dedekind Eta Functions\3d22bd9aaaa5f8a4448153c3f16bb25a-6.webp
+D:\PFTool\papers\Transformation Formulas for Generalized Dedekind Eta Functions\3d22bd9aaaa5f8a4448153c3f16bb25a-7.webp
+D:\PFTool\papers\Transformation Formulas for Generalized Dedekind Eta Functions\3d22bd9aaaa5f8a4448153c3f16bb25a-8.webp
+D:\PFTool\papers\Transformation Formulas for Generalized Dedekind Eta Functions\3d22bd9aaaa5f8a4448153c3f16bb25a-9.webp
+D:\PFTool\papers\[1502.02778] Arithmetic and intermediate Jacobians of some rigid Calabi-Yau threefolds_files\ar5iv-fonts.0.8.0.min.css
+D:\PFTool\papers\[1502.02778] Arithmetic and intermediate Jacobians of some rigid Calabi-Yau threefolds_files\ar5iv-site.0.2.2.css
+D:\PFTool\papers\[1502.02778] Arithmetic and intermediate Jacobians of some rigid Calabi-Yau threefolds_files\ar5iv.0.8.0.min.css
+D:\PFTool\papers\[1502.02778] Arithmetic and intermediate Jacobians of some rigid Calabi-Yau threefolds_files\ar5iv.png

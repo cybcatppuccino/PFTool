@@ -1,0 +1,66 @@
+
+
+<script>console.log("JSON Response:")</script><script>console.log("{\"count\": 1, \"status\":\"OK\", \"data\":[{\"pols\": \"[X^4, -113*X^4-226*X^3-173*X^2-60*X-8, -8*(X+1)^2*(119*X^2+238*X+92), -484*(X+1)*(X+2)*(2*X+1)*(2*X+5)]\", \"text\": \"Operator equivalent to $AESZ 101=$b \\\\ast b$.\", \"degz\": 3, \"h3\": \"25\", \"sol\": \"1 8 336 19880 1420720 113275008 9704740584 874756135968 81882718323120 7891736843070080\", \"n_discr_factors\": \"2\", \"c3\": \"-100\", \"operator\": \"4 3 0 0 0 0 1 -8 -60 -173 -226 -113 -736 -3376 -5496 -3808 -952 -4840 -18876 -23716 -11616 -1936\", \"new_number\": \"3.9\", \"id\": 104, \"operator_tex\": \"\\\\theta^4-x\\\\left(113\\\\theta^4+226\\\\theta^3+173\\\\theta^2+60\\\\theta+8\\\\right)-2^{3} x^{2}(\\\\theta+1)^2(119\\\\theta^2+238\\\\theta+92)-2^{2} 11^{2} x^{3}(\\\\theta+1)(\\\\theta+2)(2\\\\theta+1)(2\\\\theta+5)\", \"superseek\": \"13 2650\", \"discriminant\": \"3 1 -113 -952 -1936\", \"aesz\": \"~101\", \"n_sing_complex\": \"0\", \"inst_int\": \"\", \"c2h\": \"70\", \"hash\": \"a6878d847acf199583e8168a33967174\", \"dim_h\": \"10\", \"inst\": \" 13 128 2650 79400 2921395 122812412 5664142427 279632148928 14543647764623 788207856221800\", \"cleanlist\": \"True\", \"n_sing_real\": \"3\", \"sol_explicit\": \"\", \"n_sing_rational\": \"3\", \"n_sing\": \"3\", \"laurent\": null, \"discriminant_tex\": \"-(121z-1)(4z+1)^2\", \"discr_factors\": \"-1936, (z+1\/4)^2, z-1\/121\", \"dm_basis\": null, \"q\": \"0 1 -28 78 -756 -125795 -4778040 -252199832 -14014113416 -804056652822\", \"yuk\": \"1 13 1037 71563 5082637 365174388 26527553579 1942800852474 143171665333773 10602319220481730\", \"gv2\": null, \"gv0\": null, \"gv1\": null, \"spectrum\":[{\"re\":\"-1\/4\",\"im\":\"0\",\"approx_re\":\"-0.25\",\"approx_im\":\"0.0\",\"exponents\":[\"0\",\"1\/2\",\"1\/2\",\"1\"],\"monodromy\":[],\"monodromy_dm\":[]},{\"re\":\"0\",\"im\":\"0\",\"approx_re\":\"0.0\",\"approx_im\":\"0.0\",\"exponents\":[\"0\",\"0\",\"0\",\"0\"],\"monodromy\":[],\"monodromy_dm\":[]},{\"re\":\"1\/121\",\"im\":\"0\",\"approx_re\":\"0.00826446280992\",\"approx_im\":\"0.0\",\"exponents\":[\"0\",\"1\",\"1\",\"2\"],\"monodromy\":[],\"monodromy_dm\":[]},{\"re\":\"infinity\",\"im\":\"0\",\"approx_re\":\"0.0\",\"approx_im\":\"0.0\",\"exponents\":[\"1\/2\",\"1\",\"2\",\"5\/2\"],\"monodromy\":[],\"monodromy_dm\":[]}]}]}\n")</script><html>
+<head>
+    <title>Calabi-Yau differential operator database v.3.0 - Search results</title>
+    <meta name='viewport' content='width=800, initial-scale=1, maximum-scale=1, user-scalable=no'/>
+    <link rel="stylesheet" href="css/boilerplate.css" type="text/css" media="all">
+    <link rel="stylesheet" href="css/style.css" type="text/css" media="all">
+    <link href='//fonts.googleapis.com/css?family=Signika:600|Bowlby+One|Londrina+Outline' rel='stylesheet' type='text/css'>
+    <script src="js/jquery-1.11.2.min.js" type="application/javascript"></script>
+                <script type="text/javascript" async src="//cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=TeX-AMS-MML_HTMLorMML"></script>
+        <script type="text/x-mathjax-config">
+        MathJax.Hub.Config({"HTML-CSS":{linebreaks:{automatic:true}},tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});
+
+    </script>
+    
+</head>
+
+<script type="text/javascript">
+
+    $(document).ready( function (){
+        $("form").submit( function(){
+            $(this).children(':input[value=""]').attr("disabled", true);
+            if($("#Spectrum0m").val()!==""){
+                spec = $("#Spectrum0").val();
+                $("#Spectrum0").val(spec+",*"+$("#Spectrum0m").val());
+                $("#Spectrum0m").val("");
+            }
+
+            if($("#Spectrum1m").val()!==""){
+                spec = $("#Spectrum1").val();
+                $("#Spectrum1").val(spec+",*"+$("#Spectrum1m").val());
+                $("#Spectrum1m").val("");
+            }
+
+
+            return true; // ensure form still submits
+        });
+    });
+
+
+</script>
+
+
+<body>
+<div id="header">
+    <h1 class="">Calabi-Yau differential operator database v.3</h1>
+    <nav>
+        <ul>
+            <li><a href='./'>Search</a></li><li class='highlight'>Search results</li><li><a href='about.php'>About</a></li>        </ul>
+    </nav>
+
+</div>
+
+<div id="page">
+    <div id='summary' class='padding'><h3>Summary</h3><p>You searched for: <a href='?search=false&%2338%3Bm=lookup&%2338%3Bformat=json&%2338%3Bsuperseeker=13%2C2650&%2338%3BsearchButton=search'><span class="bold">superseeker=13,2650</span></a></p><p>Your search produced exactly one match </p></div><div class='cy-result clearfix'><div class='cy-result-number'><p>1</p></div><div class='cy-result-content'><p class='cy-info'> New Number: 3.9&nbsp;|&nbsp; AESZ: ~101 &nbsp;|&nbsp; Superseeker: <strong>13 2650</strong> &nbsp;|&nbsp; Hash: a6878d847acf199583e8168a33967174 &nbsp;</p><p>Degree: <a href="?m=lookup&search=true&format=json&degz=3">3</a></p><p class='cy-operator mathjax-out'>\(\theta^4-x\left(113\theta^4+226\theta^3+173\theta^2+60\theta+8\right)-2^{3} x^{2}(\theta+1)^2(119\theta^2+238\theta+92)-2^{2} 11^{2} x^{3}(\theta+1)(\theta+2)(2\theta+1)(2\theta+5)\)</p><a href='javascript:var garbage=prompt("Press Ctrl-C (or Cmd-C on Mac) to copy the expression ","[X^4, -113*X^4-226*X^3-173*X^2-60*X-8, -8*(X+1)^2*(119*X^2+238*X+92), -484*(X+1)*(X+2)*(2*X+1)*(2*X+5)]");' class='tiny'> Maple </a>&nbsp;<a class='tiny' href='javascript:var garbage=prompt("Press Ctrl-C (or Cmd-C on Mac) to copy LaTeX markup to your clipboard ","\\theta^4-x\\left(113\\theta^4+226\\theta^3+173\\theta^2+60\\theta+8\\right)-2^{3} x^{2}(\\theta+1)^2(119\\theta^2+238\\theta+92)-2^{2} 11^{2} x^{3}(\\theta+1)(\\theta+2)(2\\theta+1)(2\\theta+5)");'> LaTex </a><p>Coefficients of the holomorphic solution: <a href="?m=lookup&search=true&format=json&sol=1">1</a>, <a href="?m=lookup&search=true&format=json&sol=8">8</a>, <a href="?m=lookup&search=true&format=json&sol=336">336</a>, <a href="?m=lookup&search=true&format=json&sol=19880">19880</a>, <a href="?m=lookup&search=true&format=json&sol=1420720">1420720</a>, ...</br><a class='tiny' href='https://oeis.org/search?q=8%2C336%2C19880'> --> OEIS </a></br>Normalized instanton numbers (n<sub>0</sub>=1): <a href="?m=lookup&search=true&format=json&inst=13">13</a>, <a href="?m=lookup&search=true&format=json&inst=128">128</a>, <a href="?m=lookup&search=true&format=json&inst=2650">2650</a>, <a href="?m=lookup&search=true&format=json&inst=79400">79400</a>, <a href="?m=lookup&search=true&format=json&inst=2921395">2921395</a>, ...&nbsp;;&nbsp;Common denominator:...</p><h4>Discriminant</h4><p class='discriminant mathjax-out'>\(-(121z-1)(4z+1)^2\)</p><h4>Local exponents</h4><p><table class='mathjax-out'><tr><th>\(-\frac{ 1}{ 4}\)</th><th>\(0\)</th><th>\(\frac{ 1}{ 121}\)</th><th>\(\infty\)</th></tr><tr><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1/2,1/2,1'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,0,0,0'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=1/2,1,2,5/2'>\(\frac{ 1}{ 2}\)</a></td></tr><tr><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1/2,1/2,1'>\(\frac{ 1}{ 2}\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,0,0,0'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(1\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=1/2,1,2,5/2'>\(1\)</a></td></tr><tr><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1/2,1/2,1'>\(\frac{ 1}{ 2}\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,0,0,0'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(1\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=1/2,1,2,5/2'>\(2\)</a></td></tr><tr><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1/2,1/2,1'>\(1\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,0,0,0'>\(0\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=0,1,1,2'>\(2\)</a></td><td><a href='?m=lookup&search=true&format=json&Spectrum0=1/2,1,2,5/2'>\(\frac{ 5}{ 2}\)</a></td></tr></table></p><p><h4>Note:</h4>Operator equivalent to $AESZ 101=$b \ast b$.</p><div id='cy-result-1' style='display: none;'><p style="margin-top:0;">Integral instantons: ,...<br/>Coefficients of the Yukawa coupling: 1, 13, 1037, 71563, 5082637, 365174388, 26527553579, 1942800852474,...<br/>Coefficients of the q-coordinate : 0, 1, -28, 78, -756, -125795, -4778040, -252199832,...<br/></p><table><tr><th></th><th>Gopakumar-Vafa invariants</th></tr><tr><td>g=0</td><td style='text-align: left;'>,...</td></tr><tr><td>g=1</td><td style='text-align: left;'>,...</td></tr><tr><td>g=2</td><td style='text-align: left;'>,...</td></tr></table><h4>Characteristic classes:</h4><table><tr class='mathjax-out'><th>\(C_3\)</th><th>\(C_2 H\)</th><th>\(H^3\)</sup></th><th>\( \vert H \vert\)</th></tr><tr><td><a href="?m=lookup&search=true&format=json&c3=-100">\(-100\)</a></td><td><a href="?m=lookup&search=true&format=json&c2h=70">\(70\)</a></td><td><a href="?m=lookup&search=true&format=json&h3=25">\(25\)</a></td><td><a href="?m=lookup&search=true&format=json&dim_h=10">\(10\)</a></td></tr></table><div class='clearfix'><h4>Monodromy (with respect to Frobenius basis)</h4></div><div class='clearfix'><h4>Basis of the Doran-Morgan lattice</h4></div></div><p class="cy-bottom-menu"> Show <a id="show-cy-result-1" class="capture" href=""> more... </a>&nbsp;or download as&nbsp;&nbsp;<a class='inactive' href='javascript:alert("to do");'> plain text </a>&nbsp;|&nbsp;<a class='inactive' href='javascript:alert("to do");'> PDF </a>&nbsp;|&nbsp;<a href='javascript:var garbage=prompt("Press Ctrl-C (or Cmd-C on Mac) to copy the expression ","[X^4, -113*X^4-226*X^3-173*X^2-60*X-8, -8*(X+1)^2*(119*X^2+238*X+92), -484*(X+1)*(X+2)*(2*X+1)*(2*X+5)]");'> Maple </a>&nbsp;|&nbsp;<a class='' href='javascript:var garbage=prompt("Press Ctrl-C (or Cmd-C on Mac) to copy LaTeX markup to your clipboard ","\\theta^4-x\\left(113\\theta^4+226\\theta^3+173\\theta^2+60\\theta+8\\right)-2^{3} x^{2}(\\theta+1)^2(119\\theta^2+238\\theta+92)-2^{2} 11^{2} x^{3}(\\theta+1)(\\theta+2)(2\\theta+1)(2\\theta+5)");'> LaTex </a>&nbsp;</p><script>$("#show-cy-result-1").click(function(){$("#cy-result-1").toggle(500);if($("#show-cy-result-1").text()==" more... "){$("#show-cy-result-1").text(" less ");} else { $("#show-cy-result-1").text(" more... ");} return false;});</script></div></div><div id='summary' class='padding'></p></div>
+        </div> <!-- page -->
+        <div id="footer" class="padding">
+            <p style="margin:13px !important;">Calabi-Yau Operators Database:
+            <a href="/">https://cydb.mathematik.uni-mainz.de</a><br>
+            &copy; Duco van Straten, Johannes Gutenberg University, Mainz<br>
+            &nbsp; &nbsp; Pavel Metelitsyn, Johannes Gutenberg University, Mainz<br><br></p>
+        </div>
+    </body>
+</html>
+
